@@ -35,7 +35,8 @@
 	* Fuels are tinted from their isotope mix, with spent forms darkened. Tooltips show composition, fissile share, the active fuel model, and reactor-specific stats.
 	* Ra-226, Po-210, Pu-238, Cm-242, and Cf-252 act as neutron sources and make fuel self-igniting. Fuel without fissile isotopes works as a Zirnox breeding rod.
 	* Creative-tab presets include LEU, HEU, MOX, U-233/Th-232, a Pu/Np blend, and a schrabidium-doped mix.
-* Three configurable fuel models decide how a mix behaves in a reactor (hybrid by default):
+	* Radiation comes from the actual custom fuel mix, scaled by isotope content and fission products. Blinding scales with schrabidium content.
+* Three configurable fuel models decide how a mix behaves in a reactor (hybrid by default)
 	* Weighted sum: each fissile isotope uses its own curve scaled by its share.
 	* Derived stats: the mix becomes an equivalent classic fuel based on enrichment tier, strength, and heat.
 	* Hybrid: native curves plus a neutron economy - fertile isotopes absorb and breed, schrabidium catalyses, diverse mixes run cooler, and thorium suppresses xenon and sludge.
@@ -54,10 +55,8 @@
   	* 4 ingots + graphite = Watz fuel
 	* Spent custom fuel can be crafted into the closest vanilla spent item.
 	* NEI shows Moxer recipes, and a dedicated handler builds crafting recipes for the exact mix you look up.
-* Hazards
-	* Radiation comes from the actual custom fuel mix, scaled by isotope content and fission products. Blinding scales with schrabidium content.
-* Materials
-	* Added Cm-242, Cm-244, Cm-245, Cm-246, Cm-247, Bk-247, Cf-251, Cf-252, and Es-253 as smeltable materials.
+* Added Cm-242, Cm-244, Cm-245, Cm-246, Cm-247, Bk-247, Cf-251, Cf-252, and Es-253 as smeltable materials.
+* ME Storage Reshuffle recipe
 
 **Changed**
 
