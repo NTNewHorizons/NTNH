@@ -22,34 +22,38 @@
   * Liquefaction: Pam's raw fish into fish oil, fruits into ethanol, almonds into milk
   * Nuts and oily seeds can be turned into seed oil in the Liquefaction Machine and the Mixer, nuts yield more
 * Moxer
-  * A new multiblock machine that mixes isotope slurries into fully custom nuclear fuels, using nitric acid, ammonia, and krypton to produce custom fuel ingots and billets.
-  * The GUI lets you select which isotope to buffer, shows total mB and per-cycle consumption, has an auto-mode toggle, and displays a molten-colour buffer bar. Buffered isotopes drop as scraps when the machine is broken.
-  * Comes with an assembly recipe and NEI handler.
+  * A new multiblock machine that dissolves isotope-bearing items into a buffer and mixes them into fully custom nuclear fuels, using nitric acid, ammonia, and krypton to produce custom fuel ingots and billets.
+  * Nuggets, billets, and ingots of any fuel isotope can be dissolved, and mixed fuels like MEU or MOX are split into their isotopes.
+  * The GUI lets you pick an isotope from the buffer and set how much of it each cycle uses, in mB or as a percentage. It shows the total buffer, each isotope's amount and share, per-cycle consumption, and machine status, and has an on/off toggle and a molten-colour buffer bar.
+  * Unwanted isotopes can be voided with a shift-click. Buffered isotopes drop as scraps when the machine is broken.
+  * Supports speed, power, and overdrive upgrades. Buffer capacity is configurable.
+  * Crafted in the Assembly Machine.
 * Custom fuels
-  * Ingots, billets, RBMK rods and pellets, PWR fuel, Zirnox fuel, and Watz fuel, including hot and depleted forms.
+  * Ingots, billets, RBMK rods and pellets, PWR fuel, Zirnox fuel, and Watz fuel, including hot and depleted forms. Hot PWR fuel cools in the spent fuel pool.
   * Fuels are tinted from their isotope mix, with spent forms darkened. Tooltips show composition, fissile share, the active fuel model, and reactor-specific stats.
-  * Creative-tab presets include LEU, HEU, MOX, Th-233, a Pu/Np blend, and a schrabidium-doped mix.
-* Three fuel models decide how a mix behaves in a reactor:
-  * **Weighted sum:** each fissile isotope uses its own curve scaled by its share.
-  * **Derived stats:** the mix becomes an equivalent classic fuel based on enrichment tier, strength, and heat.
-  * **Hybrid:** native curves plus a neutron economy — fertile isotopes absorb and breed, schrabidium catalyses, diverse mixes run cooler, and thorium suppresses xenon and sludge.
+  * Ra-226, Po-210, Pu-238, Cm-242, and Cf-252 act as neutron sources and make fuel self-igniting. Fuel without fissile isotopes works as a Zirnox breeding rod.
+  * Creative-tab presets include LEU, HEU, MOX, U-233/Th-232, a Pu/Np blend, and a schrabidium-doped mix.
+* Three configurable fuel models decide how a mix behaves in a reactor (hybrid by default):
+  * Weighted sum: each fissile isotope uses its own curve scaled by its share.
+  * Derived stats: the mix becomes an equivalent classic fuel based on enrichment tier, strength, and heat.
+  * Hybrid: native curves plus a neutron economy - fertile isotopes absorb and breed, schrabidium catalyses, diverse mixes run cooler, and thorium suppresses xenon and sludge.
   * Profiles are provided for RBMK, PWR, Zirnox, and Watz.
 * Spent custom fuel
   * Burn-up shifts the mix: fissile isotopes fission away and fertile isotopes breed into fissile ones.
   * Spent fuel can be configured to recycle back into the Moxer, go through normal reprocessing, or both.
   * Reprocessing can produce the closest vanilla spent item, use PUREX recipes that recover isotopes matching the actual composition, or both.
-  * Custom RBMK rods can be broken back into pellets with the same depletion-stage meta as vanilla pellets.
+  * Used, cooled custom RBMK rods can be broken back into pellets with the same depletion and xenon meta as vanilla pellets.
 * Custom fuel crafting and NEI
   * Crafting blends mixes across inputs:
-    * 3 billets → 2 ingots, 2 ingots → 3 billets
-    * billets + empty RBMK rod → custom RBMK rod
-    * billets + empty Zirnox rod → custom Zirnox rod
-    * billet + polymer plates → PWR fuel
-    * ingot + graphite → Watz fuel
-  * Supports shaped and shapeless matching, ore dictionary entries, rod breaking, and spent-fuel conversion to vanilla items.
-  * A dedicated NEI handler builds recipes for the exact mix you look up.
+    * 3 billets = 2 ingots, 2 ingots = 3 billets
+    * 8 billets + empty RBMK rod = custom RBMK rod
+    * 2 billets + empty Zirnox rod = custom Zirnox rod
+    * 2 billets + polymer plate = PWR fuel
+    * 4 ingots + graphite = Watz fuel
+  * Spent custom fuel can be crafted into the closest vanilla spent item.
+  * NEI shows Moxer recipes, and a dedicated handler builds crafting recipes for the exact mix you look up.
 * Hazards
-  * Radiation and blinding now come from the actual custom fuel mix, scaled by isotope content and fission products.
+  * Radiation comes from the actual custom fuel mix, scaled by isotope content and fission products. Blinding scales with schrabidium content.
 * Materials
   * Added Cm-242, Cm-244, Cm-245, Cm-246, Cm-247, Bk-247, Cf-251, Cf-252, and Es-253 as smeltable materials.
 
@@ -104,6 +108,7 @@
 * Fixed a bug where wedging yourself into an open IV/MTS car door on the driver or passenger side would instantly kill you
 * Fixed a bug in which if you disassemble a working PWR using a Gravity Gun it still works
 * Fixed the Thresher not replanting Pam's Harvestcraft crops
+* Finally fixed the framed storage drawers recipes
 
 [Full Changelog](https://github.com/NTNewHorizons/NTNH/compare/2.15.3...2.16.0)
 
