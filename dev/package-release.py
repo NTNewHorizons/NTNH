@@ -32,7 +32,7 @@ NATIVE_EXCLUDES = {
 # open-source yet). They stay as raw JARs in mods/ and are injected into every
 # release archive instead of being resolved from a Packwiz download source.
 RAW_MODS = (
-    "mods/immersivevehicleslegacy-4d1bec1.jar",
+    "mods/immersivevehicleslegacy-a33cd7c.jar",
     "mods/prospectingcraft-58b2c2e.jar",
 )
 
