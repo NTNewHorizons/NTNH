@@ -1,16 +1,14 @@
-name = "modpackVersionChecker"
-filename = "modpackversionchecker-1.1.0.jar"
+name = "modpackversionchecker-1.1.5"
+filename = "modpackversionchecker-1.1.5.jar"
 side = "both"
 pin = true
 
 [download]
-url = "https://github.com/THOMASS47/modpackVersionChecker/releases/download/1.1.0/modpackversionchecker-1.1.0.jar"
 hash-format = "sha256"
-hash = "7b589cdece55d04e22cb3875e294eff8df9e47a047f601a518eb82babacee818"
+hash = "cd4c9abe42ca34b7bf1203689a0cb2fdbb031bf884c8013767f9e3fa1ea3cc0e"
+url = "https://github.com/THOMASS47/modpackVersionChecker/releases/download/1.1.5/modpackversionchecker-1.1.5.jar"
 
-[update]
 [update.github]
-branch = "main"
-regex = "^modpackversionchecker-[0-9.]+\\.jar$"
 slug = "THOMASS47/modpackVersionChecker"
-tag = "1.1.0"
+tag = "1.1.5"
+regex = "^modpackversionchecker\\-.+\\.jar$"

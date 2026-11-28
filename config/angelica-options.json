@@ -31,7 +31,8 @@
     "use_fog_occlusion": true,
     "use_block_face_culling": true,
     "use_compact_vertex_format": true,
-    "translucency_sorting": true,
+    "translucency_mode": "FAST",
+    "block_entities_before_translucent_terrain": true,
     "use_render_pass_optimization": true,
     "cpu_render_ahead_limit": 0
   },

@@ -1,9 +1,14 @@
-name = "BetterAchievements-0.3.3"
-filename = "BetterAchievements-0.3.3.jar"
+name = "BetterAchievements-0.4.0"
+filename = "BetterAchievements-0.4.0.jar"
 side = "client"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "15ee9eb87fe5f2ba8a2dd7ff246ed8de6bd25bd098278e21123e63a5f67e0fdc"
-url = "https://github.com/GTNewHorizons/BetterAchievements/releases/download/0.3.3/BetterAchievements-0.3.3.jar"
+hash = "8d66043b3ce0e7d7c11a31cd39f95520dd17f222fa5d3bbee4f0eee15c93a36d"
+url = "https://github.com/GTNewHorizons/BetterAchievements/releases/download/0.4.0/BetterAchievements-0.4.0.jar"
+
+[update.github]
+slug = "GTNewHorizons/BetterAchievements"
+tag = "0.4.0"
+regex = "^BetterAchievements\\-.+\\.jar$"

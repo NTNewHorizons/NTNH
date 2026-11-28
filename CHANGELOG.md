@@ -10,7 +10,7 @@
 * Modern parts holograms for the Immersive Vehicles: Legacy
 * Fully implemented recipes for IVL
 * Wdmla support for IVL
-* NTNH OST - Disc 2
+* NTNH OST - Disc 2 and Disc 3
 * Day/night cycle length configurability
   * The vanilla is set to 20 minutes
   * In the modpack specifically I've set it to 40 minutes
@@ -109,6 +109,7 @@
 * Fixed a bug in which if you disassemble a working PWR using a Gravity Gun it still works
 * Fixed the Thresher not replanting Pam's Harvestcraft crops
 * Finally fixed the framed storage drawers recipes
+* Fixed a crash when installing the modpack with Thaumcraft
 
 [Full Changelog](https://github.com/NTNewHorizons/NTNH/compare/2.15.3...2.16.0)
 

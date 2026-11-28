@@ -1,9 +1,14 @@
-name = "AsieLib-0.7.2"
-filename = "AsieLib-0.7.2.jar"
+name = "AsieLib-0.8.0"
+filename = "AsieLib-0.8.0.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "abda0dc5e7ed2586213df270f42a3bad024b2e5b8a469773dfab9b705f753061"
-url = "https://github.com/GTNewHorizons/AsieLib/releases/download/0.7.2/AsieLib-0.7.2.jar"
+hash = "607549fe4895e9ea6f4b9bf95f76bbda429034d90f11c9c64b067e808ce9f0df"
+url = "https://github.com/GTNewHorizons/AsieLib/releases/download/0.8.0/AsieLib-0.8.0.jar"
+
+[update.github]
+slug = "GTNewHorizons/AsieLib"
+tag = "0.8.0"
+regex = "^AsieLib\\-.+\\.jar$"

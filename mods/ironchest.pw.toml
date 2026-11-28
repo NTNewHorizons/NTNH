@@ -1,9 +1,14 @@
-name = "IronChest-6.1.13"
-filename = "IronChest-6.1.13.jar"
+name = "IronChest-6.2.0"
+filename = "IronChest-6.2.0.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "eaadb2b27192d1ec086c59bde8c216a7aabd967f7b84ca2d389b05989c096735"
-url = "https://github.com/GTNewHorizons/ironchest/releases/download/6.1.13/IronChest-6.1.13.jar"
+hash = "bae8c71cd14224355b8555d6b64f7f21b8105dbd18a3831925d33e3cc067a22c"
+url = "https://github.com/GTNewHorizons/ironchest/releases/download/6.2.0/IronChest-6.2.0.jar"
+
+[update.github]
+slug = "GTNewHorizons/ironchest"
+tag = "6.2.0"
+regex = "^IronChest\\-.+\\.jar$"

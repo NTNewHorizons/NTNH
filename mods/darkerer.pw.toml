@@ -1,9 +1,14 @@
-name = "darkerer-1.1.0"
-filename = "darkerer-1.1.0.jar"
+name = "darkerer-1.2.0"
+filename = "darkerer-1.2.0.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "60d82cf4e4ae57c4b272a8acbfe984fb80a440a1fc72653f03dfbd8f546c8618"
-url = "https://github.com/GTNewHorizons/Darkerer/releases/download/1.1.0/darkerer-1.1.0.jar"
+hash = "6e0484d0f6bd9fdb4a421610ad8a5a96c293b97afc35bdb4fddf9fe97ae01763"
+url = "https://github.com/GTNewHorizons/Darkerer/releases/download/1.2.0/darkerer-1.2.0.jar"
+
+[update.github]
+slug = "GTNewHorizons/Darkerer"
+tag = "1.2.0"
+regex = "^darkerer\\-.+\\.jar$"

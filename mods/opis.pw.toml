@@ -1,9 +1,14 @@
-name = "Opis-1.4.12-mapless"
-filename = "Opis-1.4.12-mapless.jar"
+name = "Opis-1.5.0-mapless"
+filename = "Opis-1.5.0-mapless.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "50db7e9b67813511f5c1103d251ef3bdcd87dc41158eddf765a253b84bdc6cb1"
-url = "https://github.com/GTNewHorizons/Opis/releases/download/1.4.12-mapless/Opis-1.4.12-mapless.jar"
+hash = "add47b452a3f2b7212ad2fc2d93415161ec30ff447593abf7c1fb532497df333"
+url = "https://github.com/GTNewHorizons/Opis/releases/download/1.5.0-mapless/Opis-1.5.0-mapless.jar"
+
+[update.github]
+slug = "GTNewHorizons/Opis"
+tag = "1.5.0-mapless"
+regex = "^Opis\\-.+\\.jar$"

@@ -1,9 +1,14 @@
-name = "bettercrashes-1.4.7-GTNH"
-filename = "bettercrashes-1.4.7-GTNH.jar"
+name = "bettercrashes-1.5.0-GTNH"
+filename = "bettercrashes-1.5.0-GTNH.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "491db116bcf581f381cc544deb77aeb9d1fccafe29cd4397eaff139440c5b354"
-url = "https://github.com/GTNewHorizons/BetterCrashes/releases/download/1.4.7-GTNH/bettercrashes-1.4.7-GTNH.jar"
+hash = "93e21c96f365320c6482d3b0a40ac9d111c10b0426ddd90dba1b226461912c5a"
+url = "https://github.com/GTNewHorizons/BetterCrashes/releases/download/1.5.0-GTNH/bettercrashes-1.5.0-GTNH.jar"
+
+[update.github]
+slug = "GTNewHorizons/BetterCrashes"
+tag = "1.5.0-GTNH"
+regex = "^bettercrashes\\-.+\\.jar$"
