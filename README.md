@@ -63,20 +63,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 <table>
 <tr>
 <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/Bufka2011"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17417020/medium/3c15ae1cff5f26990911b1782ed75f63.png" />
-          <br />
-          <sub><b>Bufka2011</b></sub></a>
-        <br />
-        <sub><b>967719 words</b></sub>
-      </td>
-<td align="center" valign="top">
-        <a href="https://crowdin.com/profile/BufkaSecond"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/16895253/medium/0b29547a406506ea79d4bbd68608d6ed.png" />
-          <br />
-          <sub><b>BufkaSecond</b></sub></a>
-        <br />
-        <sub><b>209810 words</b></sub>
-      </td>
-<td align="center" valign="top">
         <a href="https://crowdin.com/profile/igrokkk_"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17943833/medium/212702a60357b1b0ca5a109a938a9013.jpg" />
           <br />
           <sub><b>igrokkk_</b></sub></a>
@@ -117,8 +103,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>18127 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/Ezzocorbi"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/16084852/medium/1abbf6e29ed4f997223b4c66399a21b9.png" />
           <br />
@@ -135,6 +119,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>5727 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/AdUhTkJm"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17757327/medium/918854712a4e8aa172ca9a61537e7f26.png" />
           <br />
@@ -172,8 +158,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>2352 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/Tvonvan"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17644946/medium/3d92f36e97cbdfeff82ba88bf007d525.jpg" />
           <br />
@@ -188,6 +172,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>1765 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/chusatkovv"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17788095/medium/c6287fe1974b757ee1190d016c391e2b.png" />
           <br />
@@ -229,8 +215,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>1218 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/CommandNinja"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17833459/medium/f9a02e0a97ff98dd703fee1ed5949bda.png" />
           <br />
@@ -249,6 +233,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>1071 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/rooto"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17746689/medium/f3028a63bae2cb2744d5aabf7d1a0460.png" />
           <br />
@@ -292,8 +278,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>759 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/Walimy"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/18016535/medium/0f4cc81371a29628b3fdfade51a370c7_default.png" />
           <br />
@@ -310,6 +294,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>693 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/FOlkvangrField"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17559874/medium/8a8eba2951e60af080fab42d8d076c8a.png" />
           <br />
@@ -347,8 +333,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>550 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/SimpleMouse"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17832029/medium/de47e8932b3b853077bca4c923b57086.png" />
           <br />
@@ -365,6 +349,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>540 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/andreglandi"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17961433/medium/7f0e8caaaa14374edf265385104b40bb_default.png" />
           <br />
@@ -404,8 +390,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>333 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/davidporras31"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17524820/medium/a43b83267853e0996a6ae9b0ff069ca2.jpeg" />
           <br />
@@ -422,6 +406,8 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>275 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/nuuh2_0"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17830683/medium/c50d392dcc1334d8612fb7e53d81ed19_default.png" />
           <br />
@@ -459,11 +445,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
         <br />
         <sub><b>217 words</b></sub>
       </td>
-</tr>
-</table>
-
-<table>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/gustawj21"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17808885/medium/41a38de3530925ca564594a43378a165.jpeg" />
           <br />
@@ -472,6 +453,27 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
           <sub><b>(gustawj21)</b></sub></a>
         <br />
         <sub><b>168 words</b></sub>
+      </td>
+<td align="center" valign="top">
+        <a href="https://crowdin.com/profile/wirex399"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17872167/medium/afbb73cc6c00df639313d2765a52a1bd.png" />
+          <br />
+          <sub><b>Тимофій Конзера</b></sub>
+          <br />
+          <sub><b>(wirex399)</b></sub></a>
+        <br />
+        <sub><b>162 words</b></sub>
+      </td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top">
+        <a href="https://crowdin.com/profile/LordJiriX"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/16932143/medium/f3c6cf61e0e32366d285cd2828100d41_default.png" />
+          <br />
+          <sub><b>LordJiriX</b></sub></a>
+        <br />
+        <sub><b>143 words</b></sub>
       </td>
 </tr>
 </table>
