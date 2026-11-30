@@ -1,9 +1,7 @@
 # 2.16.0 Release
 
 ## What's changed?
-
 **Added**
-
 * 500+ new quests
 * Hilariously impractical multiple rocket anti air launcher
 	* Nine-barrel rocket launcher that uses micro rockets
@@ -58,8 +56,9 @@
 * Added Cm-242, Cm-244, Cm-245, Cm-246, Cm-247, Bk-247, Cf-251, Cf-252, and Es-253 as smeltable materials.
 * ME Storage Reshuffle recipe
 
-**Changed**
 
+
+**Changed**
 * Updated russian and chinese localization
 * Halved graphite in the chicago pile brick recipe
 * Upon erroring with error ignore enabled, AUTOCALs now save the error name to a variable called last_error
@@ -84,9 +83,11 @@
 * The Zirnox now accepts custom Zirnox fuel when shift-transferring
 * The PWR now correctly displays custom PWR fuel in its GUI
 * Removed Weather 2 (tornadoes and shi) mod until better implementation
+* Updated the main menu and loading screen backgrounds
+
+
 
 **Fixed**
-
 * Fixed crashes caused by the QMAW browser
 * Fixed a game breaking bug where one of the oil QMAW entries has a word misseplled
 * Fixed pumpjack's ports using the wrong metadata value for the rotations, causing ports to be concentrated on the core block on relog
@@ -111,6 +112,8 @@
 * Fixed the Thresher not replanting Pam's Harvestcraft crops
 * Finally fixed the framed storage drawers recipes
 * Fixed a crash when installing the modpack with Thaumcraft
+
+
 
 [Full Changelog](https://github.com/NTNewHorizons/NTNH/compare/2.15.3...2.16.0)
 
