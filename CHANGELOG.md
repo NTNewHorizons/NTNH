@@ -84,6 +84,8 @@
 * The PWR now correctly displays custom PWR fuel in its GUI
 * Removed Weather 2 (tornadoes and shi) mod until better implementation
 * Updated the main menu and loading screen backgrounds
+	* 24 new backgrounds!
+	* 41 total
 
 
 
