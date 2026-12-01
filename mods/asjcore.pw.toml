@@ -1,16 +1,14 @@
-name = "ASJCore"
-filename = "1.7.10-ASJCore-1.7.0.2.1.jar"
+name = "1.7.10-ASJCore-1.7.0.2.2"
+filename = "1.7.10-ASJCore-1.7.0.2.2.jar"
 side = "both"
 pin = true
 
 [download]
-url = "https://github.com/NTNewHorizons/ASJCore/releases/download/1.7.0.2.1/1.7.10-ASJCore-1.7.0.2.1.jar"
 hash-format = "sha256"
-hash = "41423bc0ac65588e9e04391f84a26d72eb75c2dd2d688007a67346ff0373d838"
+hash = "10b426c362fefda5b2c8493917c27343008d194deb52a8a802f5a860ecb44963"
+url = "https://github.com/NTNewHorizons/ASJCore/releases/download/1.7.0.2.2/1.7.10-ASJCore-1.7.0.2.2.jar"
 
-[update]
 [update.github]
-branch = "main"
-regex = "^1\\.7\\.10-ASJCore-[0-9.]+\\.jar$"
 slug = "NTNewHorizons/ASJCore"
-tag = "1.7.0.2.1"
+tag = "1.7.0.2.2"
+regex = "^1\\.7\\.10\\-ASJCore\\-.+\\.jar$"

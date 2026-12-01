@@ -1,9 +1,14 @@
-name = "ForgeRelocation-0.3.7"
-filename = "ForgeRelocation-0.3.7.jar"
+name = "ForgeRelocation-0.3.8"
+filename = "ForgeRelocation-0.3.8.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "c5b5876952926389c05d9ea5b095b4059cc1129e89fb0ea3997f80829a10a386"
-url = "https://github.com/GTNewHorizons/ForgeRelocation/releases/download/0.3.7/ForgeRelocation-0.3.7.jar"
+hash = "a39488f54503ecfa1b3b9230f3887da2dbab8ced390e808bd68e0c4e0d3d6561"
+url = "https://github.com/GTNewHorizons/ForgeRelocation/releases/download/0.3.8/ForgeRelocation-0.3.8.jar"
+
+[update.github]
+slug = "GTNewHorizons/ForgeRelocation"
+tag = "0.3.8"
+regex = "^ForgeRelocation\\-.+\\.jar$"

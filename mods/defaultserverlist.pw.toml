@@ -1,9 +1,14 @@
-name = "defaultserverlist-1.7.4"
-filename = "defaultserverlist-1.7.4.jar"
+name = "defaultserverlist-1.8.1"
+filename = "defaultserverlist-1.8.1.jar"
 side = "client"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "e5006d437b784b4c8308f82a88601bddae44ddf29db23988f31cdc327a72c4f9"
-url = "https://github.com/GTNewHorizons/DefaultServerList/releases/download/1.7.4/defaultserverlist-1.7.4.jar"
+hash = "a0df00d2f1268421c787fce4f2ee136dea42c59625b75fd6cdc8e978b6c3ec14"
+url = "https://github.com/GTNewHorizons/DefaultServerList/releases/download/1.8.1/defaultserverlist-1.8.1.jar"
+
+[update.github]
+slug = "GTNewHorizons/DefaultServerList"
+tag = "1.8.1"
+regex = "^defaultserverlist\\-.+\\.jar$"

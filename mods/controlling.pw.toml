@@ -1,9 +1,14 @@
-name = "controlling-2.1.10"
-filename = "controlling-2.1.10.jar"
+name = "controlling-2.2.2"
+filename = "controlling-2.2.2.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "8ba7b6d8d0b23aa5efa759bd41751e651dc360c10a09b535b7d2c3ea94b4595b"
-url = "https://github.com/GTNewHorizons/Controlling/releases/download/2.1.10/controlling-2.1.10.jar"
+hash = "5481944aaa09cd577920aa886ae8b0caa97b9ba1f877d5f0d77279d8a2f0e754"
+url = "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.2/controlling-2.2.2.jar"
+
+[update.github]
+slug = "GTNewHorizons/Controlling"
+tag = "2.2.2"
+regex = "^controlling\\-.+\\.jar$"

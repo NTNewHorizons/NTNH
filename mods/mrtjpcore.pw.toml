@@ -1,9 +1,14 @@
-name = "MrTJPCore-1.3.7"
-filename = "MrTJPCore-1.3.7.jar"
+name = "MrTJPCore-1.4.1"
+filename = "MrTJPCore-1.4.1.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "bda0302e180ac34f41d05a872e07a3bfc161b91ac32a53b664104447a0f94726"
-url = "https://github.com/GTNewHorizons/MrTJPCore/releases/download/1.3.7/MrTJPCore-1.3.7.jar"
+hash = "1db8c710ab0cdcb7aa4236fe483d68841fd5690d02a75fc978e1b45ca8b4de50"
+url = "https://github.com/GTNewHorizons/MrTJPCore/releases/download/1.4.1/MrTJPCore-1.4.1.jar"
+
+[update.github]
+slug = "GTNewHorizons/MrTJPCore"
+tag = "1.4.1"
+regex = "^MrTJPCore\\-.+\\.jar$"

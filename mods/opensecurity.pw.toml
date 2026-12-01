@@ -1,9 +1,14 @@
-name = "opensecurity-1.2.2-GTNH"
-filename = "opensecurity-1.2.2-GTNH.jar"
+name = "opensecurity-1.3.0-GTNH"
+filename = "opensecurity-1.3.0-GTNH.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "7c4617caccbc3ccff63ae6cffbce7e7a9129be38b31db3111847b00d0988755f"
-url = "https://github.com/GTNewHorizons/OpenSecurity/releases/download/1.2.2-GTNH/opensecurity-1.2.2-GTNH.jar"
+hash = "ca9d1c1d7cc31eba75c2c7d75f02b4a2dcfa17617bdaa955d01a7b356808170e"
+url = "https://github.com/GTNewHorizons/OpenSecurity/releases/download/1.3.0-GTNH/opensecurity-1.3.0-GTNH.jar"
+
+[update.github]
+slug = "GTNewHorizons/OpenSecurity"
+tag = "1.3.0-GTNH"
+regex = "^opensecurity\\-.+\\.jar$"

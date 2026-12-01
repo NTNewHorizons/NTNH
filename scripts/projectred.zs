@@ -1,0 +1,1 @@
+recipes.addShaped(<ProjRed|Core:projectred.core.part:56> * 4, [[<ore:dustLapis>, <ore:dustMingrade>]]);

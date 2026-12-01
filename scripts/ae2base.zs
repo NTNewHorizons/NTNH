@@ -108,3 +108,5 @@ recipes.addShaped(<appliedenergistics2:tile.BlockCharger>, [[<ore:plateSextupleS
 recipes.remove(<appliedenergistics2:item.ItemMultiMaterial:68>);
 recipes.remove(<appliedenergistics2:item.ItemVoidStorageCell>);
 recipes.addShapeless(<appliedenergistics2:item.ItemVoidStorageCell>, [<hbm:item.black_hole>, <appliedenergistics2:item.ItemMultiMaterial:39>]);
+
+recipes.addShaped(<appliedenergistics2:tile.BlockStorageReshuffle>, [[<ore:plateSteel>, <appliedenergistics2:tile.BlockChest>, <ore:plateSteel>], [<ore:plateSteel>, <appliedenergistics2:tile.BlockFluix>, <ore:plateSteel>], [<ore:plateSteel>, <appliedenergistics2:tile.BlockCraftingStorage:1>, <ore:plateSteel>]]);

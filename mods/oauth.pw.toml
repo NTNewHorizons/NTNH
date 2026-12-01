@@ -1,9 +1,14 @@
-name = "oauth-1.3.4-GTNH"
-filename = "oauth-1.3.4-GTNH.jar"
+name = "oauth-1.4.0-GTNH"
+filename = "oauth-1.4.0-GTNH.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "cf4cbbd84fb66b8e5ec67d63dfbb7a0c9bc48ff6607af5967458d4583097ffeb"
-url = "https://github.com/GTNewHorizons/oauth/releases/download/1.3.4-GTNH/oauth-1.3.4-GTNH.jar"
+hash = "d544ca93f8b7ed574a26a319bf9d86358f5e4877397d6ec90bbd938596826b40"
+url = "https://github.com/GTNewHorizons/oauth/releases/download/1.4.0-GTNH/oauth-1.4.0-GTNH.jar"
+
+[update.github]
+slug = "GTNewHorizons/oauth"
+tag = "1.4.0-GTNH"
+regex = "^oauth\\-.+\\.jar$"
