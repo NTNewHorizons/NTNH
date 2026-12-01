@@ -55,6 +55,22 @@
 	* NEI shows Moxer recipes, and a dedicated handler builds crafting recipes for the exact mix you look up.
 * Added Cm-242, Cm-244, Cm-245, Cm-246, Cm-247, Bk-247, Cf-251, Cf-252, and Es-253 as smeltable materials.
 * ME Storage Reshuffle recipe
+* Redstone-over-radio calculation relay
+  * A simple RoR component that receives signals and uses them as variables in mathematical expressions
+  * Allows basic automated calculation without needing an AUTOCAL
+* Bog dirt
+  * Type of dirt that spawns occasionally in swamps
+  * Can be milled into dirt, peat briquettes (furnace fuel) or rarely inert anthrax
+* Anthrax
+  * Inert anthrax can either be duplicated or irradiated into mutated anthrax with a small chance
+  * Mutated anthrax can be used to make a brand new type of shotgun shell
+* Orbital anti-satellite platform
+  * A satellite that can fire missiles at other satellites
+* Satellite tracking radar
+  * Three tracking radars linked via ROR can detect satellites in orbit and generate targeting data
+  * Targeting data is what's used for anti-satellite platforms to shoot down satellites
+* Modular jetpack
+  * Not entirely finished, still lacking HUD elements, recipes and VFX
 
 
 
@@ -83,6 +99,25 @@
 * The Zirnox now accepts custom Zirnox fuel when shift-transferring
 * The PWR now correctly displays custom PWR fuel in its GUI
 * Removed Weather 2 (tornadoes and shi) mod until better implementation
+* The press and anvil recipes for turning ingots into plates now use autogen, meaning that plates from other mod materials can now be made, if they exist
+* RoR panels can now receive non-integer number signals, in which case the number is rounded to the nearest integer
+* All flamer variants grant a small amount of fire resistance when equipped
+* All flamer variants with a shield now grant a moderate resistance to explosion damage when equipped
+* Improved shift-click support for barrels, tanks, the mixer, the solidifer and the liquefactor
+* The search field on the recipe selector is now focused by default
+* Removed a few legacy blocks from the creative tab
+* Radioactive lava now also works for the geothermal heat exchanger
+* Added yet more QMAW pages
+* Removed the research reactor remote control block and the deprecated plate fuel items
+* Removed legacy bedrock ore items
+* Changed the red key recipe
+  * It is now made from a cracked key, one alexandrite and three pieces of selenium steel
+* Removed the unused coil strength stats from the legacy coil blocks
+* Flue gas can now be hydrotreated into sour gas and CO2
+* CO2 can now be hydrotreated into LPS and petroleum gas
+* Removed the syngas to solid fuel recipe in the pyrolysis oven, preventing a potential recipe collision when making tungsten carbide
+* Pedestals are now obtainable even without red rooms
+* Reworked singularities, there's now fewer variants, they use metadata, and they all originate from super dense matter which is made in the particle accelerator and processed further in the 0G assembler
 * Updated the main menu and loading screen backgrounds
 	* 24 new backgrounds!
 	* 41 total
@@ -114,6 +149,13 @@
 * Fixed the Thresher not replanting Pam's Harvestcraft crops
 * Finally fixed the framed storage drawers recipes
 * Fixed a crash when installing the modpack with Thaumcraft
+* Fixed panzerschreck reload taking 1.5 seconds longer than intended
+* Fixed an issue where empty ore dictionary names could cause recipes with nonexistant ingredients to be generated
+* Fixed incorrect port offsets for fluids on the chemical factory
+* Fixed drone crates having bad disease and not working with fluids
+* Fixed zirconium pile rod recipe being inconsistent in the anvil and assembly machine
+* Fixed a bunch of exploits
+  * Don't worry about it. Don't worry about it. *Don't worry about it.*
 
 
 
