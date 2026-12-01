@@ -5,16 +5,25 @@
       "questIDLow:4": 272
     },
     "1:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 186
+      "questIDHigh:4": -2195172694959568834,
+      "questIDLow:4": -5238694633867319409,
+      "type:1": 1
     },
     "2:10": {
       "questIDHigh:4": 0,
-      "questIDLow:4": 252
+      "questIDLow:4": 186
     },
     "3:10": {
       "questIDHigh:4": 0,
+      "questIDLow:4": 252
+    },
+    "4:10": {
+      "questIDHigh:4": 0,
       "questIDLow:4": 173
+    },
+    "5:10": {
+      "questIDHigh:4": -2605986321132862176,
+      "questIDLow:4": -6530016429603008347
     }
   },
   "properties:10": {
@@ -29,13 +38,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The §6Spark Singularity§r is a singularity made from combining all the types of singularities with §6Dineutronium§r.",
+      "desc:8": "The §6Spark Singularity§r is made in the §3Plasma Forge§r from a §6Singularity Container§r, 24 §6Spark Blend§r and a §6Sparkticle Capsule§r, with 4 000 mB of antischrabidium.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 0,
+        "Damage:2": 3,
         "OreDict:8": "",
-        "id:8": "hbm:item.singularity_spark"
+        "id:8": "hbm:item.singularity"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
@@ -78,16 +87,16 @@
       "autoConsume:1": 0,
       "consume:1": 0,
       "groupDetect:1": 0,
-      "ignoreNBT:1": 0,
+      "ignoreNBT:1": 1,
       "index:3": 0,
       "partialMatch:1": 1,
       "requireOnlyOneItem:1": 0,
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 3,
           "OreDict:8": "",
-          "id:8": "hbm:item.singularity_spark"
+          "id:8": "hbm:item.singularity"
         }
       },
       "taskID:8": "bq_standard:retrieval"

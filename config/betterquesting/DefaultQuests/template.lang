@@ -29,6 +29,10 @@ betterquesting.quest.0gF8gPwCSDmOeGw5qV__ag.desc=Most NTM ores are placed by the
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.name=Steam Engine
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.desc=The §3Steam Engine§r is an early game method of turning §bSteam§r into energy. It requires an external source to provide steam and a way to dump or reprocess the §bLow-Pressure Steam§r it produces. It only handles regular-pressure steam - denser steam needs a turbine.%n%nThe Steam Engine has an energy efficiency of §e85%%§r, making it better than the §3Stirling Engine§r. However, it still has a throughput limit as it can only hold up to 2000 mB of steam. Its maximum processing rate is 2000 mB/t, producing a considerable §e3400 HE/t§r or §e68 kHE/s§r. It is therefore the best generator available before §3Steam Turbines§r.%n%nA boiler being heated up by a heating oven using coal will produce §e17kHE/s§r.
 
+# Quest: Bog Dirt
+betterquesting.quest.1kfIcU18pgY2E8Xa-FMyaw.name=Bog Dirt
+betterquesting.quest.1kfIcU18pgY2E8Xa-FMyaw.desc=§6Bog Dirt§r spawns occasionally in swamps. Grind it in the §3Rock Mill§r: most of the time you get four §6Peat Briquettes§r, a good furnace fuel, otherwise plain dirt. Very rarely it releases §6Inert Anthrax Bacteria§r.
+
 # Quest: Automatic Thresher
 betterquesting.quest.3o6RE2fyQyaYt65j_dZ2HQ.name=Automatic Thresher
 betterquesting.quest.3o6RE2fyQyaYt65j_dZ2HQ.desc=The §3Automatic Thresher§r harvests crops such as §6Wheat§r, §6Hemp§r, §6Sugarcane§r, ect in a 7x7 area when supplied with fuel. It will eject all items from the back.%n%n[F1] for more information.
@@ -1577,6 +1581,10 @@ betterquesting.quest.TAA5pD3nQtG8acE_UYCf3g.desc=Muons against dark matter at a 
 betterquesting.quest.TDprpiPrRUOaFnW8JLtmXg.name=DFC Catalysts
 betterquesting.quest.TDprpiPrRUOaFnW8JLtmXg.desc=A blank catalyst is filled with a material and runes. The two catalysts in the core decide how the DFC behaves, and they fall into three groups:%n%n§6Copper, Beryllium, Cobalt, Lithium, Tungsten§r - +25%% power.%n§6Aluminium, Cerium, Iron, Niobium, Strontium§r - +15%% power and a flat power bonus.%n§6Caesium, Dineutronium, Euphemium, Schrabidium, Thorium§r - no multiplier, but the largest flat bonus.%n%nMost of them also trade heat for fuel use or the other way around - check the tooltip and pair them so the core stays stable.
 
+# Quest: Orbital Anti-Satellite Platform
+betterquesting.quest.UQufpsHp4KXfOZjGDjunAA.name=Orbital Anti-Satellite Platform
+betterquesting.quest.UQufpsHp4KXfOZjGDjunAA.desc=The §6Orbital Anti-Satellite Platform§r is a satellite that shoots other satellites. It is built around a sensor relay and launches empty - every delivered §6Anti-Satellite Missiles§r part loads two missiles, up to four.%n%nCommand it from a §3Satellite Ground Station§r with the targeting data from the tracking radars. Each shot uses one missile and hits half of the time; a destroyed satellite is gone for good.
+
 # Quest: Dark Matter Capsule
 betterquesting.quest.VSP5jYe9RDCm_1wK74ny1g.name=Dark Matter Capsule
 betterquesting.quest.VSP5jYe9RDCm_1wK74ny1g.desc=Two antischrabidium capsules at a momentum of 10,000 give §6Dark Matter§r. Its main use is the Exposure Chamber, where it turns plutonium ingots into §6euphemium§r.
@@ -1588,6 +1596,10 @@ betterquesting.quest.Z7AE9BtERMKxVRrSH2Zo3Q.desc=The §6Sensor Relay Satellite§
 # Quest: Particle Accelerator
 betterquesting.quest._nmJ1zrSQp22psctX6Uq2A.name=Particle Accelerator
 betterquesting.quest._nmJ1zrSQp22psctX6Uq2A.desc=The §3Particle Accelerator§r is a highly modular machine that uses high strength superconducting magnets to accelerate particles to relativistic speeds in order to collide them together. For recipes that demand high momentum, additional loops are needed. This quest serves as a guide on how to change the direction of particles.%n%nBelow is a miniature particle accelerator built for showcasing purposes. It is not connected to power or coolant and does not have any coils. It does not have RF cavities and uses two particle detectors as outputs. A compass is also provided in the image.%n%n[img height=1000]betterquesting:textures/QB_PA1.png[/img]%n%nAfter constructing your Particle Accelerator, assuming the beamlines face the right directions, head over to the magnet that bridges the first and second loops.%n%n[img height=1000]betterquesting:textures/QB_PA2.png[/img]%n%nOpen its GUI and configure the dipole magnet. The first line is for particles that have not reached the desired momentum. The second line is for particles that have reached the desired momentum. The third line is for particles that have reached the desired momentum AND are powered by redstone. The §cRed Line§r shows the direction the particle will travel towards and the §9Blue Line§r shows where the player is facing.%n%n[img height=1000]betterquesting:textures/QB_PA3.png[/img]%n%nMake sure that for this specific dipole magnet the third line has the particle orientation facing towards the second loop, NORTH in this case.%n%nAfter this, the redstone logic must be set in order to be able to turn the particle orientation when powered. Simply provide power underneath the dipole magnet as such. A redstone signal should only exist when a particle needs momentum greater than what the first tier of coil allows.%n%n[img height=1000]betterquesting:textures/QB_PA4.png[/img]%n%nHead over, WEST in this case, to the dipole magnet which is after the transitionary dipole and right before the detector, and which connects to the rest of the loop.%n%n[img height=1000]betterquesting:textures/QB_PA5.png[/img]%n%nOpen its GUI and configure it. Make sure the second line is facing towards the particle detector and the first line towards the other dipole magnets.%n%n[img height=1000]betterquesting:textures/QB_PA6.png[/img]%n%nDue to the complex and expansive nature of the particle accelerator, it is highly recommended that the wiki is checked out as it provides more information.%n%n[url]https://nucleartech.wiki/wiki/Particle_Accelerator[/url]%n%n§2This quest demands the most essential parts of the particle accelerator, and does not represent the amount needed for it to function.§r%n%nQuest requirements: Build a §3Particle Accelerator§r with at least two loops, two dipole magnets, and two particle detectors. Configure the first dipole magnet so its third line faces toward the second loop when powered by redstone. Configure the second dipole magnet so its second line faces the particle detector and its first line faces the other dipole magnets. Provide redstone power underneath the first dipole magnet. Visit the Particle Physics quest chapter.%n%n[F1] For more information.
+
+# Quest: Satellite Tracking Radar
+betterquesting.quest.bmRTwB6YD1NkDBP-DCh5pQ.name=Satellite Tracking Radar
+betterquesting.quest.bmRTwB6YD1NkDBP-DCh5pQ.desc=One §3Satellite Tracking Radar§r cannot do much on its own. Link three of them over RoR and set them to the primary, secondary and tertiary roles: together they scan the sky and slowly discover satellites in orbit. The further apart the radars are, the faster they work, up to 1 000 m.%n%nEvery discovered satellite gets §eTargeting Data§r - its exact orbital position, which is what an anti-satellite platform needs to shoot it down.
 
 # Quest: Rosenberg Pest Control Box
 betterquesting.quest.dE1MhW7WQaGmSYMqKRDc7A.name=Rosenberg Pest Control Box
@@ -1779,6 +1791,10 @@ betterquesting.quest.t2HnBelkRiKkjGv9JoKjLw.desc=§3AUTOCAL Automatic Calculator
 betterquesting.quest.ugWkuYphQCKCeelNsDvKJg.name=RoR Reader and Controller
 betterquesting.quest.ugWkuYphQCKCeelNsDvKJg.desc=The §3RoR Reader§r is attached directly to a machine and broadcasts values read from it - like tank fill levels or reactor heat - on a radio channel, without any extra sensors.%n%nThe §3RoR Controller§r works the other way around: it listens on a channel and sends the received commands to the machine it is attached to. Together they let you monitor and control your whole factory from a single control room.
 
+# Quest: Calculation Relay
+betterquesting.quest.v4FOWhxEAx_bgeYsHf5Y0w.name=Calculation Relay
+betterquesting.quest.v4FOWhxEAx_bgeYsHf5Y0w.desc=The §6Redstone-over-Radio Calculation Relay§r listens to several RoR channels at once and uses the received signals as variables in a mathematical expression you type into its GUI. Whenever one of the inputs changes, it calculates the result and sends it out on its own channel.%n%nWith polling enabled, channels that stop sending count as 0. Simple automated math no longer needs an §3AUTOCAL§r.
+
 # Quest: Logic Receiver
 betterquesting.quest.v7HxbdInTsWOGVEmy4zaow.name=Logic Receiver
 betterquesting.quest.v7HxbdInTsWOGVEmy4zaow.desc=The RoR §6Logic Receiver§r is an advanced receiver with an extended interface that lets you define conditions for when it should output a redstone signal. Instead of simply passing a signal through, it compares the received signal against constants you set, using operators such as MATCHES, DOES NOT MATCH, CONTAINS, DOES NOT CONTAIN, GREATER, GREATER OR EQUAL, LESS, and LESS OR EQUAL. Each condition is evaluated in order, and higher outputs take priority - you can flip the evaluation order with the button near the ID field.%n%nThis makes the Logic Receiver especially useful with the Item Counter, since item counts can exceed the normal redstone limit of 15. Set a condition like GREATER than 1000, and the receiver will output only when your container holds more than that many items.
@@ -1819,6 +1835,10 @@ betterquesting.quest.0aqrO0lsRdyMsaD1x302pw.desc=Tier 2 missiles use a §6Medium
 # Quest: Turret "Henry"
 betterquesting.quest.0ewDSw9YQtiDaJ2EoFe31A.name=Turret "Henry"
 betterquesting.quest.0ewDSw9YQtiDaJ2EoFe31A.desc=§3Henry§r is rocket artillery: it fires salvos of rockets from replaceable rocket pods and covers a huge area with explosions at long range.
+
+# Quest: Anthrax
+betterquesting.quest.1HYH3TKkQU_eojyRrt4kbw.name=Anthrax
+betterquesting.quest.1HYH3TKkQU_eojyRrt4kbw.desc=§6Inert Anthrax Bacteria§r come from milling bog dirt. They grow in the §3Chemical Plant§r on §6Growth Medium§r (sugar, sawdust and salient): one bacterium, one growth medium and water make two.%n%nAdd a cobalt-60 nugget to irradiate them instead. Only 1%% of the time you get §6Mutated Anthrax Bacteria§r - most of the batch dies, and four dead bacteria can be recycled into growth medium. Mutated bacteria grow the same way as inert ones.%n%nThe §3Ammo Press§r loads mutated anthrax into §612 Gauge Anthrax Shells§r, which poison and infect whatever they hit.
 
 # Quest: .22 Submachine Gun
 betterquesting.quest.2LONN5VkTSuxkyM09NYIog.name=.22 Submachine Gun
@@ -3827,23 +3847,3 @@ betterquesting.quest.dIUUo_wJTR6juTJGlEfuBQ.desc=The §6Siphon§r is a tool used
 # Quest: Brine Processing
 betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.name=Brine Processing
 betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.desc=§bBrine§r is extracted with a §3Derrick§r on the moons §eMun§r, §eMinmus§r and §eIke, and processed to obtain materials such as §6Nickel§r (purify pentlandite with brine), §6Copper§r and §6Sulfur§r, and fluids such as §bHydrogen§r and §bOxygen§r.
-
-# Quest: Calculation Relay
-betterquesting.quest.v4FOWhxEAx_bgeYsHf5Y0w.name=Calculation Relay
-betterquesting.quest.v4FOWhxEAx_bgeYsHf5Y0w.desc=The §6Redstone-over-Radio Calculation Relay§r listens to several RoR channels at once and uses the received signals as variables in a mathematical expression you type into its GUI. Whenever one of the inputs changes, it calculates the result and sends it out on its own channel.%n%nWith polling enabled, channels that stop sending count as 0. Simple automated math no longer needs an §3AUTOCAL§r.
-
-# Quest: Bog Dirt
-betterquesting.quest.1kfIcU18pgY2E8Xa-FMyaw.name=Bog Dirt
-betterquesting.quest.1kfIcU18pgY2E8Xa-FMyaw.desc=§6Bog Dirt§r spawns occasionally in swamps. Grind it in the §3Rock Mill§r: most of the time you get four §6Peat Briquettes§r, a good furnace fuel, otherwise plain dirt. Very rarely it releases §6Inert Anthrax Bacteria§r.
-
-# Quest: Anthrax
-betterquesting.quest.1HYH3TKkQU_eojyRrt4kbw.name=Anthrax
-betterquesting.quest.1HYH3TKkQU_eojyRrt4kbw.desc=§6Inert Anthrax Bacteria§r come from milling bog dirt. They grow in the §3Chemical Plant§r on §6Growth Medium§r (sugar, sawdust and salient): one bacterium, one growth medium and water make two.%n%nAdd a cobalt-60 nugget to irradiate them instead. Only 1%% of the time you get §6Mutated Anthrax Bacteria§r - most of the batch dies, and four dead bacteria can be recycled into growth medium. Mutated bacteria grow the same way as inert ones.%n%nThe §3Ammo Press§r loads mutated anthrax into §612 Gauge Anthrax Shells§r, which poison and infect whatever they hit.
-
-# Quest: Satellite Tracking Radar
-betterquesting.quest.bmRTwB6YD1NkDBP-DCh5pQ.name=Satellite Tracking Radar
-betterquesting.quest.bmRTwB6YD1NkDBP-DCh5pQ.desc=One §3Satellite Tracking Radar§r cannot do much on its own. Link three of them over RoR and set them to the primary, secondary and tertiary roles: together they scan the sky and slowly discover satellites in orbit. The further apart the radars are, the faster they work, up to 1 000 m.%n%nEvery discovered satellite gets §eTargeting Data§r - its exact orbital position, which is what an anti-satellite platform needs to shoot it down.
-
-# Quest: Orbital Anti-Satellite Platform
-betterquesting.quest.UQufpsHp4KXfOZjGDjunAA.name=Orbital Anti-Satellite Platform
-betterquesting.quest.UQufpsHp4KXfOZjGDjunAA.desc=The §6Orbital Anti-Satellite Platform§r is a satellite that shoots other satellites. It is built around a sensor relay and launches empty - every delivered §6Anti-Satellite Missiles§r part loads two missiles, up to four.%n%nCommand it from a §3Satellite Ground Station§r with the targeting data from the tracking radars. Each shot uses one missile and hits half of the time; a destroyed satellite is gone for good.

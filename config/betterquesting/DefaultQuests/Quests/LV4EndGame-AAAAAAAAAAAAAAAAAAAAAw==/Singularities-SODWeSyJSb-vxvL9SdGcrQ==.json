@@ -1,13 +1,27 @@
 {
   "preRequisites:9": {
     "0:10": {
+      "questIDHigh:4": -5427783828413726290,
+      "questIDLow:4": -5558476693263304964
+    },
+    "1:10": {
       "questIDHigh:4": 5371432744959951090,
       "questIDLow:4": -6664179536256124486,
       "type:1": 1
     },
-    "1:10": {
+    "2:10": {
+      "questIDHigh:4": -109905158396034403,
+      "questIDLow:4": -5285318114980582696,
+      "type:1": 1
+    },
+    "3:10": {
       "questIDHigh:4": 0,
       "questIDLow:4": 252
+    },
+    "4:10": {
+      "questIDHigh:4": 2662942327899570573,
+      "questIDLow:4": -8108376308900688964,
+      "type:1": 1
     }
   },
   "properties:10": {
@@ -22,7 +36,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A §6Singularity§r is made from euphemium, schrabidium-326 and an anti-schrabidium cell. Wrapped in CMB steel and magnetized tungsten it becomes a §6Counter-Resonant Singularity§r; with saturnite and power powder, a §6Superheated Resonating Singularity§r. All types together are needed for the spark singularity.\n\nSurrounded by §6Artificial Xen Crystals§r, a singularity becomes a §6Miniature Black Hole§r - the payload of the black hole missile.",
+      "desc:8": "Singularities all start as §6Super Dense Matter§r, made in the §3Particle Accelerator§r by firing a §6Copper Ion Capsule§r at a uranium-238 billet.\n\nThe §3Precision Assembly Machine§r packs it with schrabidium-326 dust, welded resistant alloy plates and dense BSCCO wire into an §6Orbital Assembly: Singularity Container§r. Send it to a §30G Assembler§r in orbit, and a few minutes later it comes back as a §6Singularity Container§r.\n\nIn the §3Plasma Forge§r a singularity container and 16 000 mB of stellar flux become a §6Black Hole§r container - the payload of the black hole missile.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -96,27 +110,22 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "hbm:item.singularity_counter_resonant"
+          "id:8": "hbm:item.singularity"
         },
         "1:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "hbm:item.singularity_super_heated"
+          "id:8": "hbm:item.orbital_assembly",
+          "tag:10": {}
         },
         "2:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 2,
           "OreDict:8": "",
-          "id:8": "hbm:item.crystal_xen"
-        },
-        "3:10": {
-          "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "hbm:item.black_hole"
+          "id:8": "hbm:item.singularity"
         }
       },
       "taskID:8": "bq_standard:optional_retrieval"
