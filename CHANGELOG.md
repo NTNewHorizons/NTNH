@@ -156,6 +156,7 @@
 * Fixed zirconium pile rod recipe being inconsistent in the anvil and assembly machine
 * Fixed a bunch of exploits
   * Don't worry about it. Don't worry about it. *Don't worry about it.*
+* Fixed an issue with enchanted books not showing their description
 
 
 
