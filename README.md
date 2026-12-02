@@ -23,10 +23,10 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>4911 🏆</span></td>
+<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5041 🏆</span></td>
 <td align="center"><a href="https://github.com/Rerserder"><img src="https://avatars.githubusercontent.com/u/251956539?v=4" width="50" alt="Rerserder"/></a><br/><sub><b>Rerserder</b></sub><br/><span>749 🏆</span></td>
-<td align="center"><a href="https://github.com/BufkaSecond"><img src="https://avatars.githubusercontent.com/u/190631137?v=4" width="50" alt="BufkaSecond"/></a><br/><sub><b>BufkaSecond</b></sub><br/><span>472 🏆</span></td>
-<td align="center"><a href="https://github.com/THOMASS47"><img src="https://avatars.githubusercontent.com/u/63131669?v=4" width="50" alt="THOMASS47"/></a><br/><sub><b>THOMASS47</b></sub><br/><span>110 🏆</span></td>
+<td align="center"><a href="https://github.com/BufkaSecond"><img src="https://avatars.githubusercontent.com/u/190631137?v=4" width="50" alt="BufkaSecond"/></a><br/><sub><b>BufkaSecond</b></sub><br/><span>476 🏆</span></td>
+<td align="center"><a href="https://github.com/THOMASS47"><img src="https://avatars.githubusercontent.com/u/63131669?v=4" width="50" alt="THOMASS47"/></a><br/><sub><b>THOMASS47</b></sub><br/><span>114 🏆</span></td>
 <td align="center"><a href="https://github.com/AniviaFlome"><img src="https://avatars.githubusercontent.com/u/66728147?v=4" width="50" alt="AniviaFlome"/></a><br/><sub><b>AniviaFlome</b></sub><br/><span>92 🏆</span></td>
 <td align="center"><a href="https://github.com/boubou19"><img src="https://avatars.githubusercontent.com/u/12850933?v=4" width="50" alt="boubou19"/></a><br/><sub><b>boubou19</b></sub><br/><span>39 🏆</span></td>
 <td align="center"><a href="https://github.com/Rt194646"><img src="https://avatars.githubusercontent.com/u/209053148?v=4" width="50" alt="Rt194646"/></a><br/><sub><b>Rt194646</b></sub><br/><span>31 🏆</span></td>
@@ -34,7 +34,7 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 <tr>
 <td align="center"><a href="https://github.com/bocan225"><img src="https://avatars.githubusercontent.com/u/209335201?v=4" width="50" alt="bocan225"/></a><br/><sub><b>bocan225</b></sub><br/><span>20 🏆</span></td>
 <td align="center"><a href="https://github.com/Tony20494"><img src="https://avatars.githubusercontent.com/u/205044951?v=4" width="50" alt="Tony20494"/></a><br/><sub><b>Tony20494</b></sub><br/><span>20 🏆</span></td>
-<td align="center"><a href="https://github.com/actions-user"><img src="https://avatars.githubusercontent.com/u/65916846?v=4" width="50" alt="actions-user"/></a><br/><sub><b>actions-user</b></sub><br/><span>16 🏆</span></td>
+<td align="center"><a href="https://github.com/actions-user"><img src="https://avatars.githubusercontent.com/u/65916846?v=4" width="50" alt="actions-user"/></a><br/><sub><b>actions-user</b></sub><br/><span>17 🏆</span></td>
 <td align="center"><a href="https://github.com/AxeleronPlay"><img src="https://avatars.githubusercontent.com/u/155234618?v=4" width="50" alt="AxeleronPlay"/></a><br/><sub><b>AxeleronPlay</b></sub><br/><span>8 🏆</span></td>
 <td align="center"><a href="https://github.com/Spagles"><img src="https://avatars.githubusercontent.com/u/106791090?v=4" width="50" alt="Spagles"/></a><br/><sub><b>Spagles</b></sub><br/><span>4 🏆</span></td>
 <td align="center"><a href="https://github.com/FOlkvangrField"><img src="https://avatars.githubusercontent.com/u/153828961?v=4" width="50" alt="FOlkvangrField"/></a><br/><sub><b>FOlkvangrField</b></sub><br/><span>3 🏆</span></td>
