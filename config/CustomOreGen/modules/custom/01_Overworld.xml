@@ -34,6 +34,13 @@
         <Biome name="Ice Mountains" />
     </Cloud>
 
+    <!-- Project Red ruby: corundum in metamorphic mountain rock -->
+    <Cloud name="RubyHills"
+           block="ProjRed|Exploration:projectred.exploration.ore:0" inherits="PresetBiomeCloudVerySmall">
+        <Biome name="Extreme Hills.*" />
+        <Biome name="Ice Mountains" />
+    </Cloud>
+
     <StandardGen name="DiamondHills"
                  block="minecraft:diamond_ore:0">
         <Setting name="Size" avg=":= 6 * oreSize" />
@@ -102,6 +109,12 @@
         <Biome name="Savanna.*" />
     </Cloud>
 
+    <!-- Project Red peridot: olivine from old volcanic plateaus -->
+    <Cloud name="PeridotSavanna"
+           block="ProjRed|Exploration:projectred.exploration.ore:2" inherits="PresetBiomeCloudVerySmall">
+        <Biome name="Savanna.*" />
+    </Cloud>
+
     <!-- === SWAMPLAND: biogenic deposits === -->
     <StandardGen name="LigniteSwampland"
                  block="hbm:tile.ore_lignite:0">
@@ -121,6 +134,13 @@
         <ReplacesOre block="stone" />
     </StandardGen>
 
+    <!-- Project Red sapphire: alluvial gems under swamps and rivers -->
+    <Cloud name="SapphireSwampRiver"
+           block="ProjRed|Exploration:projectred.exploration.ore:1" inherits="PresetBiomeCloudVerySmall">
+        <Biome name="Swampland.*" />
+        <Biome name=".*River" />
+    </Cloud>
+
     <!-- === PLAINS: alluvial & sedimentary iron / copper === -->
     <Cloud name="IronCloudPlains"
            block="minecraft:iron_ore:0" inherits="PresetBiomeCloudMedium">
@@ -131,6 +151,14 @@
 
     <Cloud name="CopperCloudPlains"
            block="hbm:tile.ore_copper:0" inherits="PresetBiomeCloudMedium">
+        <Biome name="Plains" />
+        <Biome name="Sunflower Plains" />
+        <Biome name="Ice Plains.*" />
+    </Cloud>
+
+    <!-- Project Red tin: cassiterite next to the plains copper -->
+    <Cloud name="TinCloudPlains"
+           block="ProjRed|Exploration:projectred.exploration.ore:4" inherits="PresetBiomeCloudSmall">
         <Biome name="Plains" />
         <Biome name="Sunflower Plains" />
         <Biome name="Ice Plains.*" />
