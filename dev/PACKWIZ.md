@@ -91,7 +91,7 @@ Use raw mode when Packwiz cannot distribute a mod, such as a mod that is not ope
 - Do not add the mod to `packwiz-sources.json`.
 - Add the JAR path to `RAW_MODS` in [`package-release.py`](package-release.py).
 
-Release packaging copies raw JARs into `overrides/mods/` for CurseForge and Modrinth, and into `mods/` for Native and MMC/Prism. The Native archive is also the Technic Platform package: it carries the Forge universal JAR as `bin/modpack.jar` (left out of MMC/Prism), so the Technic pack page should point to `.../releases/download/<tag>/NTNH-<tag>-Native.zip`.
+Release packaging copies raw JARs into `overrides/mods/` for CurseForge and Modrinth, and into `mods/` for Native and MMC/Prism.
 
 ## Update `packwiz-sources.json`
 

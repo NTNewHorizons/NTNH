@@ -27,21 +27,6 @@ MODRINTH="$OUTPUT_DIR/NTNH-$VERSION-Modrinth.mrpack"
 NATIVE="$OUTPUT_DIR/NTNH-$VERSION-Native.zip"
 MMC_PRISM="$OUTPUT_DIR/NTNH-$VERSION-MMC_Prism.zip"
 
-# The Native archive is also the Technic Platform package, which wants the
-# Forge universal JAR as bin/modpack.jar (1.7.10).
-MC_VERSION="$(awk -F '"' '/^minecraft = / { print $2; exit }' pack.toml)"
-FORGE_VERSION="$(awk -F '"' '/^forge = / { print $2; exit }' pack.toml)"
-FORGE_ID="$MC_VERSION-$FORGE_VERSION-$MC_VERSION"
-FORGE_URL="https://maven.minecraftforge.net/net/minecraftforge/forge/$FORGE_ID/forge-$FORGE_ID-universal.jar"
-FORGE_JAR="${XDG_CACHE_HOME:-$HOME/.cache}/ntnh/forge-$FORGE_ID-universal.jar"
-if [[ ! -f "$FORGE_JAR" ]]; then
-  mkdir -p "$(dirname "$FORGE_JAR")"
-  curl -fsSL --retry 3 -o "$FORGE_JAR.part" "$FORGE_URL"
-  FORGE_SHA1="$(curl -fsSL --retry 3 "$FORGE_URL.sha1" | tr -d '[:space:]')"
-  echo "$FORGE_SHA1  $FORGE_JAR.part" | sha1sum -c -
-  mv "$FORGE_JAR.part" "$FORGE_JAR"
-fi
-
 "$PACKWIZ_BIN" curseforge export -o "$CURSEFORGE"
 # The Modrinth package is distributed via GitHub Releases for Prism Launcher,
 # not uploaded directly to Modrinth.com. Keep domain restrictions disabled so
@@ -52,5 +37,4 @@ python3 dev/package-release.py \
   --curseforge "$CURSEFORGE" \
   --modrinth "$MODRINTH" \
   --native "$NATIVE" \
-  --mmc-prism "$MMC_PRISM" \
-  --forge-jar "$FORGE_JAR"
+  --mmc-prism "$MMC_PRISM"
