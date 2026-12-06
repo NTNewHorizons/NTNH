@@ -6,6 +6,7 @@
 <ConfigSection>
 
     <!-- === Mun (Dimension 15, Host Rock: moon_rock, Ore Meta :2) === -->
+    <IfCondition condition=':= dimension.id = 15'>
     <CloudPreset name="PresetMun">
         <Setting name="DistributionFrequency" avg=":= 0.03 * oreFreq" />
         <Setting name="CloudRadius" avg=":= 14 * oreSize" range=":= 4 * oreSize" />
@@ -39,8 +40,10 @@
     <Cloud name="Mun_Fluorite" block="hbm:tile.ore_fluorite:2" inherits="PresetMun">
         <Setting name="CloudHeight" avg="35" range="10" type="uniform" />
     </Cloud>
+    </IfCondition>
 
     <!-- === Minmus (Dimension 21, Host Rock: minmus_stone, Ore Meta :3) === -->
+    <IfCondition condition=':= dimension.id = 21'>
     <CloudPreset name="PresetMinmus">
         <Setting name="DistributionFrequency" avg=":= 0.04 * oreFreq" />
         <Setting name="CloudRadius" avg=":= 12 * oreSize" range=":= 4 * oreSize" />
@@ -67,5 +70,6 @@
     <Cloud name="Minmus_quartz" block="hbm:tile.ore_quartz:3" inherits="PresetMinmus">
         <Setting name="CloudHeight" avg="25" range="10" type="uniform" />
     </Cloud>
+    </IfCondition>
 
 </ConfigSection>

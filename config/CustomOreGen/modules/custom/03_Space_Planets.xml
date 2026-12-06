@@ -5,6 +5,7 @@
 <ConfigSection>
 
     <!-- === Duna (Dimension 16, Host Rock: duna_rock, Ore Meta :4) === -->
+    <IfCondition condition=':= dimension.id = 16'>
         <VeinsPreset name="PresetDuna" branchType="Bezier">
             <Setting name="MotherlodeFrequency" avg=":= 0.04 * oreFreq" />
             <Setting name="MotherlodeHeight" avg="35" range="20" type="uniform" />
@@ -36,8 +37,10 @@
         <Veins name="Duna_zinc" block="hbm:tile.ore_zinc:4" inherits="PresetDuna" />
         <Veins name="Duna_Aluminium" block="hbm:tile.ore_aluminium:4" inherits="PresetDuna" />
         <Veins name="Duna_Tungsten" block="hbm:tile.ore_tungsten:4" inherits="PresetDuna" />
+    </IfCondition>
 
     <!-- === Ike (Dimension 17, Host Rock: ike_stone, Ore Meta :8) === -->
+    <IfCondition condition=':= dimension.id = 17'>
         <VeinsPreset name="PresetIke" branchType="Bezier">
             <Setting name="MotherlodeFrequency" avg=":= 0.05 * oreFreq" />
             <Setting name="MotherlodeHeight" avg="35" range="20" type="uniform" />
@@ -59,8 +62,10 @@
         <Veins name="Ike_Uranium" block="hbm:tile.ore_uranium:8" inherits="PresetIke" />
         <Veins name="Ike_Plutonium" block="hbm:tile.ore_plutonium:8" inherits="PresetIke" />
         <Veins name="Ike_lanthanium" block="hbm:tile.ore_lanthanium:8" inherits="PresetIke" />
+    </IfCondition>
 
     <!-- === Laythe (Dimension 22, Host Rock: stone_laythe / stone, Ore Meta :9) === -->
+    <IfCondition condition=':= dimension.id = 22'>
         <CloudPreset name="PresetLaythe">
             <Setting name="DistributionFrequency" avg=":= 0.02 * oreFreq" />
             <!-- Safe radius <= 28 (was 40 range 20) -->
@@ -88,8 +93,10 @@
         <Cloud name="Laythe_Tungsten" block="hbm:tile.ore_tungsten:9" inherits="PresetLaythe">
             <Setting name="CloudHeight" avg="15" range="5" type="uniform" />
         </Cloud>
+    </IfCondition>
 
     <!-- === Eve (Dimension 18, Host Rock: eve_rock, Ore Meta :7) === -->
+    <IfCondition condition=':= dimension.id = 18'>
         <CloudPreset name="PresetEve">
             <!-- Rebalanced frequency (was 0.8 * oreFreq!) -->
             <Setting name="DistributionFrequency" avg=":= 0.03 * oreFreq" />
@@ -129,8 +136,10 @@
         <Cloud name="Eve_Iodine" block="hbm:tile.ore_iodine:7" inherits="PresetEve">
             <Setting name="CloudHeight" avg="34" range="28" type="uniform" />
         </Cloud>
+    </IfCondition>
 
     <!-- === Dres (Dimension 19, Host Rock: dres_rock, Ore Meta :6) === -->
+    <IfCondition condition=':= dimension.id = 19'>
         <CloudPreset name="PresetDres">
             <!-- Rebalanced frequency (was 2.5 * oreFreq!) -->
             <Setting name="DistributionFrequency" avg=":= 0.03 * oreFreq" />
@@ -165,8 +174,10 @@
         <Cloud name="Dres_Niobium" block="hbm:tile.ore_niobium:6" inherits="PresetDres">
             <Setting name="CloudHeight" avg="35" range="15" type="uniform" />
         </Cloud>
+    </IfCondition>
 
     <!-- === Moho (Dimension 20, Host Rock: moho_stone, Ore Meta :5) === -->
+    <IfCondition condition=':= dimension.id = 20'>
         <CloudPreset name="PresetMoho">
             <Setting name="DistributionFrequency" avg=":= 0.01 * oreFreq" />
             <!-- Cascading worldgen fix: CloudRadius reduced from 100 to safe 22 (<= 28) -->
@@ -196,8 +207,10 @@
         <Cloud name="Moho_Phosphorus" block="hbm:tile.ore_fire:5" inherits="PresetMoho">
             <Setting name="CloudHeight" avg="50" range="10" type="uniform" />
         </Cloud>
+    </IfCondition>
 
     <!-- === Tekto (Dimension 24, Host Rock: basalt, Ore Meta :10) === -->
+    <IfCondition condition=':= dimension.id = 24'>
         <VeinsPreset name="PresetTekto" branchType="Bezier">
             <Setting name="MotherlodeFrequency" avg=":= 0.05 * oreFreq" />
             <Setting name="MotherlodeHeight" avg="32" range="25" type="uniform" />
@@ -231,5 +244,6 @@
         <Veins name="Tekto_Beryllium" block="hbm:tile.ore_beryllium:10" inherits="PresetTekto">
             <Setting name="MotherlodeHeight" avg="55" range="10" type="uniform" />
         </Veins>
+    </IfCondition>
 
 </ConfigSection>
