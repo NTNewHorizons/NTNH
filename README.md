@@ -23,7 +23,7 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5231 🏆</span></td>
+<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5235 🏆</span></td>
 <td align="center"><a href="https://github.com/Rerserder"><img src="https://avatars.githubusercontent.com/u/251956539?v=4" width="50" alt="Rerserder"/></a><br/><sub><b>Rerserder</b></sub><br/><span>749 🏆</span></td>
 <td align="center"><a href="https://github.com/BufkaSecond"><img src="https://avatars.githubusercontent.com/u/190631137?v=4" width="50" alt="BufkaSecond"/></a><br/><sub><b>BufkaSecond</b></sub><br/><span>481 🏆</span></td>
 <td align="center"><a href="https://github.com/THOMASS47"><img src="https://avatars.githubusercontent.com/u/63131669?v=4" width="50" alt="THOMASS47"/></a><br/><sub><b>THOMASS47</b></sub><br/><span>119 🏆</span></td>
