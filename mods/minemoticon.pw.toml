@@ -1,13 +1,14 @@
-name = "minemoticon-51385c9-snapshot"
-filename = "minemoticon-51385c9-snapshot.jar"
+name = "minemoticon-9ee9760-snapshot"
+filename = "minemoticon-9ee9760-snapshot.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "e2bf0ae32415dddfc6fd1152e04d4c63863f52a2a6bb41c1261c85fb93776792"
-url = "https://cdn.modrinth.com/data/WoT4wT9N/versions/5bbzh2Zv/minemoticon-51385c9-snapshot.jar"
+hash = "b1bc5aecfcfe9436a17f932b1b6eaee94a9c23e2ab751522aa9427f797a00af5"
+url = "https://github.com/AngelicIndustries/minemoticon/releases/download/9ee9760-snapshot/minemoticon-9ee9760-snapshot.jar"
 
-[update.modrinth]
-mod-id = "WoT4wT9N"
-version = "5bbzh2Zv"
+[update.github]
+slug = "AngelicIndustries/minemoticon"
+tag = "9ee9760-snapshot"
+regex = "^minemoticon\\-[^-]+\\-snapshot\\.jar$"

@@ -1,4 +1,5 @@
 {
+  "config_version": 1,
   "quality": {
     "biome_blend_radius": 3,
     "biome_blend_mode": "FANCY",
@@ -12,7 +13,7 @@
   "advanced": {
     "vsync_mode": "OFF",
     "use_vertex_array_objects": true,
-    "multi_draw_mode": "INDIRECT",
+    "multi_draw_mode": "AUTO",
     "use_particle_culling": true,
     "allow_direct_memory_access": true,
     "ignore_driver_blacklist": false,
@@ -30,7 +31,9 @@
     "section_gated_tesr_culling": false,
     "use_fog_occlusion": true,
     "use_block_face_culling": true,
+    "use_hidden_fluid_culling": true,
     "use_compact_vertex_format": true,
+    "use_vertex_pulling": true,
     "translucency_mode": "FAST",
     "block_entities_before_translucent_terrain": true,
     "use_render_pass_optimization": true,

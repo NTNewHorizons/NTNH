@@ -1,13 +1,14 @@
-name = "anextratouch-0.0.12"
-filename = "anextratouch-0.0.12.jar"
+name = "anextratouch-c49b5f4-snapshot"
+filename = "anextratouch-c49b5f4-snapshot.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "41c268028a4e787133515827cd70112ff6e9e9aa820ed5e586a1d0c8b2bf57ba"
-url = "https://cdn.modrinth.com/data/acK1ivYX/versions/JYIJrPLm/anextratouch-0.0.12.jar"
+hash = "52915ad9602e61073fe01e39145dda15391821dcc18def4b5cdc96d8be7b6fcd"
+url = "https://github.com/AngelicIndustries/AnExtraTouch/releases/download/c49b5f4-snapshot/anextratouch-c49b5f4-snapshot.jar"
 
-[update.modrinth]
-mod-id = "acK1ivYX"
-version = "JYIJrPLm"
+[update.github]
+slug = "AngelicIndustries/AnExtraTouch"
+tag = "c49b5f4-snapshot"
+regex = "^anextratouch\\-[^-]+\\-snapshot\\.jar$"
