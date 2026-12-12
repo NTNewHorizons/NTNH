@@ -2,7 +2,12 @@
 
 ## What's changed?
 **Added**
-* 
+* ProjectRed questline
+* Little sounds for various things
+	* That includes:
+	* Typing in chat
+	* Clicking on an item in inventory
+	* Equipping an item
 
 
 
