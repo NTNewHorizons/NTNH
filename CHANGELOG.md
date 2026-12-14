@@ -8,11 +8,15 @@
 	* Typing in chat
 	* Clicking on an item in inventory
 	* Equipping an item
+* Metal Pipe SFX
 
 
 
 **Changed**
 * Some slight optimizations
+* Changed circuit stamp to the flat stamp in the AE2 silicon chip recipe
+	* Fixes an issue with conveyor press producing AE2 chips on occasion
+* Looking at a working Arc Welder without eye protection now has consequences
 
 
 
