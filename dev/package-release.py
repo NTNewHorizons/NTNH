@@ -28,6 +28,11 @@ NATIVE_EXCLUDES = {
     "packwiz-sources.json",
 }
 
+# The Native archive doubles as the Technic Platform package: Technic expects
+# the Forge universal JAR at bin/modpack.jar in the archive root (1.7.10).
+# Other launchers ignore bin/, and the MMC/Prism archive leaves it out.
+FORGE_ENTRY = "bin/modpack.jar"
+
 # Mods that cannot use Packwiz metadata (for example, a mod that is not
 # open-source yet). They stay as raw JARs in mods/ and are injected into every
 # release archive instead of being resolved from a Packwiz download source.
@@ -202,12 +207,17 @@ def native_files(sources_file, raw):
             yield relative, path
 
 
-def build_native_archive(archive, sources_file, raw):
+def build_native_archive(archive, sources_file, raw, forge_jar):
     archive.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(
         archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9, allowZip64=True
     ) as output:
+        entries = [(Path(FORGE_ENTRY), forge_jar)]
         for relative, path in native_files(sources_file, raw):
+            if relative.parts[0] == "bin":
+                raise RuntimeError(f"Tracked files must not live in bin/: {relative.as_posix()}")
+            entries.append((relative, path))
+        for relative, path in entries:
             info = zipfile.ZipInfo(relative.as_posix(), date_time=(1980, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
@@ -248,6 +258,8 @@ def build_mmc_prism_archive(archive, native, pack):
         target.writestr("instance.cfg", config)
         target.writestr("mmc-pack.json", json.dumps(components, indent=2) + "\n")
         for info in source.infolist():
+            if info.filename.startswith("bin/"):
+                continue
             copy_zip_entry(source, target, info, ".minecraft/" + info.filename)
 
 
@@ -255,12 +267,13 @@ def validate_mmc_prism_archive(archive, native, pack):
     with zipfile.ZipFile(archive) as output, zipfile.ZipFile(native) as source:
         if output.testzip() is not None:
             raise RuntimeError("MMC/Prism archive failed its integrity check")
+        payload = [info for info in source.infolist() if not info.filename.startswith("bin/")]
         expected = {"instance.cfg", "mmc-pack.json"} | {
-            ".minecraft/" + name for name in source.namelist()
+            ".minecraft/" + info.filename for info in payload
         }
         if len(output.namelist()) != len(expected) or set(output.namelist()) != expected:
             raise RuntimeError("MMC/Prism archive does not match the Native payload")
-        for info in source.infolist():
+        for info in payload:
             copied = output.getinfo(".minecraft/" + info.filename)
             if (copied.CRC, copied.file_size) != (info.CRC, info.file_size):
                 raise RuntimeError(f"MMC/Prism payload differs from Native: {info.filename}")
@@ -273,7 +286,7 @@ def validate_mmc_prism_archive(archive, native, pack):
             raise RuntimeError("MMC/Prism component versions do not match pack.toml")
 
 
-def validate_archives(curseforge, modrinth, native, sources_file, raw):
+def validate_archives(curseforge, modrinth, native, sources_file, raw, forge_jar):
     sources = json.loads(sources_file.read_text())
     expected_mods = len(sources)
     expected_raw = len(raw)
@@ -337,6 +350,10 @@ def validate_archives(curseforge, modrinth, native, sources_file, raw):
         names = archive.namelist()
         if any(name.endswith(".pw.toml") for name in names):
             raise RuntimeError("Native archive contains Packwiz metafiles")
+        if FORGE_ENTRY not in names:
+            raise RuntimeError(f"Native archive is missing {FORGE_ENTRY} (Technic)")
+        if archive.getinfo(FORGE_ENTRY).file_size != forge_jar.stat().st_size:
+            raise RuntimeError(f"Native {FORGE_ENTRY} does not match the Forge JAR")
         native_mods = [name for name in names if name.startswith("mods/") and name.endswith(".jar")]
         if len(native_mods) != expected_mods + expected_raw:
             raise RuntimeError(
@@ -357,6 +374,10 @@ def main():
     parser.add_argument("--modrinth", required=True, type=Path)
     parser.add_argument("--native", required=True, type=Path)
     parser.add_argument("--mmc-prism", required=True, type=Path)
+    parser.add_argument(
+        "--forge-jar", required=True, type=Path,
+        help="Forge universal JAR, shipped as bin/modpack.jar for Technic",
+    )
     parser.add_argument("--sources", default=ROOT / "packwiz-sources.json", type=Path)
     args = parser.parse_args()
 
@@ -373,8 +394,10 @@ def main():
     prefix_curseforge_overrides(args.curseforge, args.sources)
     inject_raw_mods(args.curseforge, raw, "overrides/mods")
     inject_raw_mods(args.modrinth, raw, "overrides/mods")
-    build_native_archive(args.native, args.sources, raw)
-    validate_archives(args.curseforge, args.modrinth, args.native, args.sources, raw)
+    build_native_archive(args.native, args.sources, raw, args.forge_jar)
+    validate_archives(
+        args.curseforge, args.modrinth, args.native, args.sources, raw, args.forge_jar
+    )
     build_mmc_prism_archive(args.mmc_prism, args.native, pack)
     validate_mmc_prism_archive(args.mmc_prism, args.native, pack)
 

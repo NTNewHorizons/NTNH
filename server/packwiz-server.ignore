@@ -26,8 +26,7 @@
 # Mod JARs use Packwiz metadata URLs instead of GitHub/LFS copies.
 /mods/*.jar
 /mods/*/*.jar
-# Raw mods (RAW_MODS in dev/package-release.py) have no Packwiz metadata;
-# distribute their JARs from the server pack.
+# Raw JARs with no Packwiz metadata; distribute them from the server pack.
 !/mods/immersivevehicleslegacy-*.jar
 !/mods/prospectingcraft-*.jar
 
