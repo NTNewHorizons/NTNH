@@ -28,7 +28,7 @@ fi
 declare -A LWJGL3IFY
 FETCHED="$(python3 "$ROOT/dev/lwjgl3ify.py" fetch)"
 while IFS='=' read -r key path; do
-  LWJGL3IFY[$key]="$path"
+  LWJGL3IFY[$key]="${path%$'\r'}"
 done <<< "$FETCHED"
 mkdir -p lwjgl3ify
 cp "${LWJGL3IFY[mod]}" lwjgl3ify/
