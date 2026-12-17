@@ -21,8 +21,6 @@ betterquesting.quest.-OxoBRz7Spqm0rVUNxRVpA.desc=The §3Stirling Engine§r uses 
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.name=Дополнительные жидкостные инструменты
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.desc=§6Сифон§r - это инструмент для извлечения входных жидкостей из механизма. При нажатии ПКМ по механизму, во входных резервуарах которого есть жидкость, будут заполнены любые бочки для жидкости, универсальные резервуары или пипетки (если количества жидкости не хватает, чтобы заполнить что-либо из перечисленного).%n%n§6Пипетки§r можно использовать для ввода определённого количества жидкости. ПКМ или Shift+ПКМ увеличивает или уменьшает количество жидкости.
 
-# Quest: Overworld Ores
-
 # Quest: Steam Engine
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.name=Паровой двигатель
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.desc=§3Паровой двигатель§r - это ранний способ превращения §bПара§r в энергию. Он требует внешнего источника пара и способа сброса или переработки производимого им §bПара низкого давления§r. Он обрабатывает только пар обычного давления - более плотный пар требует турбины.%n%nПаровой двигатель имеет энергетическую эффективность §e85%%§r, что делает его лучше §3Генератора Стирлинга§r. Однако у него по-прежнему есть ограничение пропускной способности, так как он может вмещать лишь до 2000 mB пара. Его максимальная скорость обработки составляет 2000 mB/t, и он вырабатывает значительные §e3400 HE/t§r или §e68 kHE/s§r. Поэтому он является лучшим генератором, доступным до §3Паровых турбин§r.%n%nБойлер, нагреваемый нагревательной печью, работающей на угле, будет производить §e17kHE/s§r.
@@ -379,8 +377,6 @@ betterquesting.quest.ceT8V2MeRz2u-FR9Uckarw.desc=Теперь, когда у в�
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.name=Александрит
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.desc=§6Александритовая руда§r встречается редко: небольшое скопление примерно в одном чанке из ста, между Y 10 и 15. Как и глубинные руды, её можно сломать только §3Шахтёрскими зарядами§r, и она даёт до двух самоцветов. Александрит также можно найти в Красных комнатах и сундуках подземелий.%n%nОн понадобится для §6Красного ключа§r, §3Телепортационного якоря§r и §6Силовой брони Оставшихся§r.
 
-# Quest: NOT FOR CASUALS
-
 # Quest: Numbers in the Corner?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.name=Циферки в углу?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.desc=What's with the §6numbers in the corner§r? That is the §dIn-Game Info (IGI)§r mod. Some of the info it gives is useful right away, some of it shines later on in progression.%n%nIf you want to hide it, type "§6/igi disable§r" in the chat. Type "§6/igi enable§r" if you want to turn it back on.%n%nThe command "§6/igi config§r" opens the configuration window to control its position, scale, and size.%n%nIf you need suggestions on solving TPS/FPS problems, feel free to ask for help in the NTNH Discord.
@@ -405,8 +401,6 @@ betterquesting.quest.hEFz_tYKQ964FfeHbV_cdQ.desc=Глубоко в Верхне�
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.name=Геологическая разведка
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.desc=This is an advanced mineral exploration technique for professional miners, providing very detailed information. The §3Geological Surveyor§r machine uses a controlled explosion to send seismic waves into the ground, and by analysing the echoes that come back, builds a map of underground ore densities.%n%nAs well as the Geological Surveyor itself, you will also need the following:%n%n1. At least 3 §3Geophones§r placed in a suitable arrangement around the Geological Surveyor. The geophones must be within 16 blocks of the Surveyor, but no closer than 8 blocks to the Surveyor or to each other.%n2. Supplies of §6Paper, Ink§r and §6Gunpowder§r in the appropriate slots of the Surveyor.%n%nWhen all the necessary conditions are satisfied, the Surveyor will show "§6Ready§r" in the GUI. The Surveyor is triggered by a button in its GUI or redstone signal.%n%nAnalysing the results and printing the map will take several seconds, during which time the machine will show a flashing §agreen light§r. When finished, two steady green lights will appear. Then the results can be seen at your World Map (default keybind is M).%n%nOn the left there is a button to toggle the geological survey map. Shift-clicking that button will open a selection menu, where you can select the ores that you want to be displayed.%n%nA §cred light§r indicates an error condition; open the GUI to find out more information.%n%n§2Note: there are several tiers of this machine, the higher the level is the more accurate the map is.
 
-# Quest: Earth? Fake news
-
 # Quest: Oily Sand
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.name=Пропитанный нефтью песок
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.desc=§6Пропитанный нефтью песок§r - поверхностный блок, который генерируется среди обычного песка, как правило, в пустынях. Он указывает на залежи §bБедроковой нефти§r прямо под ним - если вы нашли его, значит, под землёй есть нефть.%n%nИзмельчите загрязнённые после фрекинга блоки в §3Измельчителе§r, получив §6Нефтяные отходы§r, а затем обработайте их §bВысокоэффективным растворителем§r в §3Рудном окислителе§r, чтобы получить §6Мышьяк§r - очень важный материал середины игры.
@@ -419,9 +413,9 @@ betterquesting.quest.lYk_f5TfRQibVHlK-pUsIg.desc=Если заливать ка�
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.name=Кровавая Луна
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.desc=Мод §dRandomThings§r добавляет §cКровавую Луну§r - довольно редкое событие, во время которого появляется больше мобов, а игрок не может спать. Кровавые луны могут быть весьма полезны, если к ним подготовиться: так можно рано получить редкий дроп с мобов, например §6Коды запуска§r и §6Счётчики Гейгера§r.
 
-# Quest: The Actual Beginning
-betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=Настоящее начало
-betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=Теперь вы готовы полностью погрузиться в эту сборку! Приятной игры!
+# Quest: Metal Age
+betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=Эра металлов
+betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=§6Каменная эра§r позади - добро пожаловать в Эру металлов!%n%nЗадания появились и в других главах: §3Убей их всех§r, §3Строительство и декорирование§r, §3Арсенал§r, §3Applied Energistics 2§r и §3Советы и рекомендации§r. Загляните в список глав.%n%nСледующая цель - §6Наковальня§r: на ней делается множество машин и деталей NTM.
 
 # Quest: Nether Resources
 betterquesting.quest.pJNXkzbKRLqVpvEPYsTqnA.name=Ресурсы Незера
@@ -1146,8 +1140,6 @@ betterquesting.quest.4HLGI5HyQtSw1G-iuwI0kg.desc=§3Промышленная т�
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.name=Криогенный дистиллятор
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.desc=§3Криогенный дистиллятор§r может разделять атмосферные газы на 4 полезные фракции - например, извлекая следовые количества §bАзота§r из атмосферы Дюны для получения почвы под посадку культур.%n%nЧто даёт каждая атмосфера:%n- §bСжатый воздух Дюны§r - углекислый газ, азот, аргон и кислород.%n- §bСжатый воздух Евы§r - перманганат калия, ртуть, ксенон и аммиак.%n- §bСжатый воздух Текто§r - хлорметан, хлор, природный газ и соляная кислота.%n- §bСжатый газ Сарнуса§r - водород, гелий-3, природный газ и азот.
 
-# Quest: Teleporter
-
 # Quest: Orrery
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.name=Планетарий
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.desc=§3Планетарий§r - действующая модель Солнечной системы. Поставьте его в центре управления полётами, чтобы видеть, где сейчас находится каждое тело.
@@ -1657,8 +1649,6 @@ betterquesting.quest.mOunuBA3TAO99IfkAqJSwQ.desc=Не всё, что добав�
 # Quest: Status Effects
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.name=Эффекты состояния
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.desc=NTM добавляет свои эффекты состояния. Большинство из них - плохие новости.%n%n- §cПорча§r - от блоков порчи и оружия с порчей. Пока действует, случайно наносит урон.%n- §aЗаражённое порчей сердце§r - если существо с Порчей попадает во взрыв Заражённого порчей крипера, Порча превращается в этот эффект. На час вы получаете иммунитет к радиации.%n- §cОтравление свинцом§r - постепенно наносит урон. Его вызывают свинцовые пули и разрушение блоков в воздухе, загрязнённом тяжёлыми металлами, если на вас нет маски, фильтрующей мелкие частицы.%n- §cБелофосфорные ожоги§r - вы продолжаете гореть, вода не помогает.%n- §cИзлучение§r - от радиоактивных осадков, продолжает добавлять радиацию.%n- §cПослезельевая болезнь§r - после §6Травяной пасты§r 10 минут нельзя использовать таблетки, энергетики, фляги и инъекторы.%n- §cСкольжение§r - вы скользите и роняете вещи.%n- §c! ! !§r - когда эффект заканчивается, вы взрываетесь.%n- §aСтабильность§r - от §6Таблеток энтерамина§r, защищает от дигамма-радиации.%n- §aАмброзия§r - странный эффект от одной фляжки. Не испытывайте с ней удачу.%n%nМолоко снимает большинство ванильных эффектов, но не все эти. Модификация брони §6Бутылка паучьего молока§r снимает плохие эффекты за вас.
-
-# Quest: Infinite Water Sources
 
 # Quest: Tool Abilities
 betterquesting.quest.y4ZjfXhYQnCkHioZVaXGuA.name=Способности инструментов
@@ -4122,7 +4112,3 @@ betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=§6Оружейная стал�
 
 
 ### Quests in no quest lines ###
-
-# Quest: Additional Fluid Tools
-
-# Quest: Brine Processing
