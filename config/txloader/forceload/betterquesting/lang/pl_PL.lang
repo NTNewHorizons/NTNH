@@ -21,6 +21,10 @@ betterquesting.quest.-OxoBRz7Spqm0rVUNxRVpA.desc=The §3Stirling Engine§r uses 
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.name=Dodatkowe narzędzia płynne
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.desc=§7Siphon§r jest narzędziem używanym do wydobywania płynów wejściowych z maszyny. Kliknięcie prawym przyciskiem myszy na maszynę z zawartością w zbiornikach wejściowych spowoduje wypełnienie luf płynnych, zbiorniki uniwersalne lub pipety (jeżeli ilość płynu nie może wypełnić żadnej z poprzednich opcji).%n%n§6Pipety§r mogą być używane do wprowadzania określonych ilości płynów. Kliknij prawym przyciskiem myszy lub Shift-Prawy przycisk myszy zwiększy lub zmniejszy ilość płynów.
 
+# Quest: Overworld Ores
+betterquesting.quest.0gF8gPwCSDmOeGw5qV__ag.name=Overworld Ores
+betterquesting.quest.0gF8gPwCSDmOeGw5qV__ag.desc=Most NTM ores are placed by the Custom Ore Generation mod in large veins. Check the Guide Book table for their heights. The same table lists the §6Tin§r, §6Ruby§r, §6Sapphire§r and §6Peridot§r ores from §3Project Red§r. Besides the ore veins, the ground hides a few other things:%n%n- §6Resource layers§r - big 3D patches of §6Hematite§r, §6Malachite§r and §6Bauxite§r, plus §6Limestone§r veins. Iron, copper and aluminium in bulk.%n- §6Sulfur caves§r with sulfurous stone and pools of sulfuric acid, and §6asbestos caves§r full of Chrysotile. Do not mine the latter without a mask.%n- §6Gas pockets§r between Y 30 and 40. §cFlammable gas§r ignites from fire, lava or a torch, §cexplosive gas§r blows up. Do not carry torches into caves full of it.%n- §6Alexandrite Ore§r - a rare gem between Y 10 and 15, which only Mining Charges can break.%n- §6Tar Sand§r fields in deserts, a source of bitumen.%n- Natural §6Sellafite§r craters in deserts - highly radioactive.
+
 # Quest: Steam Engine
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.name=Maszyna Parowa
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.desc=§3Silnik Parowy§r to wczesna metoda w grze zamiany §bPary§r w energię. Wymaga zewnętrznego źródła dostarczającego parę oraz sposobu na odprowadzenie lub ponowne przetworzenie wytwarzanej §bPary niskociśnieniowej§r Obsługuje tylko parę o normalnym ciśnieniu – gęstsza para wymaga turbiny.%n%nSilnik Parowy ma sprawność energetyczną §e85%%§r dzięki czemu jest lepszy od §3Silnika Stirlinga§r. Nadal jednak ma limit przepustowości, ponieważ może pomieścić maksymalnie 2000 mB pary. Jego maksymalna szybkość przetwarzania wynosi 2000 mB/t, co daje znaczne §e3400 HE/t§r lub §e68 kHE/s§r. Jest więc najlepszym generatorem dostępnym przed §3Turbinami Parowymi§r.%n%nKocioł podgrzewany przez piec grzewczy opalany węglem będzie wytwarzał §e17kHE/s§r.
@@ -377,6 +381,10 @@ betterquesting.quest.ceT8V2MeRz2u-FR9Uckarw.desc=Now, as you have a better anvil
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.name=Alexandrite
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.desc=§6Alexandrite Ore§r is rare: a small cluster in roughly one chunk out of a hundred, between Y 10 and 15. Like depth ores, it can only be broken with §3Mining Charges§r, and it drops up to two gems. Alexandrite can also turn up in Red Rooms and dungeon chests.%n%nYou will need it for the §6Red Key§r, the §3Teleportation Anchor§r and the §6Remnants Power Armor§r.
 
+# Quest: NOT FOR CASUALS
+betterquesting.quest.dvDFzAjEQVucAjcynrfkhA.name=NOT FOR CASUALS
+betterquesting.quest.dvDFzAjEQVucAjcynrfkhA.desc=This modpack is §cHARD§r and constantly get updates, so be ready to get your ass beaten.
+
 # Quest: Numbers in the Corner?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.name=Numbers in the Corner?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.desc=What's with the §6numbers in the corner§r? That is the §dIn-Game Info (IGI)§r mod. Some of the info it gives is useful right away, some of it shines later on in progression.%n%nIf you want to hide it, type "§6/igi disable§r" in the chat. Type "§6/igi enable§r" if you want to turn it back on.%n%nThe command "§6/igi config§r" opens the configuration window to control its position, scale, and size.%n%nIf you need suggestions on solving TPS/FPS problems, feel free to ask for help in the NTNH Discord.
@@ -401,6 +409,10 @@ betterquesting.quest.hEFz_tYKQ964FfeHbV_cdQ.desc=Deep in the Overworld, roughly 
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.name=Geological Survey
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.desc=This is an advanced mineral exploration technique for professional miners, providing very detailed information. The §3Geological Surveyor§r machine uses a controlled explosion to send seismic waves into the ground, and by analysing the echoes that come back, builds a map of underground ore densities.%n%nAs well as the Geological Surveyor itself, you will also need the following:%n%n1. At least 3 §3Geophones§r placed in a suitable arrangement around the Geological Surveyor. The geophones must be within 16 blocks of the Surveyor, but no closer than 8 blocks to the Surveyor or to each other.%n2. Supplies of §6Paper, Ink§r and §6Gunpowder§r in the appropriate slots of the Surveyor.%n%nWhen all the necessary conditions are satisfied, the Surveyor will show "§6Ready§r" in the GUI. The Surveyor is triggered by a button in its GUI or redstone signal.%n%nAnalysing the results and printing the map will take several seconds, during which time the machine will show a flashing §agreen light§r. When finished, two steady green lights will appear. Then the results can be seen at your World Map (default keybind is M).%n%nOn the left there is a button to toggle the geological survey map. Shift-clicking that button will open a selection menu, where you can select the ores that you want to be displayed.%n%nA §cred light§r indicates an error condition; open the GUI to find out more information.%n%n§2Note: there are several tiers of this machine, the higher the level is the more accurate the map is.
 
+# Quest: Earth? Fake news
+betterquesting.quest.k52bjd5MTbefEXwVh0HLiw.name=Earth? Fake news
+betterquesting.quest.k52bjd5MTbefEXwVh0HLiw.desc=This modpack makes it possible to complete the entire game in §6Martian mode§r! If you notice any gaps in the progression or logic, please post in the #help channel on the NTNH Discord server.
+
 # Quest: Oily Sand
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.name=Oily Sand
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.desc=§6Oily Sand§r is a surface-level block that generates among normal sand, typically in deserts. It acts as a marker for §bBedrock Oil§r deposits directly beneath it - if you find it, there is oil underground.%n%nShred polluted blocks from fracking in a §3Shredder§r into §6oily scraps§r, then treat them with §bhigh-performance solvent§r in an §3Ore Acidizer§r to obtain §6Arsenic§r - a really important mid-game material.
@@ -413,7 +425,7 @@ betterquesting.quest.lYk_f5TfRQibVHlK-pUsIg.desc=Pouring every mold directly und
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.name=Blood Moon
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.desc=§dRandomThings§r adds §cBlood Moons§r, semi-rare events where mob spawning is increased and the player cant sleep. Blood Moons can be quite useful, if one is prepared, as rare mob drops such as §6Launch Codes§r and §6Geiger Counters§r can be obtained early on.
 
-# Quest: Metal Age
+# Quest: The Actual Beginning
 betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=The Actual Beginning
 betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=Now you are ready to fully begin your journey in this modpack! Happy gaming!
 
@@ -1140,6 +1152,10 @@ betterquesting.quest.4HLGI5HyQtSw1G-iuwI0kg.desc=The §3Industrial Greenhouse§r
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.name=Cryogenic Distillation Machine
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.desc=The §3Cryogenic Distillation Machine§r can split atmospheric gases into 4 useful fractions, like for example, taking trace amounts of §bNitrogen§r out of the Dunaian atmosphere to produce soil for planting crops.%n%nWhat you get from each atmosphere:%n- §bDuna Air§r - carbon dioxide, nitrogen, argon and oxygen.%n- §bEve Air§r - potassium permanganate, mercury, xenon and ammonia.%n- §bTekto Air§r - chloromethane, chlorine, natural gas and hydrochloric acid.%n- §bSarnus Gas§r - hydrogen, helium-3, natural gas and nitrogen.
 
+# Quest: Teleporter
+betterquesting.quest.8j7JCxPeSaaBqlOTrRGtCg.name=Teleporter
+betterquesting.quest.8j7JCxPeSaaBqlOTrRGtCg.desc=The §3Teleporter§r can be used to teleport players, and entities in general, to a specific location.%n%nRight-click a block with the §6Telelinker§r to set the desired exit position, then shift-click the teleporter with the telelinker to configure the teleporter.%n%n§2The teleporter is a one way trip so it is advised that multiple are made.%n%nInterdimensional teleportation using teleporters requires a very expensive type of fuel, so it is recommended that other teleportations methods are used, such as AE2 Spatial. For fuel-free same-dimension travel, see the §3Xenium Resonator Satellite§r quest.
+
 # Quest: Orrery
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.name=Orrery
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.desc=The §3Orrery§r is a working model of the solar system. Place it in your mission control to see where every body is right now.
@@ -1649,6 +1665,10 @@ betterquesting.quest.mOunuBA3TAO99IfkAqJSwQ.desc=Not everything NTM adds wants t
 # Quest: Status Effects
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.name=Status Effects
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.desc=NTM adds its own status effects. Most of them are bad news.%n%n- §cTainted§r - from taint blocks and taint weapons. Randomly hurts you while it lasts.%n- §aTainted Heart§r - if a tainted entity is caught in a Tainted Creeper's explosion, the taint turns into this. For an hour you are immune to radiation.%n- §cLead Poisoning§r - deals damage over time. You get it from lead bullets and from breaking blocks in air polluted with heavy metals, unless you wear a mask that filters fine particles.%n- §cPhosphorus Burns§r - you keep burning, water does not help.%n- §cContaminated§r - from fallout, keeps adding radiation.%n- §cPotion Sickness§r - after §6Herbal Paste§r you cannot use pills, energy drinks, canteens and injectors for 10 minutes.%n- §cButterfingers§r - you keep sliding and dropping things.%n- §c! ! !§r - you explode when it runs out.%n- §aStability§r - from §6Enteramine Pills§r, protects you from Digamma radiation.%n- §aAmbrosia§r - a strange effect from a certain flask. Do not push your luck with it.%n%nMilk removes most vanilla effects but not all of these. The §6Spider Milk§r armor mod clears bad effects for you.
+
+# Quest: Infinite Water Sources
+betterquesting.quest.xlNjQwC6S3S5o_B7nIciBQ.name=Infinite Water Sources
+betterquesting.quest.xlNjQwC6S3S5o_B7nIciBQ.desc=Tired of using buckets to give water to your machines? Try using water pumps or infinite water tanks!%n%nInfinite Water Tank will give 50mb/t%nLarge Infinite Water Tank will give 500mb/t%nPump will give 1000mb/t but requires steam to operate. Pumps must sit below Y:70; the Electric Groundwater Pump moves up to 10,000 mB/t.
 
 # Quest: Tool Abilities
 betterquesting.quest.y4ZjfXhYQnCkHioZVaXGuA.name=Tool Abilities
@@ -4112,3 +4132,11 @@ betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=§6Weapon steel§r is a steel a
 
 
 ### Quests in no quest lines ###
+
+# Quest: Additional Fluid Tools
+betterquesting.quest.dIUUo_wJTR6juTJGlEfuBQ.name=Additional Fluid Tools
+betterquesting.quest.dIUUo_wJTR6juTJGlEfuBQ.desc=The §6Siphon§r is a tool used to extract input fluids from a machine. Right-clicking a machine with content in its input tanks will fill any fluid barrels, universal tanks or pipettes (if the fluid amount cannot fill any of the previous options).%n%n§6Pipettes§r can be used to input specific amounts of fluids. Right-clicking or Shift-Right-clicking will increase or decrease the fluid amount.
+
+# Quest: Brine Processing
+betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.name=Brine Processing
+betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.desc=§bBrine§r is extracted with a §3Derrick§r on the moons §eMun§r, §eMinmus§r and §eIke§r, and processed to obtain materials such as §6Nickel§r (purify pentlandite with brine), §6Copper§r and §6Sulfur§r, and fluids such as §bHydrogen§r and §bOxygen§r.
