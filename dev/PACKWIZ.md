@@ -6,13 +6,7 @@ See the [official Packwiz documentation](https://packwiz.infra.link/) for comman
 
 ## Prerequisites
 
-Install Packwiz if necessary:
-
-```bash
-go install github.com/packwiz/packwiz@latest
-source ~/.bashrc
-packwiz list
-```
+Install Packwiz if necessary. Packwiz has no tagged releases; download the latest prebuilt binary for your system from [nightly.link](https://nightly.link/packwiz/packwiz/workflows/go/main) (see the [installation guide](https://packwiz.infra.link/installation/)) and put it on your `PATH`. The release workflows do the same through [`.github/actions/setup-packwiz`](../.github/actions/setup-packwiz/action.yml), and compile a pinned commit with Go only if that download fails.
 
 Useful commands:
 
@@ -93,6 +87,33 @@ Use raw mode when Packwiz cannot distribute a mod, such as a mod that is not ope
 - Unless the mod is client-only, add a `!/mods/<name>-*.jar` exception to [`server/packwiz-server.ignore`](../server/packwiz-server.ignore), or the server pack will not include it.
 
 Release packaging copies raw JARs into `overrides/mods/` for CurseForge and Modrinth, and into `mods/` for Native and MMC/Prism. The Native archive is also the Technic Platform package: it carries the Forge universal JAR as `bin/modpack.jar` (left out of MMC/Prism), so the Technic pack page should point to `.../releases/download/<tag>/NTNH-<tag>-Native.zip`.
+
+## Java 17+ (LWJGL3ify) builds
+
+Every release also gets a Java 17+ build of each package, made from the Java 8 one by [`package-release.py`](package-release.py):
+
+| Package | How it runs on Java 17+ |
+| --- | --- |
+| `NTNH-<version>-MMC_Prism-Java17.zip` | LWJGL3ify's instance components (`mmc-pack.json`, `patches/`, `libraries/`) replace LWJGL2, so the game starts directly on modern Java and Prism picks the runtime. |
+| `NTNH-<version>-CurseForge-Java17.zip` | `minecraft.patches` and `javaVersion` in `manifest.json`, with the patches in `overrides/`. The CurseForge app applies them the same way. |
+| `NTNH-<version>-Native-Java17.zip`, `NTNH-<version>-Modrinth-Java17.mrpack` | The mod JAR only. The game starts on Java 8 and LWJGL3ify asks which Java 17+ runtime to relaunch with. |
+| Server (NTNH-Server repo, release ZIP and Packwiz pack) | One package for both: [`server/sync.sh`](../server/sync.sh) adds `lwjgl3ify-forgePatches.jar`, `java9args.txt` and `lwjgl3ify/<mod>.jar`, and the NTNH-Server `start.sh` / `start.bat` launch through them when they find Java 17+. |
+
+LWJGL3ify is never part of the Java 8 pack: do not add it with Packwiz or to `packwiz-sources.json` (the build fails if you do). Its version is pinned in [`lwjgl3ify.json`](lwjgl3ify.json). To update it, change `version` and the file names there, then run:
+
+```bash
+python3 dev/lwjgl3ify.py fetch --update-hashes
+```
+
+Review the new hashes in the diff before committing.
+
+## Server sync
+
+[`server/sync.sh`](../server/sync.sh) copies the server side of the pack into an NTNH-Server checkout. `sync-server.yml` runs it for every release (into NTNH-Server `main`, then publishes the server release), and `sync-beta.yml` runs it nightly from `updates/upcoming` into the `beta` branch.
+
+- [`server/client-only.txt`](../server/client-only.txt): client-only mods and files, never copied to the server.
+- [`server/sync-exclude.txt`](../server/sync-exclude.txt): NTNH-only files (repository tooling), plus files that NTNH-Server owns (its start, install and update scripts, README, `libraries/`, server jars). The sync neither copies nor deletes them; change those in NTNH-Server.
+- [`server/packwiz-server.ignore`](../server/packwiz-server.ignore): becomes the server repo's `.packwizignore`.
 
 ## Update `packwiz-sources.json`
 

@@ -33,9 +33,6 @@ permissions:
   contents: write
   actions: write
 
-env:
-  PACKWIZ_VERSION: ef87d964f8cbd52b3b13ea42453ef322290e2b9e
-
 jobs:
   release:
     name: Build and publish packages
@@ -59,17 +56,16 @@ jobs:
           fi
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
 
+      # A shallow clone is enough: packaging only reads the current tree,
+      # and full history would download every JAR the repo ever tracked.
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: ${{ steps.target.outputs.branch }}
-          fetch-depth: 0
           lfs: true
 
-      - name: Pull Git LFS files
-        run: |
-          git lfs pull
-          git lfs fsck
+      - name: Verify Git LFS files
+        run: git lfs fsck
 
       - name: Read and validate version
         id: version
@@ -111,17 +107,22 @@ jobs:
           echo "extra_flag=$EXTRA_FLAG" >> "$GITHUB_OUTPUT"
           echo "prerelease=$PRERELEASE" >> "$GITHUB_OUTPUT"
 
-      - name: Set up Go
-        uses: actions/setup-go@v5
-        with:
-          go-version: '1.25.x'
+      - name: Set up Packwiz
+        uses: ./.github/actions/setup-packwiz
 
-      - name: Install Packwiz
-        run: go install github.com/packwiz/packwiz@${PACKWIZ_VERSION}
+      # Forge universal JAR and pinned LWJGL3ify files. Both are verified
+      # by hash on use, so a stale cache can only cost a re-download.
+      - name: Cache Forge and LWJGL3ify downloads
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ntnh
+          key: ntnh-downloads-${{ hashFiles('dev/lwjgl3ify.json') }}
+          restore-keys: ntnh-downloads-
 
       # build-packwiz.sh is the single entry point: it exports the
       # CurseForge and Modrinth archives, prefixes overrides, builds the
-      # Native and MMC/Prism archives, and validates everything. Do NOT
+      # Native and MMC/Prism archives, derives the Java 17+ (LWJGL3ify)
+      # variant of each, and validates everything. Do NOT
       # call package-release.py from here - that is already done inside
       # the script, and calling it again on an already-prefixed archive
       # makes every GTNH/NTNH override look missing.
@@ -130,25 +131,37 @@ jobs:
           VERSION: ${{ steps.version.outputs.version }}
         run: ./build-packwiz.sh
 
+      # Single list of release files, used by the upload and publish steps.
+      # Java 8 and Java 17+ (LWJGL3ify) builds for every distribution.
       - name: Verify package names
+        id: packages
         env:
           VERSION: ${{ steps.version.outputs.version }}
         run: |
-          test -f "dist/NTNH-$VERSION-CurseForge.zip"
-          test -f "dist/NTNH-$VERSION-Modrinth.mrpack"
-          test -f "dist/NTNH-$VERSION-Native.zip"
-          test -f "dist/NTNH-$VERSION-MMC_Prism.zip"
+          FILES=()
+          for name in CurseForge.zip Modrinth.mrpack Native.zip MMC_Prism.zip \
+                      CurseForge-Java17.zip Modrinth-Java17.mrpack Native-Java17.zip MMC_Prism-Java17.zip; do
+            file="dist/NTNH-$VERSION-$name"
+            test -f "$file" || { echo "Missing release package: $file" >&2; exit 1; }
+            FILES+=("$file")
+          done
+          {
+            echo "files<<EOF"
+            printf '%s\n' "${FILES[@]}"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+          ls -l "${FILES[@]}"
 
+      # Build artifacts are already on the release; keep this copy short-lived
+      # and skip recompressing the already compressed archives.
       - name: Upload workflow artifacts
         uses: actions/upload-artifact@v4
         with:
           name: NTNH-${{ steps.version.outputs.version }}
-          path: |
-            dist/NTNH-${{ steps.version.outputs.version }}-CurseForge.zip
-            dist/NTNH-${{ steps.version.outputs.version }}-Modrinth.mrpack
-            dist/NTNH-${{ steps.version.outputs.version }}-Native.zip
-            dist/NTNH-${{ steps.version.outputs.version }}-MMC_Prism.zip
+          path: ${{ steps.packages.outputs.files }}
           if-no-files-found: error
+          compression-level: 0
+          retention-days: 7
 
       # Use the default GITHUB_TOKEN rather than a PAT for the actual
       # release operations. GitHub does not start new workflow runs for
@@ -165,18 +178,13 @@ jobs:
       - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          VERSION: ${{ steps.version.outputs.version }}
+          FILE_LIST: ${{ steps.packages.outputs.files }}
           TAG: ${{ steps.release_info.outputs.tag }}
           TITLE: ${{ steps.release_info.outputs.title }}
           TARGET: ${{ steps.target.outputs.branch }}
           EXTRA_FLAG: ${{ steps.release_info.outputs.extra_flag }}
         run: |
-          FILES=(
-            "dist/NTNH-$VERSION-CurseForge.zip"
-            "dist/NTNH-$VERSION-Modrinth.mrpack"
-            "dist/NTNH-$VERSION-Native.zip"
-            "dist/NTNH-$VERSION-MMC_Prism.zip"
-          )
+          mapfile -t FILES <<< "$FILE_LIST"
 
           gh release create "$TAG" \
             "${FILES[@]}" \

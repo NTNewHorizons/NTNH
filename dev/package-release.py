@@ -8,6 +8,8 @@ import tempfile
 import tomllib
 import zipfile
 
+import lwjgl3ify  # dev/lwjgl3ify.py, next to this script
+
 
 ROOT = Path(__file__).resolve().parent.parent
 NATIVE_EXCLUDES = {
@@ -242,6 +244,10 @@ def inject_raw_mods(archive, raw, directory):
                 shutil.copyfileobj(input_file, output_file, length=1024 * 1024)
 
 
+def instance_config(name):
+    return f"[General]\nInstanceType=OneSix\nname={name}\niconKey=default\n"
+
+
 def build_mmc_prism_archive(archive, native, pack):
     components = {
         "formatVersion": 1,
@@ -250,7 +256,7 @@ def build_mmc_prism_archive(archive, native, pack):
             {"uid": "net.minecraftforge", "version": pack["versions"]["forge"]},
         ],
     }
-    config = f"[General]\nInstanceType=OneSix\nname=NTNH {pack['version']}\niconKey=default\n"
+    config = instance_config(f"NTNH {pack['version']}")
     archive.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(native) as source, zipfile.ZipFile(
         archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9, allowZip64=True
@@ -368,6 +374,174 @@ def validate_archives(curseforge, modrinth, native, sources_file, raw, forge_jar
             raise RuntimeError(f"Native archive is missing raw mod(s): {missing_raw}")
 
 
+# Java 17+ (LWJGL3ify) variants are built from the finished Java 8 archives.
+# MMC/Prism and CurseForge swap LWJGL2 for LWJGL3 through launcher patches, so
+# the game starts on modern Java directly. Native and Modrinth have no patch
+# mechanism: they only add the mod JAR, which starts on Java 8 and then shows
+# LWJGL3ify's window for picking a Java 17+ runtime to relaunch with.
+JAVA17_NAME_SUFFIX = " (Java 17+)"
+
+
+def _entry(name, data):
+    info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.external_attr = 0o100644 << 16
+    if isinstance(data, Path):
+        data = data.read_bytes()
+    return info, data
+
+
+def derive_archive(source, target, replace=None, add=None):
+    """Copy ``source`` to ``target``, swapping and appending entries.
+
+    ``replace`` maps names that must exist in ``source`` to new contents;
+    ``add`` maps names that must not exist yet. Contents are bytes or a Path.
+    The result is checked: every untouched entry must match ``source``.
+    """
+    replace = dict(replace or {})
+    add = dict(add or {})
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(source) as src, zipfile.ZipFile(
+        target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9, allowZip64=True
+    ) as out:
+        out.comment = src.comment
+        names = set(src.namelist())
+        missing = sorted(set(replace) - names)
+        if missing:
+            raise RuntimeError(f"{source.name} has no entry to replace: {missing}")
+        clashes = sorted(set(add) & names)
+        if clashes:
+            raise RuntimeError(f"{source.name} already contains: {clashes}")
+        for info in src.infolist():
+            if info.filename in replace:
+                out.writestr(*_entry(info.filename, replace[info.filename]))
+            else:
+                copy_zip_entry(src, out, info, info.filename)
+        for name, data in add.items():
+            out.writestr(*_entry(name, data))
+
+    with zipfile.ZipFile(target) as out, zipfile.ZipFile(source) as src:
+        if out.testzip() is not None:
+            raise RuntimeError(f"{target.name} failed its integrity check")
+        expected = set(src.namelist()) | set(add)
+        if set(out.namelist()) != expected:
+            raise RuntimeError(f"{target.name} entries do not match {source.name} plus additions")
+        for info in src.infolist():
+            if info.filename in replace:
+                continue
+            copied = out.getinfo(info.filename)
+            if (copied.CRC, copied.file_size) != (info.CRC, info.file_size):
+                raise RuntimeError(f"{target.name} differs from {source.name}: {info.filename}")
+
+
+def check_no_lwjgl3ify(archives, sources_file):
+    """The Java 8 builds must not carry LWJGL3ify: it is added per variant."""
+    def is_lwjgl3ify(path):
+        return PurePosixPath(path).name.lower().startswith("lwjgl3ify")
+
+    found = [item["path"] for item in json.loads(sources_file.read_text()) if is_lwjgl3ify(item["path"])]
+    for archive in archives:
+        with zipfile.ZipFile(archive) as source:
+            found += [
+                f"{archive.name}:{name}" for name in source.namelist()
+                if "/mods/" in f"/{name}" and is_lwjgl3ify(name)
+            ]
+    if found:
+        raise RuntimeError(
+            f"LWJGL3ify must not be part of the Java 8 pack ({found}). "
+            "It is pinned in dev/lwjgl3ify.json and added to the Java 17+ builds only."
+        )
+
+
+def read_lwjgl3ify(files, lock, pack):
+    """Read and sanity-check the pinned LWJGL3ify launcher files."""
+    version = lock["version"]
+    with zipfile.ZipFile(files["multimc"]) as multimc:
+        mmc_files = {
+            info.filename: multimc.read(info)
+            for info in multimc.infolist() if not info.is_dir()
+        }
+    components = json.loads(mmc_files["mmc-pack.json"])
+    versions = {item["uid"]: item.get("cachedVersion", item.get("version")) for item in components["components"]}
+    expected = {
+        "net.minecraft": pack["versions"]["minecraft"],
+        "net.minecraftforge": pack["versions"]["forge"],
+        "me.eigenraven.lwjgl3ify.forgepatches": version,
+        "me.eigenraven.lwjgl3ify.launchargs": version,
+    }
+    for uid, wanted in expected.items():
+        if versions.get(uid) != wanted:
+            raise RuntimeError(
+                f"LWJGL3ify {version} mmc-pack.json has {uid} {versions.get(uid)}, expected {wanted}"
+            )
+
+    with zipfile.ZipFile(files["curse"]) as curse:
+        additions = json.loads(curse.read("manifest-additions.json"))
+        curse_overrides = {
+            info.filename: curse.read(info)
+            for info in curse.infolist()
+            if not info.is_dir() and info.filename.startswith("overrides/")
+        }
+    minecraft = additions.get("minecraft")
+    if (
+        not isinstance(minecraft, dict)
+        or not isinstance(minecraft.get("javaVersion"), int)
+        or not isinstance(minecraft.get("patches"), list)
+    ):
+        raise RuntimeError("LWJGL3ify manifest-additions.json must define minecraft.javaVersion and patches")
+    for patch in minecraft["patches"]:
+        if f"overrides/{patch}" not in curse_overrides:
+            raise RuntimeError(f"LWJGL3ify curse.zip is missing patch {patch}")
+    for name in curse_overrides:
+        path = PurePosixPath(name)
+        if ".." in path.parts or "\\" in name or ":" in name:
+            raise RuntimeError(f"Unsafe path in LWJGL3ify curse.zip: {name}")
+    return mmc_files, minecraft, curse_overrides
+
+
+def build_java17_archives(args, pack, files, lock):
+    mod_jar = files["mod"]
+    mmc_files, curse_minecraft, curse_overrides = read_lwjgl3ify(files, lock, pack)
+    check_no_lwjgl3ify((args.curseforge, args.modrinth, args.native, args.mmc_prism), args.sources)
+
+    # CurseForge: the app reads minecraft.patches/javaVersion from the manifest
+    # and applies the same launcher patches as Prism (GTNH ships this way).
+    with zipfile.ZipFile(args.curseforge) as source:
+        manifest = json.loads(source.read("manifest.json"))
+    if manifest.get("overrides", "overrides") != "overrides":
+        raise RuntimeError("CurseForge manifest must use the overrides/ folder")
+    manifest["minecraft"].update(curse_minecraft)
+    manifest["name"] += JAVA17_NAME_SUFFIX
+    derive_archive(
+        args.curseforge, args.curseforge_java17,
+        replace={"manifest.json": json.dumps(manifest, indent=2).encode() + b"\n"},
+        add={**curse_overrides, f"overrides/mods/{mod_jar.name}": mod_jar},
+    )
+
+    # Modrinth: no launcher patch support, so ship the mod JAR (relauncher).
+    with zipfile.ZipFile(args.modrinth) as source:
+        index = json.loads(source.read("modrinth.index.json"))
+    index["name"] += JAVA17_NAME_SUFFIX
+    derive_archive(
+        args.modrinth, args.modrinth_java17,
+        replace={"modrinth.index.json": json.dumps(index, indent=2).encode() + b"\n"},
+        add={f"overrides/mods/{mod_jar.name}": mod_jar},
+    )
+
+    # Native: plain mod JAR (relauncher). bin/modpack.jar stays for Technic.
+    derive_archive(args.native, args.native_java17, add={f"mods/{mod_jar.name}": mod_jar})
+
+    # MMC/Prism: LWJGL3ify's own instance components (mmc-pack.json, patches/,
+    # libraries/) plus the mod JAR. Prism picks a Java 17+ runtime from them.
+    replace = {
+        "mmc-pack.json": mmc_files["mmc-pack.json"],
+        "instance.cfg": instance_config(f"NTNH {pack['version']}{JAVA17_NAME_SUFFIX}").encode(),
+    }
+    add = {name: data for name, data in mmc_files.items() if name not in replace}
+    add[f".minecraft/mods/{mod_jar.name}"] = mod_jar
+    derive_archive(args.mmc_prism, args.mmc_prism_java17, replace=replace, add=add)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Finish and validate NTNH release packages")
     parser.add_argument("--curseforge", required=True, type=Path)
@@ -378,17 +552,30 @@ def main():
         "--forge-jar", required=True, type=Path,
         help="Forge universal JAR, shipped as bin/modpack.jar for Technic",
     )
+    parser.add_argument("--curseforge-java17", required=True, type=Path)
+    parser.add_argument("--modrinth-java17", required=True, type=Path)
+    parser.add_argument("--native-java17", required=True, type=Path)
+    parser.add_argument("--mmc-prism-java17", required=True, type=Path)
+    parser.add_argument(
+        "--lwjgl3ify-dir", type=Path,
+        help="folder for the pinned LWJGL3ify files (default: the user cache)",
+    )
     parser.add_argument("--sources", default=ROOT / "packwiz-sources.json", type=Path)
     args = parser.parse_args()
 
     with (ROOT / "pack.toml").open("rb") as pack_file:
         pack = tomllib.load(pack_file)
     version = pack["version"]
-    for archive in (args.curseforge, args.modrinth, args.native, args.mmc_prism):
+    for archive in (
+        args.curseforge, args.modrinth, args.native, args.mmc_prism,
+        args.curseforge_java17, args.modrinth_java17, args.native_java17, args.mmc_prism_java17,
+    ):
         if version not in archive.name:
             raise RuntimeError(
                 f"Archive name does not contain pack version {version}: {archive.name}"
             )
+    # Fetch first: a download problem should fail before the slow packaging.
+    lwjgl3ify_files = lwjgl3ify.fetch(args.lwjgl3ify_dir)
 
     raw = tuple(raw_mod_paths(args.sources))
     prefix_curseforge_overrides(args.curseforge, args.sources)
@@ -400,6 +587,7 @@ def main():
     )
     build_mmc_prism_archive(args.mmc_prism, args.native, pack)
     validate_mmc_prism_archive(args.mmc_prism, args.native, pack)
+    build_java17_archives(args, pack, lwjgl3ify_files, lwjgl3ify.load_lock())
 
 
 if __name__ == "__main__":
