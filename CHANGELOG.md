@@ -25,6 +25,8 @@
 * Command history now saves your last 50 commands between sessions
 * World border support in ServerUtilities
 * Server rack hum
+* /worldborder backport
+	* Useful for server owners
 
 
 
@@ -52,6 +54,7 @@
 * Fixed vertex pulling on AMD graphics cards under Windows
 * Fixed a bunch of Armored Arms issues
 * Fixed custom ore generation rules for moons and planets applying outside their intended dimensions
+	* Should improve Chunk Generation performance
 * Fixed ghost blocks when instantly mining blocks
 * Fixed incorrect fluid colors in Extra Utilities drums
 * Fixed cape physics
