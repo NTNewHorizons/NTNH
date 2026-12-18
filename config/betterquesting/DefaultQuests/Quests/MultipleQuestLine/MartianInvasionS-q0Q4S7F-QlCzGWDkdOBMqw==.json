@@ -1,12 +1,12 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 253
+      "questIDHigh:4": -7790681663354027687,
+      "questIDLow:4": -6732569179568742511
     },
     "1:10": {
-      "questIDHigh:4": 7340950136418159549,
-      "questIDLow:4": -8718094580956053538
+      "questIDHigh:4": 0,
+      "questIDLow:4": 253
     }
   },
   "properties:10": {
@@ -21,7 +21,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The Martian Invasion Ship is a late-game boss which is killed to get the UFO Coin, used in crafting Gerald.\n\nIt can be summoned with the §6Martian Invasion Ship§r item from Bobmazon\u0027s §6Hidden Catalog§r. It also arrives on its own as the final wave of an Alien Invasion.",
+      "desc:8": "The §6Martian Invasion Ship§r is a late-game boss which is killed to get the §6UFO Coin§r, used in crafting Gerald.\n\nSummon it with the Martian Invasion Ship item from Bobmazon\u0027s §6Hidden Catalog§r, or face it as the final wave of an Alien Invasion.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -54,16 +54,16 @@
       "poem_text:8": "betterquesting:texts/end_poem",
       "questLogic:8": "AND",
       "repeatTime:3": -1,
-      "repeat_relative:1": 1,
+      "repeat_relative:1": 0,
       "simultaneous:1": 0,
       "snd_complete:8": "random.levelup",
       "snd_update:8": "random.levelup",
-      "taskLogic:8": "AND",
+      "taskLogic:8": "OR",
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": 4882281838826243584,
-  "questIDLow:4": -5314668707019453658,
+  "questIDHigh:4": -6105693297056005552,
+  "questIDLow:4": -5541291332173017941,
   "rewards:9": {
     "0:10": {
       "ignoreDisabled:1": 0,
@@ -95,6 +95,24 @@
   },
   "tasks:9": {
     "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.coin_ufo"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
       "damageType:8": "",
       "ignoreNBT:1": 1,
       "index:3": 1,

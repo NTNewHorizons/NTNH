@@ -1,12 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": -7790681663354027687,
-      "questIDLow:4": -6732569179568742511
-    },
-    "1:10": {
-      "questIDHigh:4": 0,
-      "questIDLow:4": 253
+      "questIDHigh:4": -493788123841541968,
+      "questIDLow:4": -5538283472159131745
     }
   },
   "properties:10": {
@@ -21,19 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "The Martian Invasion Ship is a late-game boss which is killed to get the §6UFO Coin§r, used in crafting Gerald. Summon it with the item from the §6Hidden Catalog§r, or face it as the final wave of an Alien Invasion.",
+      "desc:8": "§6Memory§r is like the §6CPU§r, an essential part in all computers.\n\nDepending on the CPU\u0027s architecture, the memory has a very essential effect on what a computer can and cannot do. For the standard Lua architecture, for example, it controls the actual amount of memory Lua scripts can use. This means that to run larger and more memory-intensive programs, you will need more memory.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 0,
+        "Damage:2": 1,
         "OreDict:8": "",
-        "id:8": "hbm:item.coin_ufo"
+        "id:8": "OpenComputers:item"
       },
       "isMain:1": 1,
       "isSilent:1": 0,
       "is_final:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "UFO",
+      "name:8": "Ram Altman",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -54,7 +50,7 @@
       "poem_text:8": "betterquesting:texts/end_poem",
       "questLogic:8": "AND",
       "repeatTime:3": -1,
-      "repeat_relative:1": 0,
+      "repeat_relative:1": 1,
       "simultaneous:1": 0,
       "snd_complete:8": "random.levelup",
       "snd_update:8": "random.levelup",
@@ -62,8 +58,8 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": -6105693297056005552,
-  "questIDLow:4": -5541291332173017941,
+  "questIDHigh:4": -341593343092636064,
+  "questIDLow:4": -8896224001389322568,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
@@ -77,9 +73,45 @@
       "requiredItems:9": {
         "0:10": {
           "Count:3": 1,
-          "Damage:2": 0,
+          "Damage:2": 1,
           "OreDict:8": "",
-          "id:8": "hbm:item.coin_ufo"
+          "id:8": "OpenComputers:item"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 2,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    },
+    "2:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 2,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 38,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item"
         }
       },
       "taskID:8": "bq_standard:retrieval"
