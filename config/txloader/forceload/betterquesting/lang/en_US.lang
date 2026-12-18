@@ -91,7 +91,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAABA.desc=The §3Presses§r are machines 
 
 # Quest: Blast Furnace
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAACQ.name=Blast Furnace
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAACQ.desc=The §3Blast Furnace§r is a furnace that only burns hot fuels like coal, coke or solid fuel, used to create different alloys out of two inputs. The main starter alloys are: §6Minecraft Grade Copper§r and §6Steel§r. Inserting §bHot Air Blast§r, made by putting §bCompressed Air§r in a §3Boiler§r, grants all recipes a §e3x§r boost.%n§bFlue Gas§r produced from operating the machine can be burnt for energy or vented into the atmosphere.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAACQ.desc=The §3Blast Furnace§r is a furnace that only burns hot fuels like coal, coke or solid fuel, used to create different alloys out of two inputs. The main starter alloys are: §6Minecraft Grade Copper§r and §6Steel§r. Inserting §bHot Air Blast§r, made by putting §bCompressed Air§r in a §3Boiler§r, grants all recipes a §e3x§r boost.%n§bFlue Gas§r produced from operating the machine can be burnt for energy or vented into the atmosphere.%n%nThe furnace itself is built from 32 §6Firebricks§r cast in the Tinkers smeltery. Once it runs, it makes firebricks on its own.
 
 # Quest: Trench Mask
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAADA.name=Trench Mask
@@ -247,7 +247,7 @@ betterquesting.quest.GOACXA8jRc-SMNzk2CsNUQ.desc=The §3Steel Furnace§r, unlike
 
 # Quest: Storage Crates
 betterquesting.quest.GqVnizZ6SZ63drxiAO5USg.name=Storage Crates
-betterquesting.quest.GqVnizZ6SZ63drxiAO5USg.desc=NTM crates have one big advantage over chests: when you break them, they keep their contents. Pick up a full crate and carry it to your new base in one inventory slot.%n%nThe §3Iron Crate§r has 36 slots, the §3Steel Crate§r 54. Larger crates follow later.%n%nBe careful with crates full of radioactive or hot items - their hazards still apply to you while you carry them.
+betterquesting.quest.GqVnizZ6SZ63drxiAO5USg.desc=NTM crates have one big advantage over chests: when you break them, they keep their contents. Pick up a full crate and carry it to your new base in one inventory slot.%n%nThe §3Iron Crate§r has 36 slots, the §3Steel Crate§r (which is available later, after making a Blast Furnace) 54. Larger crates follow later.%n%nBe careful with crates full of radioactive or hot items - their hazards still apply to you while you carry them.
 
 # Quest: Electric Furnace
 betterquesting.quest.HONUf7SQRl-jcf3BC5242A.name=Electric Furnace
@@ -337,10 +337,6 @@ betterquesting.quest.X4yceq_oTv2_nJuf1SMz_Q.desc=Bake coal or lignite in the §3
 betterquesting.quest.XNHsXFGWTvW9dhuen9iEFg.name=Radial Performance Engine
 betterquesting.quest.XNHsXFGWTvW9dhuen9iEFg.desc=The §3Radial Performance Engine§r is a combustion generator that converts liquid fuels into electrical power. It requires a minimum of §e3§r §6Combustion Engine Pistons§r to run, with up to §e9§r installed in its piston slots. Additional pistons increase both power output and fuel consumption linearly.%n%nThe engine accepts fuels of varying grades at different efficiency rates. §bHeating Oil§r and §bIndustrial Oil§r burn at §e75%%§r efficiency, §bPetroil§r at §e50%%§r, and §bDiesel§r and §bGasoline§r at §e25%%§r. Aviation fuels and gaseous fuels are not compatible. Power is output from the bottom face, and the engine stores up to §e250 kHE§r internally, or §e2.5 MHE§r when running §bNITAN§r.%n%nHowever, the engine is most efficient with the heaviest, least-refined feedstocks. Lighter refined fuels produce less power per mB despite their higher grade.%n%n§2The listed efficiency is a multiplier on each fuel's base combustion energy. Higher-grade fuels may have higher base energy, so check the HE/t display in the GUI before settling on a fuel.
 
-# Quest: Special Barrels
-betterquesting.quest.Z3PZSL9BSaWiFe-1PZAAwg.name=Special Barrels
-betterquesting.quest.Z3PZSL9BSaWiFe-1PZAAwg.desc=Not every fluid can go into a steel barrel.%n%n- The §6Safe Barrel§r holds 12,000 mB, but melts if you fill it with anything hot or corrosive.%n- A steel barrel filled with something §chighly corrosive§r corrodes and starts leaking.%n- The §6Technetium Steel Barrel§r holds 24,000 mB and takes highly corrosive fluids without damage.%n- Antimatter needs its own antimatter barrel. Anything else explodes.
-
 # Quest: Hazards
 betterquesting.quest.Zd1HNIsxSRees_4of0ezDw.name=Hazards
 betterquesting.quest.Zd1HNIsxSRees_4of0ezDw.desc=This mod adds several environmental hazards that will kill you if ignored.%n%n§6Radiation§r is measured in RAD. Effects begin at §e200 RAD§r and worsen steadily - instant death occurs at §c1000 RAD§r. Use a §6Geiger Counter§r to monitor your dose. Radiation-resistant armor and §6Rad-X§r reduce incoming RAD; a §3Player Decontaminator§r or §6Antirads§r remove accumulated dose.%n%n§lMesothelioma§r develops from asbestos exposure. Items tagged §c[Contains Asbestos]§r and certain blocks like Chrysotile release asbestos particles. Progresses to death if untreated.%n%n§lBlack Lung§r develops from coal dust exposure. Mining coal ore and carrying items tagged §c[Coal Dust]§r are the main sources. Also fatal.%n%nA gas mask protects against both mesothelioma and black lung simultaneously. Both diseases are cured by §6SIOX Cancer Medication§r or, early-game, §6Herbal Paste§r - the latter being weaker and carrying side effects.%n%n§lItem hazards§r - some items are dangerous just to carry:%n- §cHot§r items (plutonium-238, polonium-210, cobalt-60, white phosphorus, fresh nuclear waste, hot fuel debris) set you on fire unless you carry §6Tungsten Reachers§r or are wet.%n- §cHydroactive§r items (lithium, sodium, strontium, caesium) explode as soon as you get wet - rain included.%n- §cExplosive§r items (gunpowder, TNT, dynamite, propellants) go off if you catch fire.%n- §cBlinding§r items (schrabidium and its compounds) blind you unless you wear §6Protection Goggles§r or a gas mask.
@@ -373,6 +369,10 @@ betterquesting.quest.cUWyKdzATTSYaMg1MxZqYw.desc=The §3Firebox§r and the §3He
 betterquesting.quest.ceT8V2MeRz2u-FR9Uckarw.name=Recycling
 betterquesting.quest.ceT8V2MeRz2u-FR9Uckarw.desc=Now, as you have a better anvil, you can start §erecycling§r some stuff you may found in dungeons.
 
+# Quest: Basic Needs
+betterquesting.quest.ce_if16xTIGazL1ydm4byQ.name=Basic Needs
+betterquesting.quest.ce_if16xTIGazL1ydm4byQ.desc=Flint only gets you so far. Every base starts with two blocks: a §3Crafting Table§r and a §3Furnace§r.%n%nThe furnace is your workhorse for now:%n- smelts ores and sieve finds into ingots%n- cooks food, which fills you up far more than raw ingredients%n- turns logs into §6Charcoal§r, a fuel when coal is scarce%n- fires §6Grout§r into §6Seared Bricks§r for the Tinkers' smeltery%n%nWhere to go next:%n- §3Better Furnaces§r - faster furnaces from NTM and Et Futurum%n- §3Tool Workshop§r - modular Tinkers' tools, a big step up from flint%n- §3Ore Generation System§r - where the metals are%n%n§2Keep a stack of charcoal handy - you will burn a lot of it before you get to proper power.§r
+
 # Quest: Alexandrite
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.name=Alexandrite
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.desc=§6Alexandrite Ore§r is rare: a small cluster in roughly one chunk out of a hundred, between Y 10 and 15. Like depth ores, it can only be broken with §3Mining Charges§r, and it drops up to two gems. Alexandrite can also turn up in Red Rooms and dungeon chests.%n%nYou will need it for the §6Red Key§r, the §3Teleportation Anchor§r and the §6Remnants Power Armor§r.
@@ -387,11 +387,7 @@ betterquesting.quest.fkSdZg90QZ6gAvDWMSZbbQ.desc=The §3Dairy Processing Tank§r
 
 # Quest: Better Furnaces
 betterquesting.quest.gKQiP_zES4KokMmon9bDQg.name=Better Furnaces
-betterquesting.quest.gKQiP_zES4KokMmon9bDQg.desc=The §3Bricked Furnace§r is almost the same as the vanilla furnace, but it can smelt construction materials faster, such as §6Sand§r and §6Cobblestone§r being smelted at double the speed. §6Clay§r and §6Fire Clay§r can be smelted at §equadruple§r the speed, which means that making a full brick block can be done within a vanilla furnace operation. It can also make §6Charcoal§r at double the speed. It can also collect Ashes from burnt fuel.%n%nThe §3Iron Furnace§r has the base smelting speed §e20%%§r faster than the vanilla furnace, which means it can complete an operation within 8 seconds instead of 10 seconds. Besides being able to smelt faster, it consumes fuel only during operation, so the fuel is never wasted. It also has burn time bonuses for various kinds of fuel, ranging from §e+25%%§r for lignite to §e+100%%§r for solid fuel.%n%n§dEt Futurum Requiem§r also backports modern furnaces, such as the §3Smoker§r, which cooks food faster, and the §3Blast Furnace§r, which smelts ores faster. Note: this is not the NTM §3Blast Furnace§r alloy furnace.
-
-# Quest: Infinite Water Sources
-betterquesting.quest.gWyCk5zlQlWAPGdwFXhTaQ.name=Infinite Water Sources
-betterquesting.quest.gWyCk5zlQlWAPGdwFXhTaQ.desc=Tired of using buckets to give §bWater§r to your machines? Try using water pumps or infinite water tanks!%n%n§6Infinite Water Tank§r will give §e50mb/t%n%n§6Large Infinite Water Tank§r will give §e500mb/t%n%n§6Steam-Powered Groundwater Pump§r will give §e1000mb/t§r but requires §bSteam§r to operate (which is obvious). Pumps must sit below Y:70; the Electric Groundwater Pump moves up to 10,000 mB/t.
+betterquesting.quest.gKQiP_zES4KokMmon9bDQg.desc=The §3Bricked Furnace§r is almost the same as the vanilla furnace, but it can smelt construction materials faster, such as §6Sand§r and §6Cobblestone§r being smelted at double the speed. §6Clay§r can be smelted at §equadruple§r the speed, which means that making a full brick block can be done within a vanilla furnace operation. It can also make §6Charcoal§r at double the speed. It can also collect Ashes from burnt fuel.%n%nThe §3Iron Furnace§r has the base smelting speed §e20%%§r faster than the vanilla furnace, which means it can complete an operation within 8 seconds instead of 10 seconds. Besides being able to smelt faster, it consumes fuel only during operation, so the fuel is never wasted. It also has burn time bonuses for various kinds of fuel, ranging from §e+25%%§r for lignite to §e+100%%§r for solid fuel.%n%n§dEt Futurum Requiem§r also backports modern furnaces, such as the §3Smoker§r, which cooks food faster, and the §3Blast Furnace§r, which smelts ores faster. Note: this is not the NTM §3Blast Furnace§r alloy furnace.
 
 # Quest: Graphitic Schist
 betterquesting.quest.hEFz_tYKQ964FfeHbV_cdQ.name=Graphitic Schist
@@ -415,7 +411,7 @@ betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.desc=§dRandomThings§r adds §cBloo
 
 # Quest: Metal Age
 betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=Metal Age
-betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=The §6Stone Age§r is behind you - welcome to the Metal Age!%n%nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.%n%nYour next goal is the §6Anvil§r - many NTM machines and parts are made on it.
+betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=The §6Stone Age§r is behind you - welcome to the Metal Age!%n%nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.%n%nYour next goal is the §6Anvil§r - many NTM machines and parts are made on it. Build a Tinkers' §3Smeltery§r as well: NTM's firebricks come from it.
 
 # Quest: Nether Resources
 betterquesting.quest.pJNXkzbKRLqVpvEPYsTqnA.name=Nether Resources
@@ -443,7 +439,7 @@ betterquesting.quest.v0cioS3PTa65WVzoyQOPsA.desc=The §6Power Switch§r is a lev
 
 # Quest: Combat Medicine
 betterquesting.quest.vinLEUd9Rnq7wIwCg-IyPw.name=Combat Medicine
-betterquesting.quest.vinLEUd9Rnq7wIwCg-IyPw.desc=Beyond the plain Stimpak:%n- §6Super Stimpak§r - heals 12.5 hearts at once, but slows you for 10 seconds.%n- §6Med-X§r - Resistance III for 4 minutes.%n- §6Psycho§r - Resistance and Strength for 2 minutes.%n- §6First Aid Kit§r - a full heal no matter your max health, and removes negative effects.%n- §6Iodine Pill§r - removes negative effects.%n- §6Flunitrazepam Tablet§r - removes all digamma radiation above 2,000 mDRX.%n%nInjections cause potion sickness, so you cannot chain them.
+betterquesting.quest.vinLEUd9Rnq7wIwCg-IyPw.desc=Say "hi" to Fallout references!%n%nBeyond the plain Stimpak:%n- §6Super Stimpak§r - heals 12.5 hearts at once, but slows you for 10 seconds.%n- §6Med-X§r - Resistance III for 4 minutes.%n- §6Psycho§r - Resistance and Strength for 2 minutes.%n- §6First Aid Kit§r - a full heal no matter your max health, and removes negative effects.%n- §6Iodine Pill§r - removes negative effects.%n- §6Flunitrazepam Tablet§r - removes all digamma radiation above 2,000 mDRX.%n%nInjections cause potion sickness, so you cannot chain them.
 
 # Quest: Primitive Crucible
 betterquesting.quest.wSdG_vGlTD-9Q8OW6Bzeiw.name=Primitive Crucible
@@ -3494,293 +3490,370 @@ betterquesting.quest.zx4uJrEGpa-mnqLP-ejJdw.desc=The §3Hologram Projector§r dr
 betterquesting.questline.bCeoAcAlJxEmdqWB0R_xZg.name=Project Red
 betterquesting.questline.bCeoAcAlJxEmdqWB0R_xZg.desc=Logic gates, wires, lamps, item pipes and small machines from Project Red and Project Blue.
 
-# Quest: Project Red
-betterquesting.quest.Cne6LO66Yz4CsSZB3qmKfg.name=Project Red
-betterquesting.quest.Cne6LO66Yz4CsSZB3qmKfg.desc=§3Project Red§r adds compact redstone logic: §6wires§r and §6logic gates§r that are placed on any block face like microblocks, §6lamps§r, simple machines and an item pipe network. §3Project Blue§r adds control panels and spray paint on top of it.%n%nAlmost everything starts with the §6Circuit Plate§r: smelt §6Stone§r in a furnace to get two of them.
-
-# Quest: Red Alloy
-betterquesting.quest.cZegkieexk27MpRZraVdWA.name=Red Alloy
-betterquesting.quest.cZegkieexk27MpRZraVdWA.desc=Surround an §6Iron Ingot§r with 8 §6Redstone§r to get a §6Red Iron Compound§r, then smelt it into a §6Red Alloy Ingot§r.%n%nRed alloy is used for wires, tools and many gates.
-
-# Quest: Circuit Components
-betterquesting.quest.g4fsziXI9HH9uhXXUX2_5w.name=Circuit Components
-betterquesting.quest.g4fsziXI9HH9uhXXUX2_5w.desc=Gates are crafted from small parts made on §6Circuit Plates§r:%n- §6Conductive Plate§r - redstone on a plate%n- §6Anode§r - three from redstone and plates%n- §6Cathode§r - a redstone torch on a plate%n- §6Pointer§r - stone, a redstone torch and a plate, used in timers and counters
-
-# Quest: Microblocks and Saws
-betterquesting.quest.XGNs1ks4RpGd3UNPBCM9qw.name=Microblocks and Saws
-betterquesting.quest.XGNs1ks4RpGd3UNPBCM9qw.desc=§3Forge Multipart§r saws cut blocks into microblocks right in the crafting grid: a block next to a saw gives two slabs, a slab gives two panels, and so on. Hollow covers, edges and corners are made the same way.%n%nThe §6Stone Saw§r cuts only soft blocks, the §6Iron Saw§r cuts most blocks and the §6Diamond Saw§r cuts everything. Project Red needs saws for silicon, the draw plate, framed wires and control panels.
-
-# Quest: Draw Plate
-betterquesting.quest.7WklcU3FvtZM8MjxOpmGrA.name=Draw Plate
-betterquesting.quest.7WklcU3FvtZM8MjxOpmGrA.desc=The §6Draw Plate§r is made from four §6Iron Block§r edge microblocks around a §6Diamond Block§r cover. It is not used up in crafting.%n%nCraft it with an ingot to draw a coil:%n- §6Copper Coil§r%n- §6Iron Coil§r%n- §6Gold Coil§r
-
-# Quest: Coils and Motor
-betterquesting.quest.nbjQ7zpgTLr8-y5QLHdlEw.name=Coils and Motor
-betterquesting.quest.nbjQ7zpgTLr8-y5QLHdlEw.desc=Draw a §6Copper Coil§r from any copper ingot with the §6Draw Plate§r. A §6Motor§r takes two copper coils, stone, redstone and an iron ingot.%n%nCoils and motors go into frame motors and actuators. The iron coil goes into the §6Wool Gin§r. The gold coil has no use in this pack yet.
-
-# Quest: Silicon
-betterquesting.quest.FatPKofYgQsO2BS_kKzVhQ.name=Silicon
-betterquesting.quest.FatPKofYgQsO2BS_kKzVhQ.desc=1. Surround a §6Block of Coal§r with 8 §6Sand§r to get a §6Sandy Coal Compound§r.%n2. Smelt it into a §6Silicon Boule§r.%n3. Cut the boule with a §6Diamond Saw§r into 8 §6Silicon§r.%n%nSilicon with 8 redstone smelts into §6Infused Silicon§r, with 8 glowstone dust into §6Energized Silicon§r.
-
-# Quest: Silicon Chips
-betterquesting.quest.z3vg7lKTLrL7js6Olb6g9g.name=Silicon Chips
-betterquesting.quest.z3vg7lKTLrL7js6Olb6g9g.desc=Put §6Infused Silicon§r on three §6Circuit Plates§r to get a §6Silicon Chip§r, and §6Energized Silicon§r for an §6Energized Silicon Chip§r.%n%nSilicon chips go into memory and bus gates, energized chips into randomizers.
-
-# Quest: Illumar
-betterquesting.quest.nnNHltfNOYFmojy6daNdAQ.name=Illumar
-betterquesting.quest.nnNHltfNOYFmojy6daNdAQ.desc=§6Illumar§r is made from two §6Glowstone Dust§r and two dyes of one colour. There are 16 colours.%n%nIt is used for lamps, lanterns, illumar buttons, routed pipes and routing chips.
-
-# Quest: Electrotine
-betterquesting.quest.l3qjkvjGPYmPfTWrBgFPMg.name=Electrotine
-betterquesting.quest.l3qjkvjGPYmPfTWrBgFPMg.desc=In this pack §6Electrotine§r is not mined. Craft §6Lapis Lazuli Powder§r with §6Red Copper Powder§r to get 4 Electrotine.%n%nSurround an §6Iron Ingot§r with 8 Electrotine and smelt the compound into an §6Electrotine Alloy Ingot§r. Electrotine with §6Silicon§r makes §6Electro Silicon§r for solar panels.
-
-# Quest: Electro Silicon
-betterquesting.quest.yFiq836fx3FWY_6jGguciw.name=Electro Silicon
-betterquesting.quest.yFiq836fx3FWY_6jGguciw.desc=Surround §6Silicon§r with 8 §6Electrotine§r and smelt the compound into §6Electro Silicon§r. Three of them make a §6Solar Panel§r.
-
-# Quest: Screwdriver
-betterquesting.quest.SCDDng7KI55hesvLL8YBtA.name=Screwdriver
-betterquesting.quest.SCDDng7KI55hesvLL8YBtA.desc=Right-click a gate with the §6Screwdriver§r to rotate it. Shift-right-click to change its configuration, for example which inputs a gate uses or whether a timer starts on or off.%n%nWire placement does not need tools: wires connect by themselves.
-
-# Quest: Multimeter
-betterquesting.quest.DSRHS_eIg8At15jNOq08QA.name=Multimeter
-betterquesting.quest.DSRHS_eIg8At15jNOq08QA.desc=Right-click a wire with the §6Multimeter§r to see the strength of the signal in it, from 0 to 255. Red alloy wire loses 1 strength per block, so a signal travels up to 255 blocks.
-
-# Quest: Red Alloy Wire
-betterquesting.quest.rkhe286bWJzG6iMttrT1TA.name=Red Alloy Wire
-betterquesting.quest.rkhe286bWJzG6iMttrT1TA.desc=Three §6Red Alloy Ingots§r in a column make 12 §6Red Alloy Wire§r. Place it on any face of a block, even on walls and ceilings. It powers the block it lies on and connects to redstone, gates and other wires.%n%nWires also go on §6Circuit Plates§r: a §6Wired Plate§r is used in cell gates.
-
-# Quest: Insulated Wire
-betterquesting.quest.3uQjNRON3zii5cYisAQeEw.name=Insulated Wire
-betterquesting.quest.3uQjNRON3zii5cYisAQeEw.desc=Wrap red alloy in §6Wool§r to get §6Insulated Wire§r in 16 colours. A white one completes this quest. Insulated wires do not power the blocks they lie on, and wires of different colours lying side by side do not connect to each other.%n%nRecolour a wire by crafting it with a dye and string.
-
-# Quest: Bundled Cable
-betterquesting.quest.lm2Fy2CeABCTbsfZ0fuKEA.name=Bundled Cable
-betterquesting.quest.lm2Fy2CeABCTbsfZ0fuKEA.desc=A §6Bundled Cable§r is made from 5 insulated wires and 4 string. It carries 16 separate signals, one per colour. Insulated wires and bundled gates connect to it.%n%nColoured bundled cables do not connect to bundled cables of other colours. Bundled cable on a plate gives a §6Bundled Plate§r for bus gates.%n%nThe §3OpenComputers§r redstone card can read and write bundled cables too.
-
-# Quest: Framed Wire
-betterquesting.quest.LdekfEvn7cMR_0N1oaeLsw.name=Framed Wire
-betterquesting.quest.LdekfEvn7cMR_0N1oaeLsw.desc=Surround a wire with 8 wooden §6Log edge microblocks§r to put it into a frame. A §6Framed Wire§r runs through the middle of a block space, so you can route it through the air and cover its sides with microblocks.%n%nAll wire types, bundled cable and the power line have framed versions.
-
-# Quest: Low Load Power Line
-betterquesting.quest.NvCk9bRWNn0gO_i56rj6Zg.name=Low Load Power Line
-betterquesting.quest.NvCk9bRWNn0gO_i56rj6Zg.desc=The §6Low Load Power Line§r is made from §6Electrotine Alloy Ingots§r with blue and yellow wool. It carries the electric power of Project Red machines.%n%nPower is made by §6Solar Panels§r and the §6Electrotine Generator§r. Project Red power does not connect to NTM cables.
-
-# Quest: Basic Logic Gates
-betterquesting.quest.uuqH99lfyZzmpmlCnXt7wg.name=Basic Logic Gates
-betterquesting.quest.uuqH99lfyZzmpmlCnXt7wg.desc=Gates are flat parts placed on a block face. Most have up to three inputs and one output, shown by the small arrow. Shift-right-click with a §6Screwdriver§r to turn single inputs off.%n%n- §6NOT§r - output is on when the input is off%n- §6AND§r, §6NAND§r - all inputs on%n- §6OR§r, §6NOR§r - any input on%n- §6XOR§r, §6XNOR§r - exactly one of two inputs on%n- §6Buffer§r - copies the input to both sides
-
-# Quest: Repeater, Multiplexer and Pulse Former
-betterquesting.quest.11mHbp5jWuw_fFi3PRxa5Q.name=Repeater, Multiplexer and Pulse Former
-betterquesting.quest.11mHbp5jWuw_fFi3PRxa5Q.desc=- §6Repeater§r - delays a signal. Right-click to change the delay.%n- §6Multiplexer§r - passes one of two inputs to the output, chosen by the third input.%n- §6Pulse Former§r - turns a long signal into a short pulse when it turns on.
-
-# Quest: Latches
-betterquesting.quest.l8th1CGLGMxHgn8pZ-HoSg.name=Latches
-betterquesting.quest.l8th1CGLGMxHgn8pZ-HoSg.desc=Latches remember a state:%n- §6RS Latch§r - one input turns it on, the other turns it off%n- §6Toggle Latch§r - every pulse flips the output, and the lever on it flips it by hand%n- §6Transparent Latch§r - copies the data input while the enable input is on, and holds it when enable turns off
-
-# Quest: Light and Rain Sensors
-betterquesting.quest.3iNAWvQUS_qEbseVnSELNQ.name=Light and Rain Sensors
-betterquesting.quest.3iNAWvQUS_qEbseVnSELNQ.desc=The §6Light Sensor§r gives a signal by the light level, the §6Rain Sensor§r while it rains. Shift-right-click the light sensor with a §6Screwdriver§r to switch between sky light, block light and all light.
-
-# Quest: Timer, Sequencer and Counter
-betterquesting.quest.8e8DsAPk7YGzgGtv-fBQng.name=Timer, Sequencer and Counter
-betterquesting.quest.8e8DsAPk7YGzgGtv-fBQng.desc=These gates use a §6Pointer§r:%n- §6Timer§r - sends a pulse every interval. Right-click to set it. While any input is powered, the timer stops.%n- §6Sequencer§r - turns its outputs on one after another.%n- §6Counter§r - counts pulses up and down, with a GUI to set the maximum and the step.
-
-# Quest: State Cell and Synchronizer
-betterquesting.quest.od4RQXIJfzz9cpxArBL9EQ.name=State Cell and Synchronizer
-betterquesting.quest.od4RQXIJfzz9cpxArBL9EQ.desc=- §6State Cell§r - a timer with memory: after a pulse it holds its output for a set time, then sends a pulse forward. Chain them for step-by-step machines.%n- §6Synchronizer§r - waits until both side inputs have pulsed, then sends one pulse.
-
-# Quest: Randomizers
-betterquesting.quest.fHEnsMZpSLwa1_UlWeyCkw.name=Randomizers
-betterquesting.quest.fHEnsMZpSLwa1_UlWeyCkw.desc=§6Energized Silicon Chips§r make randomness:%n- §6Randomizer§r - while powered, turns its outputs on and off at random%n- §6Dec Randomizer§r - turns on exactly one random output
-
-# Quest: Comparator
-betterquesting.quest.1gjfyFaRvL32DBmykPQEog.name=Comparator
-betterquesting.quest.1gjfyFaRvL32DBmykPQEog.desc=The Project Red §6Comparator§r works like the vanilla one but is flat. It compares the back input with the side inputs, and can read the fill level of a container behind it.
-
-# Quest: Cell Gates
-betterquesting.quest.Y20fwI65TCBP6GLSq4F1jQ.name=Cell Gates
-betterquesting.quest.Y20fwI65TCBP6GLSq4F1jQ.desc=Cells are gates with a wire running through them, so signals can cross in one block:%n- §6Null Cell§r - two wires cross without touching%n- §6Invert Cell§r and §6Buffer Cell§r - the crossing wire controls a NOT or buffer%n- §6AND Cell§r - an AND gate you can chain in a row%n- §6Data Cell§r - a latch you can stack%n%nThey are made with §6Wired Plates§r and a §6Platformed Plate§r.
-
-# Quest: Bus Gates
-betterquesting.quest.e65dq57iRJxIxG8FT_WZ0Q.name=Bus Gates
-betterquesting.quest.e65dq57iRJxIxG8FT_WZ0Q.desc=Bus gates work with all 16 channels of a §6Bundled Cable§r at once:%n- §6Bus Transceiver§r - passes a bundled signal across, in the direction chosen by its two side inputs%n- §6Bus Converter§r - turns a bundled signal into a redstone strength from 0 to 15, and back%n- §6Bus Randomizer§r - on a side input, sends random signals on the channels you choose in its GUI
-
-# Quest: Bus Input Panel and Segment Display
-betterquesting.quest.QfBWOn_H8aYWtY1ZX9uthw.name=Bus Input Panel and Segment Display
-betterquesting.quest.QfBWOn_H8aYWtY1ZX9uthw.desc=- §6Bus Input Panel§r - 16 buttons, one per channel of a bundled cable. Click them to toggle channels.%n- §6Segment Display Gate§r - shows the number read from a bundled cable. Shift-right-click with a §6Screwdriver§r to switch the display mode.
-
-# Quest: IC Workbench
-betterquesting.quest.sVzPLde49-J0NzjJNDGQ9w.name=IC Workbench
-betterquesting.quest.sVzPLde49-J0NzjJNDGQ9w.desc=The §6IC Workbench§r lets you design your own gate. Put an §6IC Blueprint§r on it and draw a circuit of wires and gates on a grid of up to 16x16 tiles. Mark the inputs and outputs on the four sides.%n%nThe blueprint keeps the design, so you can copy it by crafting it with empty blueprints.
-
-# Quest: IC Printer
-betterquesting.quest.bBkHoszBFALpSoINJ_aVXQ.name=IC Printer
-betterquesting.quest.bBkHoszBFALpSoINJ_aVXQ.desc=The §6IC Printer§r prints the design from a blueprint onto an §6IC Chip§r, made from gold nuggets, quartz and a diamond. Printing uses up the parts the design needs, so keep resources inside.
-
-# Quest: IC Gate
-betterquesting.quest.xAKq5IXd-xEUkVlgd-gBlg.name=IC Gate
-betterquesting.quest.xAKq5IXd-xEUkVlgd-gBlg.desc=Craft a printed §6IC Chip§r in the middle of 8 §6Circuit Plates§r to get an §6IC Gate§r. It works like any other gate, with the inputs and outputs you designed.
-
-# Quest: Lamps
-betterquesting.quest.o5gooGMATIzpTtM4J3eFRg.name=Lamps
-betterquesting.quest.o5gooGMATIzpTtM4J3eFRg.desc=A §6Lamp§r is made from §6Illumar§r, glass panes and redstone. It lights up when powered. An §6Inverted Lamp§r, made with a redstone torch, is lit until it gets a signal.%n%nLamps come in all 16 illumar colours.
-
-# Quest: Lanterns
-betterquesting.quest.vXlgTtnGollAVgc_5vdSDA.name=Lanterns
-betterquesting.quest.vXlgTtnGollAVgc_5vdSDA.desc=A §6Lantern§r is a small lamp that hangs from a ceiling, stands on a floor or sticks to a wall. It is a multipart, so it can share a block with wires and gates.%n%nInverted lanterns are lit without a signal.
-
-# Quest: Light Fixtures
-betterquesting.quest.Wwf3tAib5h8DpMrL2zdq2g.name=Light Fixtures
-betterquesting.quest.Wwf3tAib5h8DpMrL2zdq2g.desc=Three more multipart lights, each also in an inverted version:%n- §6Fixture§r - a flat glass light%n- §6Cage Lamp§r - a light under iron bars%n- §6Fallout Light§r - a protected light with gold nuggets
-
-# Quest: Illumar Buttons
-betterquesting.quest.q8gNzlVn1NuHLWcdEifing.name=Illumar Buttons
-betterquesting.quest.q8gNzlVn1NuHLWcdEifing.desc=Craft a stone button with two §6Illumar§r to get an §6Illumar Button§r. It glows while pressed.%n%nAdd a redstone torch to get a §6Feedback Button§r: it stays lit while the block behind it is powered, so it can show the state of a machine.
-
-# Quest: Project Red Solar Panel
-betterquesting.quest.ky8YvodKZKBSR9TXQk_rEw.name=Project Red Solar Panel
-betterquesting.quest.ky8YvodKZKBSR9TXQk_rEw.desc=The §6Solar Panel§r is the simplest power source for Project Red machines. It is a multipart on top of a block and makes power in daylight.%n%nConnect panels to machines with §6Low Load Power Lines§r. Use several panels for hungry machines. At night, power comes only from a §6Battery Box§r or an §6Electrotine Generator§r.
-
-# Quest: Inductive Furnace
-betterquesting.quest.IMmvm41dJQz8N15r-b61_w.name=Inductive Furnace
-betterquesting.quest.IMmvm41dJQz8N15r-b61_w.desc=The §6Inductive Furnace§r smelts like a furnace, but with Project Red power instead of fuel. It also has a few recipes of its own for Project Red materials.
-
-# Quest: Block Breaker
-betterquesting.quest.XllP3UUJVNhtzWkItsGPmQ.name=Block Breaker
-betterquesting.quest.XllP3UUJVNhtzWkItsGPmQ.desc=On a redstone pulse the §6Block Breaker§r mines the block in front of it like an iron pickaxe and pushes the drops out of its back into a container or pipe. It needs no power.
-
-# Quest: Item Importers
-betterquesting.quest.x0nH4fYa4Jx-TPNJf2Hryw.name=Item Importers
-betterquesting.quest.x0nH4fYa4Jx-TPNJf2Hryw.desc=On a redstone pulse the §6Item Importer§r takes items from the container in front and pushes them out of its back. It also picks up dropped items.%n%nThe §6Filtered Importer§r only takes the items in its filter.
-
-# Quest: Block Placer and Fire Starter
-betterquesting.quest.KGMKJcQv_7krund3yCLffA.name=Block Placer and Fire Starter
-betterquesting.quest.KGMKJcQv_7krund3yCLffA.desc=- §6Block Placer§r - on a pulse, places a block from its inventory in front of it. It can also use items, like a player right-clicking.%n- §6Fire Starter§r - on a redstone signal, lights a fire on the block in front of it.
-
-# Quest: Project Bench
-betterquesting.quest.uuluJUdFUMM_1Nbb2iqGZA.name=Project Bench
-betterquesting.quest.uuluJUdFUMM_1Nbb2iqGZA.desc=The §6Project Bench§r is a crafting table with 18 slots of storage. It takes ingredients from that storage, so you can craft many times without refilling the grid.%n%nPut a §6Recipe Plan§r (paper and blue dye) into it to save the current recipe.
-
-# Quest: Auto Crafting Bench
-betterquesting.quest.rQ5tEfRQfPc_vkjMDJryrg.name=Auto Crafting Bench
-betterquesting.quest.rQ5tEfRQfPc_vkjMDJryrg.desc=The §6Auto Crafting Bench§r crafts by itself with power. Put §6Recipe Plans§r from a Project Bench into it and feed it ingredients with pipes or importers.
-
-# Quest: Teleposer
-betterquesting.quest.wz3FcFRN6AHe71gpy0oA-A.name=Teleposer
-betterquesting.quest.wz3FcFRN6AHe71gpy0oA-A.desc=The §6Teleposer§r redirects ender pearls and needs power.%n%n1. Drop an §6Ender Pearl§r onto a powered Teleposer. It becomes an §6Infused Ender Pearl§r that remembers that Teleposer.%n2. Drop the infused pearl onto a second Teleposer.%n3. Ender pearls thrown at the second Teleposer now fly to the first one.
-
-# Quest: Frame Motor and Actuator
-betterquesting.quest.E5Ok6BJPvyYVJGRHuiNdiA.name=Frame Motor and Actuator
-betterquesting.quest.E5Ok6BJPvyYVJGRHuiNdiA.desc=The §6Frame Motor§r and the §6Frame Linear Actuator§r move whole structures built from §3Forge Relocation§r frames, together with the blocks attached to them. They need power.%n%nEach redstone pulse moves the structure one block. Bigger structures take more power per move.
-
-# Quest: Item Transport Pipe
-betterquesting.quest.wqLAJ_bcunC0DPK5xFWQ7g.name=Item Transport Pipe
-betterquesting.quest.wqLAJ_bcunC0DPK5xFWQ7g.desc=The §6Item Transport Pipe§r (stone and glass) carries items between routed pipes and machines. Items enter it from importers, block breakers and other machines.%n%n- §6Network Valve Pipe§r - right-click it with a §6Screwdriver§r to set each side to input only, output only or both, making one-way paths%n- §6Network Latency Pipe§r - routes count it as a very long path, so items avoid it if another path exists
-
-# Quest: Pressure Tubes
-betterquesting.quest.MGaZdHc1X-e-Mc-GoxjB3A.name=Pressure Tubes
-betterquesting.quest.MGaZdHc1X-e-Mc-GoxjB3A.desc=The §6Pressure Tube§r (gold nuggets and glass panes) pushes items along without routing. Coloured tubes, made with dye, only connect to tubes of the same colour or uncoloured ones.%n%nThe §6Pressure Resistance Tube§r is a tube with an iron ingot: items prefer other paths and only go through it when nothing else is free.
-
-# Quest: Routed Junction Pipe
-betterquesting.quest.0TXplMGRl9ejSxJVEApRzg.name=Routed Junction Pipe
-betterquesting.quest.0TXplMGRl9ejSxJVEApRzg.desc=The §6Routed Junction Pipe§r is the heart of the routing network. It is made from red and green §6Illumar§r, §6Infused Silicon§r, diamonds and glass.%n%nJunction pipes find the shortest path between all routed pipes connected by any item pipes, and send each item exactly where it should go.
-
-# Quest: Interface and Request Pipes
-betterquesting.quest.B9tMuY2b5miKWqWELQwwAg.name=Interface and Request Pipes
-betterquesting.quest.B9tMuY2b5miKWqWELQwwAg.desc=- §6Routed Interface Pipe§r - place it next to a container to connect it to the network. What it does depends on the §6Routing Chips§r inside it.%n- §6Routed Request Pipe§r - right-click it to open a list of all items stored in the network and request any of them. They are delivered to the container next to the pipe.
-
-# Quest: Routed Firewall Pipe
-betterquesting.quest.KbkILT6ZMqeWXSLSP5TnoA.name=Routed Firewall Pipe
-betterquesting.quest.KbkILT6ZMqeWXSLSP5TnoA.desc=The §6Routed Firewall Pipe§r splits a network into parts. Its filter decides which items may pass and whether routes and requests can go through it.
-
-# Quest: Routing Chips
-betterquesting.quest.U394xvTSnSSEhUXgNxIT0g.name=Routing Chips
-betterquesting.quest.U394xvTSnSSEhUXgNxIT0g.desc=Routing chips go into §6Interface Pipes§r. Craft a §6Null-Logic Routing Chip§r, then turn it into a specific chip. Shift-right-click a chip in your hand to set it up, and use the §6Router Utility§r to open the chips inside a pipe.%n%n- §6Item Responder§r - accepts filtered items into the container%n- §6Dynamic Item Responder§r - accepts items already in the container%n- §6Item Overflow Responder§r - accepts items nobody else wants%n- §6Item Terminator§r - takes all unfiltered items%n- §6Item Extractor§r - pulls items out of the container into the network%n- §6Item Broadcaster§r - offers the container's items to request pipes%n- §6Item Stock Keeper§r - keeps a set amount of items in the container%n%nCrafting chips exist but have no use: crafting pipes are disabled in this version.
-
-# Quest: Control Panels
-betterquesting.quest.Ha6eEixJRntOW3RKhqXQ_Q.name=Control Panels
-betterquesting.quest.Ha6eEixJRntOW3RKhqXQ_Q.desc=§3Project Blue§r adds §6Control Panels§r. Saw a block into a §6Hollow Cover§r, then craft it with a saw in the corner of the grid to get a panel of that material. Craft a panel with a saw again to change its grid between 4x4, 3x3 and 2x2.%n%nPlace the panel on a block face and connect a §6Bundled Cable§r to it. Every control on the panel uses one colour channel.
-
-# Quest: Miniature Controls
-betterquesting.quest.CnbCNrepDK7OJLJR41ZoHQ.name=Miniature Controls
-betterquesting.quest.CnbCNrepDK7OJLJR41ZoHQ.desc=Craft a part with a saw to shrink it for a control panel:%n- §6Lever§r - a miniature lever%n- §6Stone§r or §6Wooden Button§r - a miniature button%n- a Project Red §6Fixture§r - a miniature lamp%n- a §6Cover§r microblock - a blank miniature cover%n%nRight-click a panel with a miniature control to place it. A miniature lamp lights up from its bundled channel.
-
-# Quest: Spray Paint
-betterquesting.quest.KoT3w0SGyQT_aOSlj5lDvQ.name=Spray Paint
-betterquesting.quest.KoT3w0SGyQT_aOSlj5lDvQ.desc=An §6Empty Spray Can§r is made from a stone button and two iron ingots. Fill it with a milk bucket, an egg and a dye to get §6Spray Paint§r of that colour.%n%nCraft spray paint with a miniature control to paint it, so you can colour-code your panels.
-
-# Quest: Project Red Exploration
-betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.name=Project Red Exploration
-betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.desc=§3Project Red Exploration§r adds new ores, generated by §3Custom Ore Generation§r in these biomes:%n- §6Tin Ore§r - Plains, Sunflower Plains and Ice Plains, Y 16-48%n- §6Ruby Ore§r - Extreme Hills and Ice Mountains, Y 8-40%n- §6Sapphire Ore§r - Swamps and rivers, Y 8-40%n- §6Peridot Ore§r - Savannas, Y 8-40%n%nThe ore table in the §6Guide Book§r lists them too. Project Red copper, silver and electrotine ores do not generate.
-
-# Quest: Tin
-betterquesting.quest.aeIZHY68PInlzm8z6XlX7A.name=Tin
-betterquesting.quest.aeIZHY68PInlzm8z6XlX7A.desc=Mine §6Tin Ore§r with a stone pickaxe or better and smelt it into §6Tin Ingots§r. Nine ingots make a §6Block of Tin§r.%n%nTin is needed for §6Batteries§r, which unlock the rest of Project Red's power machines.
-
-# Quest: Gems
-betterquesting.quest.ldpwqtWeV7_RSwG6g_sPBg.name=Gems
-betterquesting.quest.ldpwqtWeV7_RSwG6g_sPBg.desc=§6Ruby§r, §6Sapphire§r and §6Peridot§r ores need an iron pickaxe and drop the gems themselves. Fortune gives more.%n%nGems make tools, armor, saws and sickles, and the sapphire goes into the §6Electric Screwdriver§r.
-
-# Quest: Gem and Metal Blocks
-betterquesting.quest.imnckUgY_xGgZDjLNrfOjQ.name=Gem and Metal Blocks
-betterquesting.quest.imnckUgY_xGgZDjLNrfOjQ.desc=Nine gems, ingots or electrotine dust craft into a storage block: §6Ruby§r, §6Sapphire§r, §6Peridot§r, §6Copper§r, §6Tin§r and §6Electrotine§r. Six blocks make six walls of the same material.
-
-# Quest: Gem Tools
-betterquesting.quest.SFmhVD1BIz64BQsxQUOEZg.name=Gem Tools
-betterquesting.quest.SFmhVD1BIz64BQsxQUOEZg.desc=Ruby, sapphire and peridot make a full set of tools: pickaxe, axe, shovel, hoe and sword. They mine at iron level, are faster than iron and last 512 uses. Peridot tools are a bit slower but enchant better.
-
-# Quest: Gem Armor
-betterquesting.quest.XsN0jjMt-2Pg-BYeeuCFJw.name=Gem Armor
-betterquesting.quest.XsN0jjMt-2Pg-BYeeuCFJw.desc=Each gem also makes a full armor set. It protects as well as diamond armor but wears out faster. Peridot armor enchants better.
+# Quest: Battery Box
+betterquesting.quest.-fXEJSb6bJMV64lH42s5HA.name=Battery Box
+betterquesting.quest.-fXEJSb6bJMV64lH42s5HA.desc=The §6Battery Box§r stores power from a §6Low Load Power Line§r and gives it back when the network needs it, for example at night when solar panels stop. It has slots to charge and drain batteries.
 
 # Quest: Gem Saws
 betterquesting.quest.0MTFk-G4Vj8BaH2CpozhVw.name=Gem Saws
 betterquesting.quest.0MTFk-G4Vj8BaH2CpozhVw.desc=Project Red adds more microblock saws: §6Golden§r, §6Ruby§r, §6Sapphire§r and §6Peridot§r. They cut microblocks in the crafting grid just like the §3Forge Multipart§r saws.
 
-# Quest: Sickles
-betterquesting.quest.xu26eRqF1uyV-b1tVpwPTA.name=Sickles
-betterquesting.quest.xu26eRqF1uyV-b1tVpwPTA.desc=A §6Sickle§r breaks leaves in a 3x3x3 area and harvests crops in a 5x5 area at once. Sickles come in wood, stone, iron, gold, diamond and all three gems.
+# Quest: Routed Junction Pipe
+betterquesting.quest.0TXplMGRl9ejSxJVEApRzg.name=Routed Junction Pipe
+betterquesting.quest.0TXplMGRl9ejSxJVEApRzg.desc=The §6Routed Junction Pipe§r is the heart of the routing network. It is made from red and green §6Illumar§r, §6Infused Silicon§r, diamonds and glass.%n%nJunction pipes find the shortest path between all routed pipes connected by any item pipes, and send each item exactly where it should go.
 
-# Quest: Item Barrel
-betterquesting.quest.bPbTcHkxRB7DaAVqn5IMLg.name=Item Barrel
-betterquesting.quest.bPbTcHkxRB7DaAVqn5IMLg.desc=The §6Item Barrel§r stores up to 128 stacks of a single item. Right-click it with an item to put the stack in, double-click to put in all matching items from your inventory. Left-click takes a stack out, sneak-left-click takes one item. Pipes and hoppers can use it like a chest.
+# Quest: Repeater, Multiplexer and Pulse Former
+betterquesting.quest.11mHbp5jWuw_fFi3PRxa5Q.name=Repeater, Multiplexer and Pulse Former
+betterquesting.quest.11mHbp5jWuw_fFi3PRxa5Q.desc=- §6Repeater§r - delays a signal. Right-click to change the delay.%n- §6Multiplexer§r - passes one of two inputs to the output, chosen by the third input.%n- §6Pulse Former§r - turns a long signal into a short pulse when it turns on.
+
+# Quest: Comparator
+betterquesting.quest.1gjfyFaRvL32DBmykPQEog.name=Comparator
+betterquesting.quest.1gjfyFaRvL32DBmykPQEog.desc=The Project Red §6Comparator§r works like the vanilla one but is flat. It compares the back input with the side inputs, and can read the fill level of a container behind it.
+
+# Quest: Light and Rain Sensors
+betterquesting.quest.3iNAWvQUS_qEbseVnSELNQ.name=Light and Rain Sensors
+betterquesting.quest.3iNAWvQUS_qEbseVnSELNQ.desc=The §6Light Sensor§r gives a signal by the light level, the §6Rain Sensor§r while it rains. Shift-right-click the light sensor with a §6Screwdriver§r to switch between sky light, block light and all light.
+
+# Quest: Insulated Wire
+betterquesting.quest.3uQjNRON3zii5cYisAQeEw.name=Insulated Wire
+betterquesting.quest.3uQjNRON3zii5cYisAQeEw.desc=Wrap red alloy in §6Wool§r to get §6Insulated Wire§r in 16 colours. A white one completes this quest. Insulated wires do not power the blocks they lie on, and wires of different colours lying side by side do not connect to each other.%n%nRecolour a wire by crafting it with a dye and string.
+
+# Quest: Draw Plate
+betterquesting.quest.7WklcU3FvtZM8MjxOpmGrA.name=Draw Plate
+betterquesting.quest.7WklcU3FvtZM8MjxOpmGrA.desc=The §6Draw Plate§r is made from four §6Iron Block§r edge microblocks around a §6Diamond Block§r cover. It is not used up in crafting.%n%nCraft it with an ingot to draw a coil:%n- §6Copper Coil§r%n- §6Iron Coil§r%n- §6Gold Coil§r
+
+# Quest: Timer, Sequencer and Counter
+betterquesting.quest.8e8DsAPk7YGzgGtv-fBQng.name=Timer, Sequencer and Counter
+betterquesting.quest.8e8DsAPk7YGzgGtv-fBQng.desc=These gates use a §6Pointer§r:%n- §6Timer§r - sends a pulse every interval. Right-click to set it. While any input is powered, the timer stops.%n- §6Sequencer§r - turns its outputs on one after another.%n- §6Counter§r - counts pulses up and down, with a GUI to set the maximum and the step.
 
 # Quest: Backpacks
 betterquesting.quest.AnwbNOi8pzAB8DW_Il8l1Q.name=Backpacks
 betterquesting.quest.AnwbNOi8pzAB8DW_Il8l1Q.desc=Craft §6Woven Cloth§r from string around a stick, then 8 cloth make a §6Backpack§r. Add a dye in the middle for a coloured one, or craft a backpack with a dye to recolour it and keep its contents.%n%nRight-click to open it. Backpacks cannot be put inside other backpacks.
 
-# Quest: Wool Gin
-betterquesting.quest.ZOQW7WpdiSrIeumATVovXQ.name=Wool Gin
-betterquesting.quest.ZOQW7WpdiSrIeumATVovXQ.desc=The §6Wool Gin§r is made from sticks and an §6Iron Coil§r. Craft it with §6Wool§r to get string back. It wears out slowly.
+# Quest: Interface and Request Pipes
+betterquesting.quest.B9tMuY2b5miKWqWELQwwAg.name=Interface and Request Pipes
+betterquesting.quest.B9tMuY2b5miKWqWELQwwAg.desc=- §6Routed Interface Pipe§r - place it next to a container to connect it to the network. What it does depends on the §6Routing Chips§r inside it.%n- §6Routed Request Pipe§r - right-click it to open a list of all items stored in the network and request any of them. They are delivered to the container next to the pipe.
 
-# Quest: Deviating Lily
-betterquesting.quest.xPXpMYdBYP0p-riLB1SrPQ.name=Deviating Lily
-betterquesting.quest.xPXpMYdBYP0p-riLB1SrPQ.desc=§6Deviating Lilies§r grow wild on grass. Break a grown one for §6Lily Seeds§r, which work as dye of the flower's colour.%n%nPlant seeds on grass or dirt. A young lily near a grown one of another colour can get pollinated by the wind and turn into the mixed colour, just like mixing dyes. Bone meal speeds up growth.
+# Quest: Miniature Controls
+betterquesting.quest.CnbCNrepDK7OJLJR41ZoHQ.name=Miniature Controls
+betterquesting.quest.CnbCNrepDK7OJLJR41ZoHQ.desc=Craft a part with a saw to shrink it for a control panel:%n- §6Lever§r - a miniature lever%n- §6Stone§r or §6Wooden Button§r - a miniature button%n- a Project Red §6Fixture§r - a miniature lamp%n- a §6Cover§r microblock - a blank miniature cover%n%nRight-click a panel with a miniature control to place it. A miniature lamp lights up from its bundled channel.
 
-# Quest: Project Red Batteries
-betterquesting.quest.gerKw4Vvams8JY6CFoPy3w.name=Project Red Batteries
-betterquesting.quest.gerKw4Vvams8JY6CFoPy3w.desc=A §6Battery§r is made from §6Electrotine§r, §6Tin Ingots§r and a copper ingot. It stores Project Red power for portable tools and machines.%n%nRecharge empty batteries in a §6Battery Box§r or a §6Charging Bench§r.
+# Quest: Project Red
+betterquesting.quest.Cne6LO66Yz4CsSZB3qmKfg.name=Project Red
+betterquesting.quest.Cne6LO66Yz4CsSZB3qmKfg.desc=§3Project Red§r adds compact redstone logic: §6wires§r and §6logic gates§r that are placed on any block face like microblocks, §6lamps§r, simple machines and an item pipe network. §3Project Blue§r adds control panels and spray paint on top of it.%n%nAlmost everything starts with the §6Circuit Plate§r: smelt §6Stone§r in a furnace to get two of them.
 
-# Quest: Battery Box
-betterquesting.quest.-fXEJSb6bJMV64lH42s5HA.name=Battery Box
-betterquesting.quest.-fXEJSb6bJMV64lH42s5HA.desc=The §6Battery Box§r stores power from a §6Low Load Power Line§r and gives it back when the network needs it, for example at night when solar panels stop. It has slots to charge and drain batteries.
+# Quest: Multimeter
+betterquesting.quest.DSRHS_eIg8At15jNOq08QA.name=Multimeter
+betterquesting.quest.DSRHS_eIg8At15jNOq08QA.desc=Right-click a wire with the §6Multimeter§r to see the strength of the signal in it, from 0 to 255. Red alloy wire loses 1 strength per block, so a signal travels up to 255 blocks.
 
-# Quest: Charging Bench
-betterquesting.quest.Y-DDSXpypnWG3Ipj7B77dA.name=Charging Bench
-betterquesting.quest.Y-DDSXpypnWG3Ipj7B77dA.desc=The §6Charging Bench§r charges every chargeable item in it from the power network: batteries, the §6Electric Screwdriver§r and the §6Jetpack§r.
+# Quest: Frame Motor and Actuator
+betterquesting.quest.E5Ok6BJPvyYVJGRHuiNdiA.name=Frame Motor and Actuator
+betterquesting.quest.E5Ok6BJPvyYVJGRHuiNdiA.desc=The §6Frame Motor§r and the §6Frame Linear Actuator§r move whole structures built from §3Forge Relocation§r frames, together with the blocks attached to them. They need power.%n%nEach redstone pulse moves the structure one block. Bigger structures take more power per move.
+
+# Quest: Silicon
+betterquesting.quest.FatPKofYgQsO2BS_kKzVhQ.name=Silicon
+betterquesting.quest.FatPKofYgQsO2BS_kKzVhQ.desc=1. Surround a §6Block of Coal§r with 8 §6Sand§r to get a §6Sandy Coal Compound§r.%n2. Smelt it into a §6Silicon Boule§r.%n3. Cut the boule with a §6Diamond Saw§r into 8 §6Silicon§r.%n%nSilicon with 8 redstone smelts into §6Infused Silicon§r, with 8 glowstone dust into §6Energized Silicon§r.
+
+# Quest: Control Panels
+betterquesting.quest.Ha6eEixJRntOW3RKhqXQ_Q.name=Control Panels
+betterquesting.quest.Ha6eEixJRntOW3RKhqXQ_Q.desc=§3Project Blue§r adds §6Control Panels§r. Saw a block into a §6Hollow Cover§r, then craft it with a saw in the corner of the grid to get a panel of that material. Craft a panel with a saw again to change its grid between 4x4, 3x3 and 2x2.%n%nPlace the panel on a block face and connect a §6Bundled Cable§r to it. Every control on the panel uses one colour channel.
+
+# Quest: Inductive Furnace
+betterquesting.quest.IMmvm41dJQz8N15r-b61_w.name=Inductive Furnace
+betterquesting.quest.IMmvm41dJQz8N15r-b61_w.desc=The §6Inductive Furnace§r smelts like a furnace, but with Project Red power instead of fuel. It also has a few recipes of its own for Project Red materials.
+
+# Quest: Block Placer and Fire Starter
+betterquesting.quest.KGMKJcQv_7krund3yCLffA.name=Block Placer and Fire Starter
+betterquesting.quest.KGMKJcQv_7krund3yCLffA.desc=- §6Block Placer§r - on a pulse, places a block from its inventory in front of it. It can also use items, like a player right-clicking.%n- §6Fire Starter§r - on a redstone signal, lights a fire on the block in front of it.
+
+# Quest: Routed Firewall Pipe
+betterquesting.quest.KbkILT6ZMqeWXSLSP5TnoA.name=Routed Firewall Pipe
+betterquesting.quest.KbkILT6ZMqeWXSLSP5TnoA.desc=The §6Routed Firewall Pipe§r splits a network into parts. Its filter decides which items may pass and whether routes and requests can go through it.
+
+# Quest: Spray Paint
+betterquesting.quest.KoT3w0SGyQT_aOSlj5lDvQ.name=Spray Paint
+betterquesting.quest.KoT3w0SGyQT_aOSlj5lDvQ.desc=An §6Empty Spray Can§r is made from a stone button and two iron ingots. Fill it with a milk bucket, an egg and a dye to get §6Spray Paint§r of that colour.%n%nCraft spray paint with a miniature control to paint it, so you can colour-code your panels.
+
+# Quest: Framed Wire
+betterquesting.quest.LdekfEvn7cMR_0N1oaeLsw.name=Framed Wire
+betterquesting.quest.LdekfEvn7cMR_0N1oaeLsw.desc=Surround a wire with 8 wooden §6Log edge microblocks§r to put it into a frame. A §6Framed Wire§r runs through the middle of a block space, so you can route it through the air and cover its sides with microblocks.%n%nAll wire types, bundled cable and the power line have framed versions.
+
+# Quest: Pressure Tubes
+betterquesting.quest.MGaZdHc1X-e-Mc-GoxjB3A.name=Pressure Tubes
+betterquesting.quest.MGaZdHc1X-e-Mc-GoxjB3A.desc=The §6Pressure Tube§r (gold nuggets and glass panes) pushes items along without routing. Coloured tubes, made with dye, only connect to tubes of the same colour or uncoloured ones.%n%nThe §6Pressure Resistance Tube§r is a tube with an iron ingot: items prefer other paths and only go through it when nothing else is free.
 
 # Quest: Electrotine Generator
 betterquesting.quest.NrN4YqEB-IOoq5UVsbrbjw.name=Electrotine Generator
 betterquesting.quest.NrN4YqEB-IOoq5UVsbrbjw.desc=The §6Electrotine Generator§r burns §6Electrotine§r dust to make power, so your machines keep running at night.
 
-# Quest: Electric Screwdriver
-betterquesting.quest.p7nwejbg2yRspzLsTUYaNg.name=Electric Screwdriver
-betterquesting.quest.p7nwejbg2yRspzLsTUYaNg.desc=The §6Electric Screwdriver§r works like the normal one but uses charge instead of durability. Recharge it on a §6Charging Bench§r.
+# Quest: Low Load Power Line
+betterquesting.quest.NvCk9bRWNn0gO_i56rj6Zg.name=Low Load Power Line
+betterquesting.quest.NvCk9bRWNn0gO_i56rj6Zg.desc=The §6Low Load Power Line§r is made from §6Electrotine Alloy Ingots§r with blue and yellow wool. It carries the electric power of Project Red machines.%n%nPower is made by §6Solar Panels§r and the §6Electrotine Generator§r. Project Red power does not connect to NTM cables.
+
+# Quest: Bus Input Panel and Segment Display
+betterquesting.quest.QfBWOn_H8aYWtY1ZX9uthw.name=Bus Input Panel and Segment Display
+betterquesting.quest.QfBWOn_H8aYWtY1ZX9uthw.desc=- §6Bus Input Panel§r - 16 buttons, one per channel of a bundled cable. Click them to toggle channels.%n- §6Segment Display Gate§r - shows the number read from a bundled cable. Shift-right-click with a §6Screwdriver§r to switch the display mode.
+
+# Quest: Screwdriver
+betterquesting.quest.SCDDng7KI55hesvLL8YBtA.name=Screwdriver
+betterquesting.quest.SCDDng7KI55hesvLL8YBtA.desc=Right-click a gate with the §6Screwdriver§r to rotate it. Shift-right-click to change its configuration, for example which inputs a gate uses or whether a timer starts on or off.%n%nWire placement does not need tools: wires connect by themselves.
+
+# Quest: Gem Tools
+betterquesting.quest.SFmhVD1BIz64BQsxQUOEZg.name=Gem Tools
+betterquesting.quest.SFmhVD1BIz64BQsxQUOEZg.desc=Ruby, sapphire and peridot make a full set of tools: pickaxe, axe, shovel, hoe and sword. They mine at iron level, are faster than iron and last 512 uses. Peridot tools are a bit slower but enchant better.
+
+# Quest: Routing Chips
+betterquesting.quest.U394xvTSnSSEhUXgNxIT0g.name=Routing Chips
+betterquesting.quest.U394xvTSnSSEhUXgNxIT0g.desc=Routing chips go into §6Interface Pipes§r. Craft a §6Null-Logic Routing Chip§r, then turn it into a specific chip. Shift-right-click a chip in your hand to set it up, and use the §6Router Utility§r to open the chips inside a pipe.%n%n- §6Item Responder§r - accepts filtered items into the container%n- §6Dynamic Item Responder§r - accepts items already in the container%n- §6Item Overflow Responder§r - accepts items nobody else wants%n- §6Item Terminator§r - takes all unfiltered items%n- §6Item Extractor§r - pulls items out of the container into the network%n- §6Item Broadcaster§r - offers the container's items to request pipes%n- §6Item Stock Keeper§r - keeps a set amount of items in the container%n%nCrafting chips exist but have no use: crafting pipes are disabled in this version.
+
+# Quest: Light Fixtures
+betterquesting.quest.Wwf3tAib5h8DpMrL2zdq2g.name=Light Fixtures
+betterquesting.quest.Wwf3tAib5h8DpMrL2zdq2g.desc=Three more multipart lights, each also in an inverted version:%n- §6Fixture§r - a flat glass light%n- §6Cage Lamp§r - a light under iron bars%n- §6Fallout Light§r - a protected light with gold nuggets
+
+# Quest: Microblocks and Saws
+betterquesting.quest.XGNs1ks4RpGd3UNPBCM9qw.name=Microblocks and Saws
+betterquesting.quest.XGNs1ks4RpGd3UNPBCM9qw.desc=§3Forge Multipart§r saws cut blocks into microblocks right in the crafting grid: a block next to a saw gives two slabs, a slab gives two panels, and so on. Hollow covers, edges and corners are made the same way.%n%nThe §6Stone Saw§r cuts only soft blocks, the §6Iron Saw§r cuts most blocks and the §6Diamond Saw§r cuts everything. Project Red needs saws for silicon, the draw plate, framed wires and control panels.
+
+# Quest: Block Breaker
+betterquesting.quest.XllP3UUJVNhtzWkItsGPmQ.name=Block Breaker
+betterquesting.quest.XllP3UUJVNhtzWkItsGPmQ.desc=On a redstone pulse the §6Block Breaker§r mines the block in front of it like an iron pickaxe and pushes the drops out of its back into a container or pipe. It needs no power.
+
+# Quest: Gem Armor
+betterquesting.quest.XsN0jjMt-2Pg-BYeeuCFJw.name=Gem Armor
+betterquesting.quest.XsN0jjMt-2Pg-BYeeuCFJw.desc=Each gem also makes a full armor set. It protects as well as diamond armor but wears out faster. Peridot armor enchants better.
+
+# Quest: Charging Bench
+betterquesting.quest.Y-DDSXpypnWG3Ipj7B77dA.name=Charging Bench
+betterquesting.quest.Y-DDSXpypnWG3Ipj7B77dA.desc=The §6Charging Bench§r charges every chargeable item in it from the power network: batteries, the §6Electric Screwdriver§r and the §6Jetpack§r.
+
+# Quest: Cell Gates
+betterquesting.quest.Y20fwI65TCBP6GLSq4F1jQ.name=Cell Gates
+betterquesting.quest.Y20fwI65TCBP6GLSq4F1jQ.desc=Cells are gates with a wire running through them, so signals can cross in one block:%n- §6Null Cell§r - two wires cross without touching%n- §6Invert Cell§r and §6Buffer Cell§r - the crossing wire controls a NOT or buffer%n- §6AND Cell§r - an AND gate you can chain in a row%n- §6Data Cell§r - a latch you can stack%n%nThey are made with §6Wired Plates§r and a §6Platformed Plate§r.
+
+# Quest: Project Red Exploration
+betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.name=Project Red Exploration
+betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.desc=§3Project Red Exploration§r adds new ores, generated by §3Custom Ore Generation§r in these biomes:%n- §6Tin Ore§r - Plains, Sunflower Plains and Ice Plains, Y 16-48%n- §6Ruby Ore§r - Extreme Hills and Ice Mountains, Y 8-40%n- §6Sapphire Ore§r - Swamps and rivers, Y 8-40%n- §6Peridot Ore§r - Savannas, Y 8-40%n%nThe ore table in the §6Guide Book§r lists them too. Project Red copper, silver and electrotine ores do not generate.
+
+# Quest: Wool Gin
+betterquesting.quest.ZOQW7WpdiSrIeumATVovXQ.name=Wool Gin
+betterquesting.quest.ZOQW7WpdiSrIeumATVovXQ.desc=The §6Wool Gin§r is made from sticks and an §6Iron Coil§r. Craft it with §6Wool§r to get string back. It wears out slowly.
+
+# Quest: Tin
+betterquesting.quest.aeIZHY68PInlzm8z6XlX7A.name=Tin
+betterquesting.quest.aeIZHY68PInlzm8z6XlX7A.desc=Mine §6Tin Ore§r with a stone pickaxe or better and smelt it into §6Tin Ingots§r. Nine ingots make a §6Block of Tin§r.%n%nTin is needed for §6Batteries§r, which unlock the rest of Project Red's power machines.
+
+# Quest: IC Printer
+betterquesting.quest.bBkHoszBFALpSoINJ_aVXQ.name=IC Printer
+betterquesting.quest.bBkHoszBFALpSoINJ_aVXQ.desc=The §6IC Printer§r prints the design from a blueprint onto an §6IC Chip§r, made from gold nuggets, quartz and a diamond. Printing uses up the parts the design needs, so keep resources inside.
+
+# Quest: Item Barrel
+betterquesting.quest.bPbTcHkxRB7DaAVqn5IMLg.name=Item Barrel
+betterquesting.quest.bPbTcHkxRB7DaAVqn5IMLg.desc=The §6Item Barrel§r stores up to 128 stacks of a single item. Right-click it with an item to put the stack in, double-click to put in all matching items from your inventory. Left-click takes a stack out, sneak-left-click takes one item. Pipes and hoppers can use it like a chest.
+
+# Quest: Red Alloy
+betterquesting.quest.cZegkieexk27MpRZraVdWA.name=Red Alloy
+betterquesting.quest.cZegkieexk27MpRZraVdWA.desc=Surround an §6Iron Ingot§r with 8 §6Redstone§r to get a §6Red Iron Compound§r, then smelt it into a §6Red Alloy Ingot§r.%n%nRed alloy is used for wires, tools and many gates.
+
+# Quest: Bus Gates
+betterquesting.quest.e65dq57iRJxIxG8FT_WZ0Q.name=Bus Gates
+betterquesting.quest.e65dq57iRJxIxG8FT_WZ0Q.desc=Bus gates work with all 16 channels of a §6Bundled Cable§r at once:%n- §6Bus Transceiver§r - passes a bundled signal across, in the direction chosen by its two side inputs%n- §6Bus Converter§r - turns a bundled signal into a redstone strength from 0 to 15, and back%n- §6Bus Randomizer§r - on a side input, sends random signals on the channels you choose in its GUI
 
 # Quest: Project Red Jetpack
 betterquesting.quest.fAbEqa8XSP92KLOFkYIdKw.name=Project Red Jetpack
 betterquesting.quest.fAbEqa8XSP92KLOFkYIdKw.desc=The §6Jetpack§r is a diamond chestplate with batteries, a §6Battery Box§r and emeralds. Wear it and hold jump to fly up. It gives the same protection as a diamond chestplate and uses its charge while flying, so keep a §6Charging Bench§r nearby.
+
+# Quest: Randomizers
+betterquesting.quest.fHEnsMZpSLwa1_UlWeyCkw.name=Randomizers
+betterquesting.quest.fHEnsMZpSLwa1_UlWeyCkw.desc=§6Energized Silicon Chips§r make randomness:%n- §6Randomizer§r - while powered, turns its outputs on and off at random%n- §6Dec Randomizer§r - turns on exactly one random output
+
+# Quest: Circuit Components
+betterquesting.quest.g4fsziXI9HH9uhXXUX2_5w.name=Circuit Components
+betterquesting.quest.g4fsziXI9HH9uhXXUX2_5w.desc=Gates are crafted from small parts made on §6Circuit Plates§r:%n- §6Conductive Plate§r - redstone on a plate%n- §6Anode§r - three from redstone and plates%n- §6Cathode§r - a redstone torch on a plate%n- §6Pointer§r - stone, a redstone torch and a plate, used in timers and counters
+
+# Quest: Project Red Batteries
+betterquesting.quest.gerKw4Vvams8JY6CFoPy3w.name=Project Red Batteries
+betterquesting.quest.gerKw4Vvams8JY6CFoPy3w.desc=A §6Battery§r is made from §6Electrotine§r, §6Tin Ingots§r and a copper ingot. It stores Project Red power for portable tools and machines.%n%nRecharge empty batteries in a §6Battery Box§r or a §6Charging Bench§r.
+
+# Quest: Gem and Metal Blocks
+betterquesting.quest.imnckUgY_xGgZDjLNrfOjQ.name=Gem and Metal Blocks
+betterquesting.quest.imnckUgY_xGgZDjLNrfOjQ.desc=Nine gems, ingots or electrotine dust craft into a storage block: §6Ruby§r, §6Sapphire§r, §6Peridot§r, §6Copper§r, §6Tin§r and §6Electrotine§r. Six blocks make six walls of the same material.
+
+# Quest: Project Red Solar Panel
+betterquesting.quest.ky8YvodKZKBSR9TXQk_rEw.name=Project Red Solar Panel
+betterquesting.quest.ky8YvodKZKBSR9TXQk_rEw.desc=The §6Solar Panel§r is the simplest power source for Project Red machines. It is a multipart on top of a block and makes power in daylight.%n%nConnect panels to machines with §6Low Load Power Lines§r. Use several panels for hungry machines. At night, power comes only from a §6Battery Box§r or an §6Electrotine Generator§r.
+
+# Quest: Electrotine
+betterquesting.quest.l3qjkvjGPYmPfTWrBgFPMg.name=Electrotine
+betterquesting.quest.l3qjkvjGPYmPfTWrBgFPMg.desc=In this pack §6Electrotine§r is not mined. Craft §6Lapis Lazuli Powder§r with §6Red Copper Powder§r to get 4 Electrotine.%n%nSurround an §6Iron Ingot§r with 8 Electrotine and smelt the compound into an §6Electrotine Alloy Ingot§r. Electrotine with §6Silicon§r makes §6Electro Silicon§r for solar panels.
+
+# Quest: Latches
+betterquesting.quest.l8th1CGLGMxHgn8pZ-HoSg.name=Latches
+betterquesting.quest.l8th1CGLGMxHgn8pZ-HoSg.desc=Latches remember a state:%n- §6RS Latch§r - one input turns it on, the other turns it off%n- §6Toggle Latch§r - every pulse flips the output, and the lever on it flips it by hand%n- §6Transparent Latch§r - copies the data input while the enable input is on, and holds it when enable turns off
+
+# Quest: Gems
+betterquesting.quest.ldpwqtWeV7_RSwG6g_sPBg.name=Gems
+betterquesting.quest.ldpwqtWeV7_RSwG6g_sPBg.desc=§6Ruby§r, §6Sapphire§r and §6Peridot§r ores need an iron pickaxe and drop the gems themselves. Fortune gives more.%n%nGems make tools, armor, saws and sickles, and the sapphire goes into the §6Electric Screwdriver§r.
+
+# Quest: Bundled Cable
+betterquesting.quest.lm2Fy2CeABCTbsfZ0fuKEA.name=Bundled Cable
+betterquesting.quest.lm2Fy2CeABCTbsfZ0fuKEA.desc=A §6Bundled Cable§r is made from 5 insulated wires and 4 string. It carries 16 separate signals, one per colour. Insulated wires and bundled gates connect to it.%n%nColoured bundled cables do not connect to bundled cables of other colours. Bundled cable on a plate gives a §6Bundled Plate§r for bus gates.%n%nThe §3OpenComputers§r redstone card can read and write bundled cables too.
+
+# Quest: Coils and Motor
+betterquesting.quest.nbjQ7zpgTLr8-y5QLHdlEw.name=Coils and Motor
+betterquesting.quest.nbjQ7zpgTLr8-y5QLHdlEw.desc=Draw a §6Copper Coil§r from any copper ingot with the §6Draw Plate§r. A §6Motor§r takes two copper coils, stone, redstone and an iron ingot.%n%nCoils and motors go into frame motors and actuators. The iron coil goes into the §6Wool Gin§r. The gold coil has no use in this pack yet.
+
+# Quest: Illumar
+betterquesting.quest.nnNHltfNOYFmojy6daNdAQ.name=Illumar
+betterquesting.quest.nnNHltfNOYFmojy6daNdAQ.desc=§6Illumar§r is made from two §6Glowstone Dust§r and two dyes of one colour. There are 16 colours.%n%nIt is used for lamps, lanterns, illumar buttons, routed pipes and routing chips.
+
+# Quest: Lamps
+betterquesting.quest.o5gooGMATIzpTtM4J3eFRg.name=Lamps
+betterquesting.quest.o5gooGMATIzpTtM4J3eFRg.desc=A §6Lamp§r is made from §6Illumar§r, glass panes and redstone. It lights up when powered. An §6Inverted Lamp§r, made with a redstone torch, is lit until it gets a signal.%n%nLamps come in all 16 illumar colours.
+
+# Quest: State Cell and Synchronizer
+betterquesting.quest.od4RQXIJfzz9cpxArBL9EQ.name=State Cell and Synchronizer
+betterquesting.quest.od4RQXIJfzz9cpxArBL9EQ.desc=- §6State Cell§r - a timer with memory: after a pulse it holds its output for a set time, then sends a pulse forward. Chain them for step-by-step machines.%n- §6Synchronizer§r - waits until both side inputs have pulsed, then sends one pulse.
+
+# Quest: Electric Screwdriver
+betterquesting.quest.p7nwejbg2yRspzLsTUYaNg.name=Electric Screwdriver
+betterquesting.quest.p7nwejbg2yRspzLsTUYaNg.desc=The §6Electric Screwdriver§r works like the normal one but uses charge instead of durability. Recharge it on a §6Charging Bench§r.
+
+# Quest: Illumar Buttons
+betterquesting.quest.q8gNzlVn1NuHLWcdEifing.name=Illumar Buttons
+betterquesting.quest.q8gNzlVn1NuHLWcdEifing.desc=Craft a stone button with two §6Illumar§r to get an §6Illumar Button§r. It glows while pressed.%n%nAdd a redstone torch to get a §6Feedback Button§r: it stays lit while the block behind it is powered, so it can show the state of a machine.
+
+# Quest: Auto Crafting Bench
+betterquesting.quest.rQ5tEfRQfPc_vkjMDJryrg.name=Auto Crafting Bench
+betterquesting.quest.rQ5tEfRQfPc_vkjMDJryrg.desc=The §6Auto Crafting Bench§r crafts by itself with power. Put §6Recipe Plans§r from a Project Bench into it and feed it ingredients with pipes or importers.
+
+# Quest: Red Alloy Wire
+betterquesting.quest.rkhe286bWJzG6iMttrT1TA.name=Red Alloy Wire
+betterquesting.quest.rkhe286bWJzG6iMttrT1TA.desc=Three §6Red Alloy Ingots§r in a column make 12 §6Red Alloy Wire§r. Place it on any face of a block, even on walls and ceilings. It powers the block it lies on and connects to redstone, gates and other wires.%n%nWires also go on §6Circuit Plates§r: a §6Wired Plate§r is used in cell gates.
+
+# Quest: IC Workbench
+betterquesting.quest.sVzPLde49-J0NzjJNDGQ9w.name=IC Workbench
+betterquesting.quest.sVzPLde49-J0NzjJNDGQ9w.desc=The §6IC Workbench§r lets you design your own gate. Put an §6IC Blueprint§r on it and draw a circuit of wires and gates on a grid of up to 16x16 tiles. Mark the inputs and outputs on the four sides.%n%nThe blueprint keeps the design, so you can copy it by crafting it with empty blueprints.
+
+# Quest: Project Bench
+betterquesting.quest.uuluJUdFUMM_1Nbb2iqGZA.name=Project Bench
+betterquesting.quest.uuluJUdFUMM_1Nbb2iqGZA.desc=The §6Project Bench§r is a crafting table with 18 slots of storage. It takes ingredients from that storage, so you can craft many times without refilling the grid.%n%nPut a §6Recipe Plan§r (paper and blue dye) into it to save the current recipe.
+
+# Quest: Basic Logic Gates
+betterquesting.quest.uuqH99lfyZzmpmlCnXt7wg.name=Basic Logic Gates
+betterquesting.quest.uuqH99lfyZzmpmlCnXt7wg.desc=Gates are flat parts placed on a block face. Most have up to three inputs and one output, shown by the small arrow. Shift-right-click with a §6Screwdriver§r to turn single inputs off.%n%n- §6NOT§r - output is on when the input is off%n- §6AND§r, §6NAND§r - all inputs on%n- §6OR§r, §6NOR§r - any input on%n- §6XOR§r, §6XNOR§r - exactly one of two inputs on%n- §6Buffer§r - copies the input to both sides
+
+# Quest: Lanterns
+betterquesting.quest.vXlgTtnGollAVgc_5vdSDA.name=Lanterns
+betterquesting.quest.vXlgTtnGollAVgc_5vdSDA.desc=A §6Lantern§r is a small lamp that hangs from a ceiling, stands on a floor or sticks to a wall. It is a multipart, so it can share a block with wires and gates.%n%nInverted lanterns are lit without a signal.
+
+# Quest: Item Transport Pipe
+betterquesting.quest.wqLAJ_bcunC0DPK5xFWQ7g.name=Item Transport Pipe
+betterquesting.quest.wqLAJ_bcunC0DPK5xFWQ7g.desc=The §6Item Transport Pipe§r (stone and glass) carries items between routed pipes and machines. Items enter it from importers, block breakers and other machines.%n%n- §6Network Valve Pipe§r - right-click it with a §6Screwdriver§r to set each side to input only, output only or both, making one-way paths%n- §6Network Latency Pipe§r - routes count it as a very long path, so items avoid it if another path exists
+
+# Quest: Teleposer
+betterquesting.quest.wz3FcFRN6AHe71gpy0oA-A.name=Teleposer
+betterquesting.quest.wz3FcFRN6AHe71gpy0oA-A.desc=The §6Teleposer§r redirects ender pearls and needs power.%n%n1. Drop an §6Ender Pearl§r onto a powered Teleposer. It becomes an §6Infused Ender Pearl§r that remembers that Teleposer.%n2. Drop the infused pearl onto a second Teleposer.%n3. Ender pearls thrown at the second Teleposer now fly to the first one.
+
+# Quest: Item Importers
+betterquesting.quest.x0nH4fYa4Jx-TPNJf2Hryw.name=Item Importers
+betterquesting.quest.x0nH4fYa4Jx-TPNJf2Hryw.desc=On a redstone pulse the §6Item Importer§r takes items from the container in front and pushes them out of its back. It also picks up dropped items.%n%nThe §6Filtered Importer§r only takes the items in its filter.
+
+# Quest: IC Gate
+betterquesting.quest.xAKq5IXd-xEUkVlgd-gBlg.name=IC Gate
+betterquesting.quest.xAKq5IXd-xEUkVlgd-gBlg.desc=Craft a printed §6IC Chip§r in the middle of 8 §6Circuit Plates§r to get an §6IC Gate§r. It works like any other gate, with the inputs and outputs you designed.
+
+# Quest: Deviating Lily
+betterquesting.quest.xPXpMYdBYP0p-riLB1SrPQ.name=Deviating Lily
+betterquesting.quest.xPXpMYdBYP0p-riLB1SrPQ.desc=§6Deviating Lilies§r grow wild on grass. Break a grown one for §6Lily Seeds§r, which work as dye of the flower's colour.%n%nPlant seeds on grass or dirt. A young lily near a grown one of another colour can get pollinated by the wind and turn into the mixed colour, just like mixing dyes. Bone meal speeds up growth.
+
+# Quest: Sickles
+betterquesting.quest.xu26eRqF1uyV-b1tVpwPTA.name=Sickles
+betterquesting.quest.xu26eRqF1uyV-b1tVpwPTA.desc=A §6Sickle§r breaks leaves in a 3x3x3 area and harvests crops in a 5x5 area at once. Sickles come in wood, stone, iron, gold, diamond and all three gems.
+
+# Quest: Electro Silicon
+betterquesting.quest.yFiq836fx3FWY_6jGguciw.name=Electro Silicon
+betterquesting.quest.yFiq836fx3FWY_6jGguciw.desc=Surround §6Silicon§r with 8 §6Electrotine§r and smelt the compound into §6Electro Silicon§r. Three of them make a §6Solar Panel§r.
+
+# Quest: Silicon Chips
+betterquesting.quest.z3vg7lKTLrL7js6Olb6g9g.name=Silicon Chips
+betterquesting.quest.z3vg7lKTLrL7js6Olb6g9g.desc=Put §6Infused Silicon§r on three §6Circuit Plates§r to get a §6Silicon Chip§r, and §6Energized Silicon§r for an §6Energized Silicon Chip§r.%n%nSilicon chips go into memory and bus gates, energized chips into randomizers.
+
+
+## Quest Line: Tinkers' Construct
+betterquesting.questline.GiZ80UCbSb2hHOq0cB9Vsg.name=Tinkers' Construct
+betterquesting.questline.GiZ80UCbSb2hHOq0cB9Vsg.desc=Modular tools, the smeltery and casting from Tinkers' Construct, and how they tie into NTM.
+
+# Quest: Smeltery Heat
+betterquesting.quest.-pPsFcBzbJk7ZSqa26zbIw.name=Smeltery Heat
+betterquesting.quest.-pPsFcBzbJk7ZSqa26zbIw.desc=Every NTM metal has a melting point, and the smeltery is only as hot as its fuel. §bLava§r melts the common metals: iron, copper, steel, titanium, the bronzes, red copper, uranium, plutonium and the like. Hotter metals sit in the controller without melting until the tank gets a better fuel:%n- §6Diesel§r - tungsten, tantalum, desh, technetium and cadmium steel, ferrouranium, saturnite, niobium, hafnium, iridium, BSCCO%n- §6Kerosene§r - starmetal, osmiridium, magnetized tungsten, australium%n- §6Gasoline§r - schrabidium, solinium, schrabidate, schraranium. Their blocks need §6Hydrazine§r.%n- §6BF Rocket Fuel§r, §6Blood Fuel§r or §6N-MASS Tetrahexaethanol§r - CMB steel, ghiorsium%n- §6NITAN§r or §6Dicyanoacetylene§r - dineutronium%n%nHeating oil, light oil, LPG, petroil, biofuel and ethanol unlock nothing new, but burn hotter than lava and melt faster. Fill the seared tank with them like with lava, for example with a faucet on an NTM fluid barrel.%n%nNTM's foundry ignores these limits.
+
+# Quest: Casting and Casts
+betterquesting.quest.-ySO40JOJPFPC9MUbtQGfw.name=Casting and Casts
+betterquesting.quest.-ySO40JOJPFPC9MUbtQGfw.desc=A §3Casting Table§r shapes metal with a cast, a §3Casting Basin§r casts whole blocks.%n%n- Pour 1 ingot of §6Aluminium Brass§r onto an empty table for a §6Blank Cast§r.%n- Put a tool part, an ingot or a brick on the table and pour aluminium brass (or 2 ingots of gold) over it to get a cast of its shape. The item inside is used up, the cast is not used up when you cast with it.%n- §3Casting Channels§r carry metal sideways from a drain to several tables.%n%nOne cast of each part is enough for every metal, NTM's included.
+
+# Quest: Modifiers
+betterquesting.quest.3b69VekYEOAhAT84QNL-xA.name=Modifiers
+betterquesting.quest.3b69VekYEOAhAT84QNL-xA.desc=Put a tool and an item into the §3Tool Station§r or §3Tool Forge§r to modify the tool. A new tool has three modifier slots, and most modifiers take one:%n- §cRedstone§r - mines faster%n- §9Lapis Lazuli§r - Fortune or Looting%n- §fNether Quartz§r - more damage%n- §bDiamond§r - +500 durability and the Obsidian mining level%n- §aEmerald§r - +50%% durability and the Redstone mining level%n- §2Ball of Moss§r (9 mossy cobblestone) - the tool repairs itself%n- §6Blaze Powder§r - sets targets on fire%n- §6Silky Jewel§r - Silk Touch%n%nA §6Diamond§r with a §6Block of Gold§r adds an extra slot, and so does a §6Nether Star§r.
+
+# Quest: NTM Harvest Modifiers
+betterquesting.quest.6WkfqAemiQNljtlbM9oVpg.name=NTM Harvest Modifiers
+betterquesting.quest.6WkfqAemiQNljtlbM9oVpg.desc=NTM's machine upgrades fit Tinkers tools as modifiers and give them the same harvest abilities as NTM's own tools:%n- §6Smelter Upgrade§r - Auto-Smelter, needs the §dObsidian§r mining level%n- §6Shredder Upgrade§r - Auto-Shredder, §9Cobalt§r%n- §6Drop of Mercury§r - Mercury Touch, §9Cobalt§r%n- §6Centrifuge Upgrade§r - Auto-Centrifuge, §5Manyullyn§r%n- §6Crystallizer Upgrade§r - Auto-Crystallizer, §bSchrabidium§r%n%nEach takes one modifier slot, and a tool can have only one of them. The item's tooltip shows the level it needs. A §bDiamond§r modifier lifts a tool to §dObsidian§r, enough for the smelter.
+
+# Quest: NTM Metal Properties
+betterquesting.quest.DGeZA1vS6cA2brNsAZpQ_Q.name=NTM Metal Properties
+betterquesting.quest.DGeZA1vS6cA2brNsAZpQ_Q.desc=Many NTM metals give tools a special property. Every part made of the metal adds one more level:%n- §6Stainless Steel§r, §6High-Speed Steel§r, §6Technetium Steel§r, §6Desh§r - 25%% chance per part to take no damage, up to 75%%%n- §6Saturnite§r - the tool slowly repairs itself%n- §6Starmetal§r - mines faster under the open sky, twice as fast at night%n- §6Ferrouranium§r, §6CMB Steel§r - hits slow and weaken the target%n- §6Gunmetal§r, §6Weapon Steel§r - +2 damage per part%n- §6Magnetized Tungsten§r - mined drops go straight into your inventory%n- §6Tungsten§r, §6Osmiridium§r, §6Dineutronium§r - extra knockback%n- §6Schrabidium§r - hits irradiate the target
+
+# Quest: Crafting Station
+betterquesting.quest.FwlYaM3vNnyMAcbrHQSYpQ.name=Crafting Station
+betterquesting.quest.FwlYaM3vNnyMAcbrHQSYpQ.desc=The §3Crafting Station§r is a crafting table that keeps the items in its grid when you close it. Placed next to a chest, it shows the chest's contents in its window, so you can craft straight from storage.
+
+# Quest: NTM Weapon Modifiers
+betterquesting.quest.MES3-tLbbfTdVLyw_XNM6w.name=NTM Weapon Modifiers
+betterquesting.quest.MES3-tLbbfTdVLyw_XNM6w.desc=Two NTM materials work as weapon modifiers:%n- §6Polonium-210 Ingot§r - Radioactive Blade: every hit irradiates the target%n- §6Bar of White Phosphorus§r - Phosphorus Tip: every hit sets the target on fire with burning phosphorus%n%nEach takes one modifier slot, and a second item makes the effect stronger.
+
+# Quest: Ranged Weapons
+betterquesting.quest.N3DW_2EFNXtGHxTpbjRx-Q.name=Ranged Weapons
+betterquesting.quest.N3DW_2EFNXtGHxTpbjRx-Q.desc=Tinkers' Weaponry adds bows and throwing weapons built like any other tool:%n- §6Shortbow§r, §6Longbow§r and §6Crossbow§r%n- §6Arrows§r and §6Bolts§r - a whole stack of ammo in one item%n- §6Throwing Knives§r, §6Shuriken§r and §6Javelins§r%n%nBowstrings are made from string, fletchings from feathers, leaves or slime. The §6Tinkers' Weaponry§r book has the details.
+
+# Quest: Foundry Molds for Tinkers Parts
+betterquesting.quest.O42joIRRx2fzdy9cWlDDfQ.name=Foundry Molds for Tinkers Parts
+betterquesting.quest.O42joIRRx2fzdy9cWlDDfQ.desc=NTM's foundry casts Tinkers parts too, and it ignores the smeltery's heat limits. Put any Tinkers part and a §6Blank Foundry Mold§r into the smithing slots of an NTM anvil to get a mold of that shape. Pour metal from the §3Crucible§r into it in a §3Shallow Foundry Basin§r, or a §3Foundry Basin§r for big parts of 3 ingots and more.%n%n31 metals can be cast this way, every NTM tool metal included. The §3Crucible§r also melts Tinkers parts and broken tool shards back into metal.
+
+# Quest: Drying Rack
+betterquesting.quest.OfCPWAoHLsVZh_3ZSUM61g.name=Drying Rack
+betterquesting.quest.OfCPWAoHLsVZh_3ZSUM61g.desc=The §3Drying Rack§r is made from three wooden slabs. Put raw meat or fish on it and after 5 minutes it turns into §6Jerky§r. Even rotten flesh dries into edible §6Monster Jerky§r.%n%nEvery kind of jerky counts as a new food for §dSpice of Life§r.
+
+# Quest: Heart Canisters
+betterquesting.quest.Ou7_Wqcw5KyaXFmJyCeZNw.name=Heart Canisters
+betterquesting.quest.Ou7_Wqcw5KyaXFmJyCeZNw.desc=Heart canisters permanently add health while worn in the accessory slots.%n%n1. An empty canister is made from 4 aluminium ingots, or from 4 tin ingots around a bone.%n2. Monsters sometimes drop §cMini Red Hearts§r.%n3. Combine an empty canister, a mini heart, a §6Necrotic Bone§r and a §bDiamond Apple§r (an apple surrounded by diamonds) into a §cRed Heart Canister§r.
+
+# Quest: Tool Forge
+betterquesting.quest.PBvZspD5pfKtCrXb2sfZXA.name=Tool Forge
+betterquesting.quest.PBvZspD5pfKtCrXb2sfZXA.desc=The §3Tool Forge§r is a §3Tool Station§r on four blocks of one metal, under three §6Seared Bricks§r blocks. It does everything the station does and also builds the big tools:%n- §6Hammer§r and §6Excavator§r dig 3x3%n- §6Lumber Axe§r fells a whole tree%n- §6Scythe§r harvests and hits in an area%n- §6Cleaver§r and §6Battleaxe§r are heavy weapons%n%nBig tools need tough rods, tough bindings and large plates, which cost a lot more material.
+
+# Quest: Smeltery Alloys
+betterquesting.quest.RlRniyAs1X44ZWn60mFA0Q.name=Smeltery Alloys
+betterquesting.quest.RlRniyAs1X44ZWn60mFA0Q.desc=Melt two metals in the right ratio and the smeltery mixes the alloy by itself:%n- §6Bronze§r - 3 copper to 1 tin%n- §6Aluminium Brass§r - 3 aluminium to 1 copper%n- §6Alumite§r - aluminium, iron and obsidian%n- §6Manyullyn§r - cobalt and ardite%n%nNTM's crucible alloys mix here as well: high-speed steel, ferrouranium, technetium and cadmium steel, magnetized tungsten, stainless steel, BSCCO and gallium arsenide. In return, NTM's §3Crucible§r mixes manyullyn, alumite and aluminium brass.
+
+# Quest: Tinkers' World
+betterquesting.quest.c3dhEKCSijNvVZYlKRNXJw.name=Tinkers' World
+betterquesting.quest.c3dhEKCSijNvVZYlKRNXJw.desc=Tinkers' Construct adds two things to the world:%n- §6Slime Islands§r float high in the sky, with §6Congealed Slime§r and slimy trees. Slime is a very durable but slow tool material and makes bounce pads.%n- §6Oreberry Bushes§r grow underground in the dark. Their berries melt in the smeltery into nuggets of iron, gold, copper, tin or aluminium.
+
+# Quest: Traveller's Gear
+betterquesting.quest.jBNMzxw8-s4NbjdM7rDvqQ.name=Traveller's Gear
+betterquesting.quest.jBNMzxw8-s4NbjdM7rDvqQ.desc=Tinkers' Armory adds light gear with useful abilities:%n- §6Traveller's Goggles§r - zoom%n- §6Traveller's Vest§r - swim faster%n- §6Traveller's Wings§r - jump higher, needs bronze%n- §6Traveller's Boots§r - step up full blocks%n- §6Traveller's Gloves§r - hold mining speed modifiers%n- §6Traveller's Belt§r - swaps your hotbar%n%nThey take modifiers like tools, for example feather fall, double jump or auto-repair with moss. The §6Knapsack§r gives you extra storage.
+
+# Quest: Tinkers' Tools
+betterquesting.quest.pIyEAl7p1NRNS121lPXB8Q.name=Tinkers' Tools
+betterquesting.quest.pIyEAl7p1NRNS121lPXB8Q.desc=A §6Pickaxe§r is a head, a rod and a binding. The head sets the mining level and speed, the rod changes the durability, and each part adds its material's properties. Hover over a tool to see its stats.%n%nTinkers tools do not disappear when they break: a broken tool just stops working until you repair it in the §3Tool Station§r with the material of its head.%n%nMining levels go §7Stone§r, Iron, §4Redstone§r, §dObsidian§r, §9Cobalt§r and §5Manyullyn§r. NTM adds two more on top: §bSchrabidium§r and §3Dineutronium§r.
+
+# Quest: NTM Tool Materials
+betterquesting.quest.usXyDJ4Ikrh55Ws3VTN3rA.name=NTM Tool Materials
+betterquesting.quest.usXyDJ4Ikrh55Ws3VTN3rA.desc=23 NTM metals are Tinkers materials. Their parts are cast in the smeltery like any other metal, and they follow NTM's progression:%n- Iron: §6Minecraft Grade Copper§r%n- §4Redstone§r: §6Gunmetal§r%n- §dObsidian§r: §6Bismuth Bronze§r, §6Arsenic Bronze§r, §6Zirconium§r%n- §9Cobalt§r: §6Titanium§r, §6Stainless Steel§r, §6Weapon Steel§r, §6High-Speed Steel§r, §6Bismuth§r, §6Tungsten§r, §6Tantalum§r, §6Cadmium Steel§r, §6Technetium Steel§r%n- §5Manyullyn§r: §6Desh§r, §6Ferrouranium§r, §6Saturnite§r, §6Magnetized Tungsten§r, §6Starmetal§r%n- §bSchrabidium§r: §6Osmiridium§r, §6Schrabidium§r, §6CMB Steel§r%n- §3Dineutronium§r: §6Dineutronium§r%n%nTools keep the hazards of their metal: a schrabidium pickaxe is as radioactive as the ingots it was made from.
+
+# Quest: Manyullyn
+betterquesting.quest.wmEE2aiNEa2IKUzkm641qQ.name=Manyullyn
+betterquesting.quest.wmEE2aiNEa2IKUzkm641qQ.desc=§5Manyullyn§r is Tinkers' strongest metal and lifts tools to the §5Manyullyn§r mining level. Mix §6Cobalt§r and §6Ardite§r in the smeltery.%n%n- Cobalt is NTM's: §6Cobalt Ore§r generates in savanna biomes.%n- §6Ardite Ore§r generates in the Nether.%n%nBoth ores need a pickaxe of the §9Cobalt§r mining level.
 
 
 ## Quest Line: Kill All the Things
@@ -4022,6 +4095,10 @@ betterquesting.quest.MEYINQuMSDO32fiIVOdL1A.desc=Starmetal tools are built from 
 betterquesting.quest.NB6qs0xZSHaY5Sik2IoTxg.name=Red Key
 betterquesting.quest.NB6qs0xZSHaY5Sik2IoTxg.desc=The §6Red Key§r is able to open any container that requires a regular key, regardless of the pin configuration of the lock, and it is one of the only two keys capable of opening the keyhole found on strange stone, in order to open a §eRed Room§r. The key has no durability, and can be reused indefinitely.%n%nIt is made on §6Pedestals§r: put a §6Cracked Key§r on the central pedestal, an §6Alexandrite§r below it and three §6Selenium Steel§r ingots on the other sides.
 
+# Quest: Firebricks
+betterquesting.quest.ND1PyMsZJOBbvtBbgpqdxw.name=Firebricks
+betterquesting.quest.ND1PyMsZJOBbvtBbgpqdxw.desc=NTM's machines start with §6Firebricks§r: the §3Blast Furnace§r alone needs 32. In this pack §6Fireclay§r no longer fires in a furnace, it needs the smeltery.%n%n1. Mix §6Fireclay§r: 3 clay with aluminium powder or aluminium ore, or 2 clay with limestone and sand.%n2. Melt it in the smeltery into §6Molten Refractory§r. One fireclay gives one firebrick.%n3. Cast it on an §6Ingot Cast§r into firebricks, or in a §3Casting Basin§r straight into a §6Firebricks§r block.%n%nAn §6Ingot Cast§r is made by pouring 1 ingot of §6Aluminium Brass§r (3 aluminium to 1 copper, mixed in the smeltery) or 2 ingots of gold over an ingot or a brick on the casting table.%n%nOnce the §3Blast Furnace§r runs, it makes firebricks too: aluminium powder or limestone powder with clay gives 8 at a time.
+
 # Quest: T-51b Power Armor
 betterquesting.quest.QPt3cE-2RDWXe44KCNXSOQ.name=T-51b Power Armor
 betterquesting.quest.QPt3cE-2RDWXe44KCNXSOQ.desc=The §6T-51b§r is the first electric power armor. Each piece is assembled in the Assembly Machine from titanium armor, §6Titanium Armor Plating§r forged on the steel anvil, motors and integrated circuits, and requires a blueprint.%n%nPower armor runs on electricity: it drains its charge while worn and gives high damage resistance in return. Recharge it at a §3Charging Station§r, or carry a §6Suit Battery§r to top it up in the field.
@@ -4054,6 +4131,10 @@ betterquesting.quest.XbTJRWJNTKa4UEeLPV0urg.desc=Well, you've completed the spac
 betterquesting.quest.Zpwlu-OeTpCvf7vTFz-BIA.name=Agriculture and Farming
 betterquesting.quest.Zpwlu-OeTpCvf7vTFz-BIA.desc=Three mods overhaul farming and food in this pack.%n%n§dPam's HarvestCraft§r adds 40+ crops, many fruit trees, 10 fish, beekeeping, and 75+ foods. Key blocks: §3Presser§r (produces oils, honey, etc.), §3Market§r (buys seeds and saplings for emeralds), §3Shipping Block§r (sells crops for emeralds). Right-clicking a mature crop harvests and replants it.%n%n§dAgriCraft§r adds genetics-based crop breeding. Plants have six stats - Growth, Gain, Strength, Resistance, Fertility, and Mutativity - inherited from parent crops when cross-breeding. Higher stats are dominant. Mutations can unlock new crop species entirely. Weeds will compete with and eventually kill unmanaged crops. Plants have specific soil, light, and fluid requirements, so placement matters.%n%n§dHunger Overhaul§r requires farmland to be placed adjacent to water - untouched dry tilled soil will not function.%n%n§2Note that the crops should be planted on the Crop Sticks.
 
+# Quest: Smeltery
+betterquesting.quest.ZvDJh1u23rzOA4l-nmZW3g.name=Smeltery
+betterquesting.quest.ZvDJh1u23rzOA4l-nmZW3g.desc=The §3Smeltery§r is your first real metalworks, long before NTM's own crucible.%n%n1. Craft §6Grout§r from clay, sand and gravel and fire it in a furnace into §6Seared Bricks§r.%n2. Lay a 3x3 floor of §6Seared Bricks§r blocks and build a ring of them around the space above it. The ring holds the §3Smeltery Controller§r, at least one §3Seared Tank§r and §3Smeltery Drains§r. More rings make it taller.%n3. Fill the tank with §bLava§r. An Ex Nihilo §3Crucible§r makes it from cobblestone.%n4. Put a §3Seared Faucet§r on a drain and a §3Casting Table§r or §3Casting Basin§r under it.%n%nIn this pack every ore melts into §eone§r ingot, from any mod: multiplying ores is the job of NTM's ore processing. Tinkers' copper, aluminium, steel and cobalt are replaced by NTM's, so the smeltery casts NTM ingots.%n%nThere is more Tinker's Construct content! See "Tinker's Construct" questline for more! (spoiler - that thing is super-useful)
+
 # Quest: High-Performance Hazmat Suit
 betterquesting.quest.a0bouserRme9QTL62wzWmA.name=High-Performance Hazmat Suit
 betterquesting.quest.a0bouserRme9QTL62wzWmA.desc=Lining advanced hazmat cloth with lead and iron plates and rubber or latex gives §6Lead-Lined Hazmat Cloth§r. The §6High-Performance Hazmat Suit§r made from it offers the best radiation protection of all hazmat suits - the right choice for working around reactors and nuclear waste.
@@ -4061,6 +4142,10 @@ betterquesting.quest.a0bouserRme9QTL62wzWmA.desc=Lining advanced hazmat cloth wi
 # Quest: Cobalt Gear
 betterquesting.quest.gAxXLf12Qv2aaWyHk3xDBg.name=Cobalt Gear
 betterquesting.quest.gAxXLf12Qv2aaWyHk3xDBg.desc=Cobalt tools have stronger abilities than steel ones. Heat a cobalt tool and smith it with a §6Meteorite Ingot§r on a desh anvil to get its §6Decorated Cobalt§r version, which is better still and is the base for starmetal tools.%n%n§6Cobalt Armor§r is steel armor reinforced with cobalt billets and is likewise the base for starmetal armor.
+
+# Quest: Infinite Water Sources
+betterquesting.quest.gWyCk5zlQlWAPGdwFXhTaQ.name=Infinite Water Sources
+betterquesting.quest.gWyCk5zlQlWAPGdwFXhTaQ.desc=Tired of using buckets to give §bWater§r to your machines? Try using water pumps or infinite water tanks!%n%n§6Infinite Water Tank§r will give §e50mb/t%n%n§6Large Infinite Water Tank§r will give §e500mb/t%n%n§6Steam-Powered Groundwater Pump§r will give §e1000mb/t§r but requires §bSteam§r to operate (which is obvious). Pumps must sit below Y:70; the Electric Groundwater Pump moves up to 10,000 mB/t.
 
 # Quest: RT Generator
 betterquesting.quest.iPfGHnjgRgWCBu6sUmogOA.name=RT Generator
@@ -4109,6 +4194,10 @@ betterquesting.quest.wxYZ8HbrSZap4h0G9H8ITA.desc=Some blocks fill the air around
 # Quest: Weapon Steel
 betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.name=Weapon Steel
 betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=§6Weapon steel§r is a steel alloy made by further refining steel in a §3Rotary Furnace§r. As its name implies, it is used in the crafting of weapons and ammunition. It is the next tier of weapons grade alloy after §6Gunmetal§r. It requires §bcoker gas§r from a §3Coker Unit§r as the rotary furnace fluid input.
+
+# Quest: Tool Workshop
+betterquesting.quest.zIJD6wnbQuvMpYvXfd7qqw.name=Tool Workshop
+betterquesting.quest.zIJD6wnbQuvMpYvXfd7qqw.desc=§3Tinkers' Construct§r builds tools from parts, and every part can be made of a different material. Three tables make up the workshop:%n- §3Stencil Table§r - cuts a §6Blank Pattern§r into the shape of a part.%n- §3Part Builder§r - turns a pattern and a material (wood, stone, flint, bone, cactus...) into a part.%n- §3Tool Station§r - puts the parts together into a tool.%n%nThe §3Pattern Chest§r keeps all your patterns in one place. The §6Materials and You§r book you spawned with explains the basics.%n%nIn this pack metal parts cannot be made in the Part Builder: they are cast in the §3Smeltery§r.
 
 
 ### Quests in no quest lines ###

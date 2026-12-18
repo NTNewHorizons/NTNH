@@ -29,6 +29,18 @@ Run these from the repository root. NTNH is already initialized, so do not run `
 - Source priority: NTNH GitHub -> GTNH GitHub -> other GitHub -> Modrinth/CurseForge.
 - Client-only mods need `side = "client"` and an entry in [`server/client-only.txt`](../server/client-only.txt).
 
+## Add a mod (interactive)
+
+```bash
+python dev/add-mod.py
+```
+
+Paste a GitHub, Modrinth or CurseForge link (a link to a specific release, version or file selects it), or the path to a local `.jar`. The script lists the Forge 1.7.10 versions to pick from, downloads and verifies the JAR, writes the pinned `mods/<slug>.pw.toml`, adds the `packwiz-sources.json` entry, adds client-only mods to `server/client-only.txt`, adds rows to [`docs/mod-credits.md`](../docs/mod-credits.md) and [`docs/pack-audit.md`](../docs/pack-audit.md) (name, author and license come from the provider, and you can edit each one before it is written), and runs `packwiz refresh`. It warns about mods already in the pack and about required dependencies it cannot find.
+
+A local `.jar` is looked up on Modrinth and CurseForge by its hash first. If neither has it, it becomes a raw mod (`RAW_MODS` and the server ignore exception are filled in) or a direct download from a URL you give.
+
+The manual steps below do the same by hand.
+
 ## Add a CurseForge mod
 
 Use the project URL and exact file ID when possible:

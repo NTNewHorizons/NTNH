@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 1700094336438977605,
-      "questIDLow:4": -6991072747442481306
+      "questIDHigh:4": 7417650169475686076,
+      "questIDLow:4": -3601884100049873186
     }
   },
   "properties:10": {
@@ -17,19 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Hot topic!",
+      "desc:8": "NTM\u0027s machines start with §6Firebricks§r: the §3Blast Furnace§r alone needs 32. In this pack §6Fireclay§r no longer fires in a furnace, it needs the smeltery.\n\n1. Mix §6Fireclay§r: 3 clay with aluminium powder or aluminium ore, or 2 clay with limestone and sand.\n2. Melt it in the smeltery into §6Molten Refractory§r. One fireclay gives one firebrick.\n3. Cast it on an §6Ingot Cast§r into firebricks, or in a §3Casting Basin§r straight into a §6Firebricks§r block.\n\nAn §6Ingot Cast§r is made by pouring 1 ingot of §6Aluminium Brass§r (3 aluminium to 1 copper, mixed in the smeltery) or 2 ingots of gold over an ingot or a brick on the casting table.\n\nOnce the §3Blast Furnace§r runs, it makes firebricks too: aluminium powder or limestone powder with clay gives 8 at a time.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
         "Damage:2": 0,
         "OreDict:8": "",
-        "id:8": "minecraft:furnace"
+        "id:8": "hbm:item.ingot_firebrick"
       },
-      "isMain:1": 1,
+      "isMain:1": 0,
       "isSilent:1": 0,
       "is_final:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Furnace",
+      "name:8": "Firebricks",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -58,8 +58,8 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": 8210029682397105281,
-  "questIDLow:4": -7292245397308826679,
+  "questIDHigh:4": 3764252587371078880,
+  "questIDLow:4": 6610950394478239175,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
@@ -75,10 +75,40 @@
           "Count:3": 1,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "minecraft:furnace"
+          "id:8": "hbm:item.ball_fireclay"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "TConstruct:metalPattern"
+        },
+        "2:10": {
+          "Count:3": 32,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:item.ingot_firebrick"
         }
       },
       "taskID:8": "bq_standard:retrieval"
+    },
+    "1:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 1,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 0,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.brick_fire"
+        }
+      },
+      "taskID:8": "bq_standard:optional_retrieval"
     }
   }
 }

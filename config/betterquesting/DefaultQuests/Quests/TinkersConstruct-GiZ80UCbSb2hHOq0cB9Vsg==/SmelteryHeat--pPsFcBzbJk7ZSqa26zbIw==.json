@@ -1,0 +1,70 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": 7417650169475686076,
+      "questIDLow:4": -3601884100049873186
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Every NTM metal has a melting point, and the smeltery is only as hot as its fuel. §bLava§r melts the common metals: iron, copper, steel, titanium, the bronzes, red copper, uranium, plutonium and the like. Hotter metals sit in the controller without melting until the tank gets a better fuel:\n- §6Diesel§r - tungsten, tantalum, desh, technetium and cadmium steel, ferrouranium, saturnite, niobium, hafnium, iridium, BSCCO\n- §6Kerosene§r - starmetal, osmiridium, magnetized tungsten, australium\n- §6Gasoline§r - schrabidium, solinium, schrabidate, schraranium. Their blocks need §6Hydrazine§r.\n- §6BF Rocket Fuel§r, §6Blood Fuel§r or §6N-MASS Tetrahexaethanol§r - CMB steel, ghiorsium\n- §6NITAN§r or §6Dicyanoacetylene§r - dineutronium\n\nHeating oil, light oil, LPG, petroil, biofuel and ethanol unlock nothing new, but burn hotter than lava and melt faster. Fill the seared tank with them like with lava, for example with a faucet on an NTM fluid barrel.\n\nNTM\u0027s foundry ignores these limits.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:lava_bucket"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "is_final:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Smeltery Heat",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+      "poem_music:8": "",
+      "poem_text:8": "betterquesting:texts/end_poem",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": -390709164483842919,
+  "questIDLow:4": 4279873865484393251,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    }
+  }
+}

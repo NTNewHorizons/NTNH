@@ -1,8 +1,8 @@
 {
   "preRequisites:9": {
     "0:10": {
-      "questIDHigh:4": 409672666446187249,
-      "questIDLow:4": -6628125486467880895
+      "questIDHigh:4": -4988314876238064968,
+      "questIDLow:4": 8783544533652830124
     }
   },
   "properties:10": {
@@ -17,19 +17,19 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Not every fluid can go into a steel barrel.\n\n- The §6Safe Barrel§r holds 12,000 mB, but melts if you fill it with anything hot or corrosive.\n- A steel barrel filled with something §chighly corrosive§r corrodes and starts leaking.\n- The §6Technetium Steel Barrel§r holds 24,000 mB and takes highly corrosive fluids without damage.\n- Antimatter needs its own antimatter barrel. Anything else explodes.",
+      "desc:8": "Many NTM metals give tools a special property. Every part made of the metal adds one more level:\n- §6Stainless Steel§r, §6High-Speed Steel§r, §6Technetium Steel§r, §6Desh§r - 25% chance per part to take no damage, up to 75%\n- §6Saturnite§r - the tool slowly repairs itself\n- §6Starmetal§r - mines faster under the open sky, twice as fast at night\n- §6Ferrouranium§r, §6CMB Steel§r - hits slow and weaken the target\n- §6Gunmetal§r, §6Weapon Steel§r - +2 damage per part\n- §6Magnetized Tungsten§r - mined drops go straight into your inventory\n- §6Tungsten§r, §6Osmiridium§r, §6Dineutronium§r - extra knockback\n- §6Schrabidium§r - hits irradiate the target",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 0,
+        "Damage:2": 1705,
         "OreDict:8": "",
-        "id:8": "hbm:tile.barrel_tcalloy"
+        "id:8": "TConstruct:pickaxeHead"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
       "is_final:1": 0,
       "lockedProgress:1": 0,
-      "name:8": "Special Barrels",
+      "name:8": "NTM Metal Properties",
       "notification_duration:5": -1.0,
       "notification_effect:3": -1,
       "notification_fade_in:5": -1.0,
@@ -58,36 +58,12 @@
       "visibility:8": "NORMAL"
     }
   },
-  "questIDHigh:4": 7454540714697902501,
-  "questIDLow:4": -6767239303353335614,
+  "questIDHigh:4": 893851290760833472,
+  "questIDLow:4": 3922269601951011069,
   "rewards:9": {},
   "tasks:9": {
     "0:10": {
-      "autoConsume:1": 0,
-      "consume:1": 0,
-      "groupDetect:1": 0,
-      "ignoreNBT:1": 1,
       "index:3": 0,
-      "partialMatch:1": 1,
-      "requireOnlyOneItem:1": 0,
-      "requiredItems:9": {
-        "0:10": {
-          "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "hbm:tile.barrel_plastic"
-        },
-        "1:10": {
-          "Count:3": 1,
-          "Damage:2": 0,
-          "OreDict:8": "",
-          "id:8": "hbm:tile.barrel_tcalloy"
-        }
-      },
-      "taskID:8": "bq_standard:optional_retrieval"
-    },
-    "1:10": {
-      "index:3": 1,
       "taskID:8": "bq_standard:checkbox"
     }
   }
