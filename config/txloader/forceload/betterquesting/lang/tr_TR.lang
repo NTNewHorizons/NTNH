@@ -21,10 +21,6 @@ betterquesting.quest.-OxoBRz7Spqm0rVUNxRVpA.desc=The §3Stirling Engine§r uses 
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.name=Ek Sıvı Aletleri
 betterquesting.quest.0-Ws1mY3SeeFcyIcv2LKNQ.desc=§6Siphon§r "Sifon", bir makinenin giriş tanklarındaki sıvıları çekmek için kullanılan bir alettir. Giriş tanklarında sıvı bulunan bir makineye sağ tıklamak; sıvı varillerini, evrensel tankları veya (sıvı miktarı öncekileri doldurmaya yetmiyorsa) pipetleri doldurur.%n%n§6Pipettes§r "Pipetler", makinelere belirli miktarlarda sıvı aktarmak için kullanılabilir. Sağ tıklamak veya Shift + Sağ tıklamak taşınacak sıvı miktarını artırır ya da azaltır.
 
-# Quest: Overworld Ores
-betterquesting.quest.0gF8gPwCSDmOeGw5qV__ag.name=Dünya Madenleri
-betterquesting.quest.0gF8gPwCSDmOeGw5qV__ag.desc=Çoğu NTM madeni, Custom Ore Generation modu tarafından büyük damarlar halinde yerleştirilir. Yükseklik seviyeleri için Rehber Kitap tablosunu kontrol edin. Aynı tablo §3Project Red§r modundaki §6Kalay§r, §6Yakut§r, §6Safir§r ve §6Peridot§r madenlerini de listeler. Maden damarlarının yanı sıra yeraltı birkaç şey daha gizler:%n%n- §6Kaynak katmanları§r - §6Hematit§r, §6Malahit§r ve §6Boksit§r içeren büyük 3 boyutlu kütleler ile §6Kireçtaşı§r damarları. Bol miktarda demir, bakır ve alüminyum sağlar.%n- §6Kükürt mağaraları§r - kükürtlü taş ve sülfürik asit havuzları ile Krizotil dolu §6asbest mağaraları§r. İkincisini maske takmadan kazmayın.%n- Y 30 ile 40 seviyeleri arasında §6Gaz cepleri§r. §cYanıcı gaz§r ateş, lav veya meşaleden tutuşur; §cpatlayıcı gaz§r ise patlar. Bu gazla dolu mağaralara meşale ile girmeyin.%n- Y 10 ile 15 seviyeleri arasında bulunan nadir bir mücevher olan §6Aleksandrit Madeni§r; yalnızca Madencilik Patlayıcıları ile kırılabilir.%n- Çöllerdeki §6Katran Kumu§r alanları; bitüm kaynağıdır.%n- Çöllerdeki doğal §6Sellafit§r kraterleri - yüksek derecede radyoaktiftir.
-
 # Quest: Steam Engine
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.name=Buhar Makinesi
 betterquesting.quest.1WdjJYUsRMKgt4MYnlmM7A.desc=3Buhar Motoru§r, §bBuharı§r enerjiye dönüştürmenin erken oyun yöntemidir. Buhar sağlayacak harici bir kaynağa ve ürettiği §bDüşük Basınçlı Buharı§r tahliye edecek veya yeniden işleyecek bir sisteme ihtiyaç duyar. Yalnızca normal basınçlı buharı işleyebilir - daha yoğun buhar için bir türbin gerekir.%n%nBuhar Motoru, §e85%§r enerji verimliliğine sahiptir ve bu da onu §3Stirling Motoru§r'ndan daha iyi kılar. Ancak yalnızca 2000 mB buhar tutabildiği için bir işleme kapasitesi sınırı vardır. Maksimum işleme hızı 2000 mB/t'dir ve kayda değer miktarda, §e3400 HE/t§r veya §e68 kHE/s§r enerji üretir. Bu nedenle §3Buhar Türbinleri§r açılmadan önceki en iyi jeneratördür.%n%nKömür kullanan bir ısıtma ocağı ile ısıtılan bir kaynatıcı §e17kHE/s§r enerji üretecektir.
@@ -319,7 +315,7 @@ betterquesting.quest.UKkcpXk3SEWHXLIVC5VTDg.desc=§6Kaplama§r, radyasyon alım�
 
 # Quest: Ore Generation System
 betterquesting.quest.VMLB88YjRb26RVJcRmvxeA.name=Cevher Oluşum Sistemi
-betterquesting.quest.VMLB88YjRb26RVJcRmvxeA.desc=§6NTNH§r mod paketinde maden oluşumu §otamamen§r elden geçirilmiştir ve hala güncellemeler ile düzeltmeler almaktadır. Beğenmediyseniz ve/veya çok karmaşık bulduysanız iki seçeneğiniz var:%n1) Geliştiriciler olarak bize bildirin%n2) Custom Ore Generation modunu devre dışı bırakın ve hbm.cfg dosyasından maden oluşumunu isteğinize göre yapılandırın (bunun için Discord sunucusundan yardım isteyin)%n%n[warn]Önemli![/warn]%nEski çevrimiçi Google Dokümanlar tablosu KULLANIMDAN KALDIRILDI, Rehber Kitap'takini kullanın.
+betterquesting.quest.VMLB88YjRb26RVJcRmvxeA.desc=In §6NTNH§r, ore generation is §ocompletely§r overhauled. Most NTM ores spawn in large veins placed by the Custom Ore Generation mod. The Guide Book table lists their heights, along with §6Tin§r, §6Ruby§r, §6Sapphire§r and §6Peridot§r from §3Project Red§r. If you don't like it, disable the Custom Ore Generation mod and configure ore generation in hbm.cfg.%n%nBesides the veins, the ground hides:%n%n- §6Resource layers§r - big patches of §6Hematite§r, §6Malachite§r and §6Bauxite§r (iron, copper and aluminium in bulk), plus §6Limestone§r veins.%n- §6Sulfur caves§r with pools of sulfuric acid, and §6asbestos caves§r full of Chrysotile. Wear a mask there.%n- §6Gas pockets§r between Y 30 and 40. §cFlammable gas§r ignites from torches, §cexplosive gas§r blows up.%n- §6Alexandrite Ore§r between Y 10 and 15, which only Mining Charges can break.%n- §6Tar Sand§r fields and radioactive §6Sellafite§r craters in deserts.
 
 # Quest: Gas Mask
 betterquesting.quest.WrJLq7_bQi6KICt3AIlgWQ.name=Gaz Maskesi
@@ -381,10 +377,6 @@ betterquesting.quest.ceT8V2MeRz2u-FR9Uckarw.desc=Şimdi, daha iyi bir örse sahi
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.name=Aleksandrit
 betterquesting.quest.djQr_pweR9-nluYCHEquAw.desc=§6Aleksandrit Madeni§r nadirdir: yaklaşık yüz chunk'tan birinde, Y 10 ve 15 seviyeleri arasında küçük bir küme halinde bulunur. Derinlik madenleri gibi yalnızca §3Madencilik Patlayıcıları§r ile kırılabilir ve iki adede kadar mücevher düşürür. Aleksandrit ayrıca Kırmızı Odalarda ve zindan sandıklarında da karşınıza çıkabilir.%n%n§6Kırmızı Anahtar§r, §3Işınlanma Çapası§r ve §6Kalıntılar Güç Zırhı§r için buna ihtiyacınız olacak.
 
-# Quest: NOT FOR CASUALS
-betterquesting.quest.dvDFzAjEQVucAjcynrfkhA.name=AMATÖRLER İÇİN DEĞİLDİR
-betterquesting.quest.dvDFzAjEQVucAjcynrfkhA.desc=Bu mod paketi §cZOR§ ve sürekli güncelleme alıyor, o yüzden fena halde dayak yemeye hazır olun.
-
 # Quest: Numbers in the Corner?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.name=Köşedeki Sayılar?
 betterquesting.quest.eTdu9EpCStqHAh8ubFCmQw.desc=What's with the §6numbers in the corner§r? That is the §dIn-Game Info (IGI)§r mod. Some of the info it gives is useful right away, some of it shines later on in progression.%n%nIf you want to hide it, type "§6/igi disable§r" in the chat. Type "§6/igi enable§r" if you want to turn it back on.%n%nThe command "§6/igi config§r" opens the configuration window to control its position, scale, and size.%n%nIf you need suggestions on solving TPS/FPS problems, feel free to ask for help in the NTNH Discord.
@@ -409,10 +401,6 @@ betterquesting.quest.hEFz_tYKQ964FfeHbV_cdQ.desc=Dünya boyutunun derinliklerind
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.name=Jeolojik Araştırma
 betterquesting.quest.i978VfQyRr6TncUvwFr6iA.desc=This is an advanced mineral exploration technique for professional miners, providing very detailed information. The §3Geological Surveyor§r machine uses a controlled explosion to send seismic waves into the ground, and by analysing the echoes that come back, builds a map of underground ore densities.%n%nAs well as the Geological Surveyor itself, you will also need the following:%n%n1. At least 3 §3Geophones§r placed in a suitable arrangement around the Geological Surveyor. The geophones must be within 16 blocks of the Surveyor, but no closer than 8 blocks to the Surveyor or to each other.%n2. Supplies of §6Paper, Ink§r and §6Gunpowder§r in the appropriate slots of the Surveyor.%n%nWhen all the necessary conditions are satisfied, the Surveyor will show "§6Ready§r" in the GUI. The Surveyor is triggered by a button in its GUI or redstone signal.%n%nAnalysing the results and printing the map will take several seconds, during which time the machine will show a flashing §agreen light§r. When finished, two steady green lights will appear. Then the results can be seen at your World Map (default keybind is M).%n%nOn the left there is a button to toggle the geological survey map. Shift-clicking that button will open a selection menu, where you can select the ores that you want to be displayed.%n%nA §cred light§r indicates an error condition; open the GUI to find out more information.%n%n§2Note: there are several tiers of this machine, the higher the level is the more accurate the map is.
 
-# Quest: Earth? Fake news
-betterquesting.quest.k52bjd5MTbefEXwVh0HLiw.name=Dünya mı? Yalan haber
-betterquesting.quest.k52bjd5MTbefEXwVh0HLiw.desc=Bu mod paketi, tüm oyunu §6Mars modunda§r tamamlamayı mümkün kılar! İlerleyişte veya mantıkta herhangi bir eksiklik fark ederseniz lütfen NTNH Discord sunucusundaki #help kanalına yazın.
-
 # Quest: Oily Sand
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.name=Yağlı Kum
 betterquesting.quest.kdNKd7NDSPiURFtLonc50g.desc=§6Yağlı Kum§r, genellikle çöllerde normal kumların arasında oluşan yüzey seviyesinde bir bloktur. Tam altındaki §bKatman Kayası Petrolü§r yatakları için bir işaretçi görevi görür - bunu bulursanız yer altında petrol var demektir.%n%nHidrolik kırma işleminden çıkan kirlenmiş blokları bir §3Öğütücüde§r parçalayarak §6yağlı hurdalara§r dönüştürün, ardından oldukça önemli bir oyun ortası malzemesi olan §6Arsenik§r elde etmek için bunları bir §3Cevher Asitleyicide§r §byüksek performanslı çözücü§r ile işleyin.
@@ -425,9 +413,9 @@ betterquesting.quest.lYk_f5TfRQibVHlK-pUsIg.desc=Her döküm kalıbını doğrud
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.name=Kanlı Ay
 betterquesting.quest.npgCRfZdSFeBom6eL3qIMg.desc=§dRandomThings§r modu, yaratık doğma oranının arttığı ve oyuncunun uyuyamadığı yarı nadir olaylar olan §cKanlı Ayları§r oyuna ekler. Eğer hazırlıklıysanız Kanlı Aylar oldukça faydalı olabilir; çünkü §6Fırlatma Kodları§r ve §6Geiger Sayaçları§r gibi nadir yaratık ganimetleri oyunun erken aşamalarında elde edilebilir.
 
-# Quest: The Actual Beginning
-betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=Asıl Başlangıç
-betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=Artık bu mod paketindeki yolculuğunuza tam anlamıyla başlamaya hazırsınız! İyi oyunlar!
+# Quest: Metal Age
+betterquesting.quest.npi9qvVzRleG6SsA5DQozg.name=Metal Age
+betterquesting.quest.npi9qvVzRleG6SsA5DQozg.desc=The §6Stone Age§r is behind you - welcome to the Metal Age!%n%nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.%n%nYour next goal is the §6Anvil§r - many NTM machines and parts are made on it.
 
 # Quest: Nether Resources
 betterquesting.quest.pJNXkzbKRLqVpvEPYsTqnA.name=Nether Kaynakları
@@ -1152,10 +1140,6 @@ betterquesting.quest.4HLGI5HyQtSw1G-iuwI0kg.desc=The §3Industrial Greenhouse§r
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.name=Cryogenic Distillation Machine
 betterquesting.quest.7kkbpR6rS4CsUTUFQ5wd7g.desc=The §3Cryogenic Distillation Machine§r can split atmospheric gases into 4 useful fractions, like for example, taking trace amounts of §bNitrogen§r out of the Dunaian atmosphere to produce soil for planting crops.%n%nWhat you get from each atmosphere:%n- §bDuna Air§r - carbon dioxide, nitrogen, argon and oxygen.%n- §bEve Air§r - potassium permanganate, mercury, xenon and ammonia.%n- §bTekto Air§r - chloromethane, chlorine, natural gas and hydrochloric acid.%n- §bSarnus Gas§r - hydrogen, helium-3, natural gas and nitrogen.
 
-# Quest: Teleporter
-betterquesting.quest.8j7JCxPeSaaBqlOTrRGtCg.name=Teleporter
-betterquesting.quest.8j7JCxPeSaaBqlOTrRGtCg.desc=The §3Teleporter§r can be used to teleport players, and entities in general, to a specific location.%n%nRight-click a block with the §6Telelinker§r to set the desired exit position, then shift-click the teleporter with the telelinker to configure the teleporter.%n%n§2The teleporter is a one way trip so it is advised that multiple are made.%n%nInterdimensional teleportation using teleporters requires a very expensive type of fuel, so it is recommended that other teleportations methods are used, such as AE2 Spatial. For fuel-free same-dimension travel, see the §3Xenium Resonator Satellite§r quest.
-
 # Quest: Orrery
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.name=Orrery
 betterquesting.quest.8onJDxEJR2mtvvrpHQTLDQ.desc=The §3Orrery§r is a working model of the solar system. Place it in your mission control to see where every body is right now.
@@ -1665,10 +1649,6 @@ betterquesting.quest.mOunuBA3TAO99IfkAqJSwQ.desc=Not everything NTM adds wants t
 # Quest: Status Effects
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.name=Status Effects
 betterquesting.quest.qVrPGBhATuKm6QUeMN3wOQ.desc=NTM adds its own status effects. Most of them are bad news.%n%n- §cTainted§r - from taint blocks and taint weapons. Randomly hurts you while it lasts.%n- §aTainted Heart§r - if a tainted entity is caught in a Tainted Creeper's explosion, the taint turns into this. For an hour you are immune to radiation.%n- §cLead Poisoning§r - deals damage over time. You get it from lead bullets and from breaking blocks in air polluted with heavy metals, unless you wear a mask that filters fine particles.%n- §cPhosphorus Burns§r - you keep burning, water does not help.%n- §cContaminated§r - from fallout, keeps adding radiation.%n- §cPotion Sickness§r - after §6Herbal Paste§r you cannot use pills, energy drinks, canteens and injectors for 10 minutes.%n- §cButterfingers§r - you keep sliding and dropping things.%n- §c! ! !§r - you explode when it runs out.%n- §aStability§r - from §6Enteramine Pills§r, protects you from Digamma radiation.%n- §aAmbrosia§r - a strange effect from a certain flask. Do not push your luck with it.%n%nMilk removes most vanilla effects but not all of these. The §6Spider Milk§r armor mod clears bad effects for you.
-
-# Quest: Infinite Water Sources
-betterquesting.quest.xlNjQwC6S3S5o_B7nIciBQ.name=Infinite Water Sources
-betterquesting.quest.xlNjQwC6S3S5o_B7nIciBQ.desc=Tired of using buckets to give water to your machines? Try using water pumps or infinite water tanks!%n%nInfinite Water Tank will give 50mb/t%nLarge Infinite Water Tank will give 500mb/t%nPump will give 1000mb/t but requires steam to operate. Pumps must sit below Y:70; the Electric Groundwater Pump moves up to 10,000 mB/t.
 
 # Quest: Tool Abilities
 betterquesting.quest.y4ZjfXhYQnCkHioZVaXGuA.name=Tool Abilities
@@ -3944,7 +3924,7 @@ betterquesting.quest.45ow6xFKTQ6GHVi3FG_dtQ.desc=[warn]This Questbook was origin
 
 # Quest: Modpack information
 betterquesting.quest.5VAtBoWDTLmFNrWxLbn9IA.name=Modpack information
-betterquesting.quest.5VAtBoWDTLmFNrWxLbn9IA.desc=§cWelcome to Nuclear Tech: New Horizons!§r%n%nPlease read the following information before starting out.%n%n§b1) Read the quests - they answer most questions. Check the questbook before asking. Non-English translations are community-made and may be incomplete or inaccurate. Check out this website if you want to contribute - [url]https://translate.ntnewhorizons.com[/url]%n%n2) While questbook tries to have as much info as possible, there is also a guidebook developing! A wiki that is always with you, can be opened by a keybind (G by default).%n%n3) Remember to Claim your base and Chunkload your reactors using Server Utilities (from the inventory).%n%n4) If shaders are glitching out try to use fancy textures.%n%n5) If you are encountering any rendering problems, try to scroll around in NEI.%n%n6) If you are playing with friends, make sure to invite them in your BetterQuesting Party as to share progression and rewards.%n
+betterquesting.quest.5VAtBoWDTLmFNrWxLbn9IA.desc=§cWelcome to Nuclear Tech: New Horizons!§r%n%nThis modpack is §cHARD§r and constantly gets updates, so be ready to get your ass beaten. Please read the following information before starting out.%n%n§b1) Read the quests - they answer most questions. Check the questbook before asking. Non-English translations are community-made and may be incomplete or inaccurate. Check out this website if you want to contribute - [url]https://translate.ntnewhorizons.com[/url]%n%n2) While questbook tries to have as much info as possible, there is also a guidebook developing! A wiki that is always with you, can be opened by a keybind (G by default).%n%n3) Remember to Claim your base and Chunkload your reactors using Server Utilities (from the inventory).%n%n4) If shaders are glitching out try to use fancy textures.%n%n5) If you are encountering any rendering problems, try to scroll around in NEI.%n%n6) If you are playing with friends, make sure to invite them in your BetterQuesting Party as to share progression and rewards.%n7) The entire game can be completed in §6Martian mode§r! If you notice any gaps in the progression or logic, please post in the #help channel on the NTNH Discord server.%n
 
 # Quest: Dineutronium Armor
 betterquesting.quest.6PZEF2npTwy_exs-JQAKYg.name=Dineutronium Armor
@@ -4132,11 +4112,3 @@ betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=§6Weapon steel§r is a steel a
 
 
 ### Quests in no quest lines ###
-
-# Quest: Additional Fluid Tools
-betterquesting.quest.dIUUo_wJTR6juTJGlEfuBQ.name=Additional Fluid Tools
-betterquesting.quest.dIUUo_wJTR6juTJGlEfuBQ.desc=The §6Siphon§r is a tool used to extract input fluids from a machine. Right-clicking a machine with content in its input tanks will fill any fluid barrels, universal tanks or pipettes (if the fluid amount cannot fill any of the previous options).%n%n§6Pipettes§r can be used to input specific amounts of fluids. Right-clicking or Shift-Right-clicking will increase or decrease the fluid amount.
-
-# Quest: Brine Processing
-betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.name=Brine Processing
-betterquesting.quest.yi8dF0M0QNC7loTi7LDKDw.desc=§bBrine§r is extracted with a §3Derrick§r on the moons §eMun§r, §eMinmus§r and §eIke§r, and processed to obtain materials such as §6Nickel§r (purify pentlandite with brine), §6Copper§r and §6Sulfur§r, and fluids such as §bHydrogen§r and §bOxygen§r.
