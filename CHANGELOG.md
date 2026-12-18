@@ -24,6 +24,7 @@
 * Metal Pipe SFX
 * Command history now saves your last 50 commands between sessions
 * World border support in ServerUtilities
+* Server rack hum
 
 
 
