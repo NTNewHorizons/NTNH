@@ -686,6 +686,10 @@ betterquesting.quest.XR0VrcL1Rha0tAhX-Hc9kQ.desc=The §3Deuterium Extractor§r i
 betterquesting.quest.YNxy8pW8Q1q3kfbh03FIXQ.name=Acidizer Input Partitioner
 betterquesting.quest.YNxy8pW8Q1q3kfbh03FIXQ.desc=The §3Ore Acidizer§r needs an exact number of items per recipe. The §3Acidizer Input Partitioner§r stores up to 45 inputs and only releases them once there are enough for a full batch. Items that do not belong are kept too - pull them out from the side.
 
+# Quest: Redstone Fluid Overflow
+betterquesting.quest.ZTrtIRiyRO2J5jHQ4sroaQ.name=Desbordamiento de fluidos con redstone
+betterquesting.quest.ZTrtIRiyRO2J5jHQ4sroaQ.desc=§3Redstone-Over Radio§r in combination with a §3Redstone Fluid Valve§r can be used to detect when a tank is starting to fill up, and release the insides. This is useful for having buffers without having all the fluids being wasted.%n%n§2Here is an example of a tank that will only output fluid once it's full:§r%n%nFirstly, place a §6ROR Transmitter§r on one port of the tank, provide an ID and enable Polling.%n%n[img height=1000]betterquesting:textures/QB_Fluid1.png[/img]%n%nAfter that, place a §6ROR Logic Receiver§r next to the fluid valve and input the desired settings. Make sure that your signal is >= of your desired buffer. One redstone level equals to 16k mb.%n%n[img height=1000]betterquesting:textures/QB_Fluid2.png[/img]%n%nA §3Fluid Control Pump§r can also be used to limit throughput of fluids and to also add priorities.
+
 # Quest: Rubber Equipment
 betterquesting.quest.ZzLvPvslQRqxRD_r27DSuQ.name=Rubber Equipment
 betterquesting.quest.ZzLvPvslQRqxRD_r27DSuQ.desc=Real rubber opens up a few useful pieces of equipment. §6Flippers§r make you swim much faster. The §6M65-Z Gas Mask§r is a rubber gas mask that works with the same filters as the steel one.%n%nAn §6IV Bag§r can draw your own blood to store it as a §6Blood Bag§r, which you can use later to heal yourself.
@@ -1597,9 +1601,17 @@ betterquesting.quest.hmwBFeuMQXiUrjE-WdD6-g.desc=El §3Turbocargador láser de I
 betterquesting.quest.iBuyLOsSRcGJ6QBSIPZgMA.name=Datos orbitales
 betterquesting.quest.iBuyLOsSRcGJ6QBSIPZgMA.desc=Los Datos orbitales sirven para §6Gerald§r. Como pide mucho, se recomienda lanzar muchos §6Relés de sensores de satélite§r.
 
+# Quest: Balls-O-Tron
+betterquesting.quest.k-HwTdGiQVmikRwAeg_fkQ.name=Cojones-O-Tron
+betterquesting.quest.k-HwTdGiQVmikRwAeg_fkQ.desc=§4Cojones-O-Tron§r es el segundo jefe de §dNTM§r. Se invoca en el círculo del mecánico, en el §eTemplo de enargita§r de junglas, con una §6Llave de plata§r hecha con la Moneda Maskman o fabricando su invocador.
+
 # Quest: ICF Laser
 betterquesting.quest.nqmqybchRzWn-T46-3vHmQ.name=Láser de ICF
 betterquesting.quest.nqmqybchRzWn-T46-3vHmQ.desc=§2Esta misión trae una tarea opcional de un láser pequeño capaz de mover combustible Helio-4 - Hidrógeno a 15MHE.§r
+
+# Quest: UFO
+betterquesting.quest.q0Q4S7F-QlCzGWDkdOBMqw.name=OVNI
+betterquesting.quest.q0Q4S7F-QlCzGWDkdOBMqw.desc=The Martian Invasion Ship is a late-game boss which is killed to get the §6UFO Coin§r, used in crafting Gerald. Summon it with the item from the §6Hidden Catalog§r, or face it as the final wave of an Alien Invasion.
 
 # Quest: Welded Osmiridium Plate
 betterquesting.quest.xYmNHPDAQkSwXHOow8--4g.name=Placa de osmiridio soldada
@@ -1682,6 +1694,10 @@ betterquesting.quest.Jss-h7UPRO2s89rbuH-28g.desc=Las §3Cintas multicarril§r ll
 # Quest: Fluid Valve with Counter
 betterquesting.quest.LXd2_iAxRP-cveht4mJR7Q.name=Fluid Valve with Counter
 betterquesting.quest.LXd2_iAxRP-cveht4mJR7Q.desc=The §3Fluid Valve with Counter§r is a redstone valve with a microchip that measures how much fluid has passed through it, so you can dose exact amounts or monitor a pipeline. The §3Fluid Regulator Valve§r adds a comparator to the valve for finer control.
+
+# Quest: Fluid Overflow
+betterquesting.quest.MTiLxFNwSxKjViwIaQJePA.name=Rebose de fluidos
+betterquesting.quest.MTiLxFNwSxKjViwIaQJePA.desc=§eRedstone por radio§r detecta cuando un tanque se empieza a llenar y lo vacía con una §3Válvula de fluidos de redstone§r. Sirve para tener reservas sin tirar fluido.%n%nUn montaje típico es un tanque que solo suelta fluido al llenarse. Pon un §6Transmisor RoR§r en un puerto del tanque, dale un ID y activa el Sondeo.%n%n[img height=1000]betterquesting:textures/QB_Fluid1.png[/img]%n%nDespués pon un §6Receptor lógico RoR§r junto a la válvula y configúralo para que la señal tenga que ser mayor o igual que tu reserva deseada. Cada nivel de redstone equivale a 16 000 mB, así que ajusta la condición según lo grande que quieras el búfer.%n%n[img height=1000]betterquesting:textures/QB_Fluid2.png[/img]
 
 # Quest: Conveyor Combinator
 betterquesting.quest.N4lNvwRNSCSbSDbXZb8Wkg.name=Conveyor Combinator
@@ -3811,6 +3827,10 @@ betterquesting.quest.NASNKN6AQ52JY7XDbODGYQ.desc=¡Oh no, las pobres ovejas! Esp
 betterquesting.quest.Q70rGIFTR6uMPmobimGr9g.name=Hora de matar (blaze)
 betterquesting.quest.Q70rGIFTR6uMPmobimGr9g.desc=Cuidado con esta. Protección contra el fuego muy recomendada. [warn]Los blazes siempre salen infernales.[/warn]
 
+# Quest: Martian Invasion Ship
+betterquesting.quest.Q8FZdwiURgC2PoD4IziLJg.name=Nave de invasión marciana
+betterquesting.quest.Q8FZdwiURgC2PoD4IziLJg.desc=The Martian Invasion Ship is a late-game boss which is killed to get the UFO Coin, used in crafting Gerald.%n%nIt can be summoned with the §6Martian Invasion Ship§r item from Bobmazon's §6Hidden Catalog§r. It also arrives on its own as the final wave of an Alien Invasion.
+
 # Quest: The Spire
 betterquesting.quest.S71YXee2RVqnKumU3Ul_yQ.name=The Spire
 betterquesting.quest.S71YXee2RVqnKumU3Ul_yQ.desc=On very flat land you may find the §6Spire§r - a tall tower surrounded by mines, with a dead man lying at its base.%n%nInside sits a §6Dungeon Spawner Block§r. When you come close, it calls up waves of §cUndead Soldiers§r, ten at a time. Clear the waves to claim what the Spire guards.
@@ -3826,6 +3846,10 @@ betterquesting.quest.Z-RsAsrVRM2a3zWP5a0OsQ.desc=¡Pegajoso y saltarín! Y con v
 # Quest: Meltdown Elementals
 betterquesting.quest.ZDBzvNWDQ8GA__8fLncYKg.name=Meltdown Elementals
 betterquesting.quest.ZDBzvNWDQ8GA__8fLncYKg.desc=A ZIRNOX meltdown is not over when the explosion is. Every player within 100 blocks of it is marked.%n%nLater - the game checks every 90 minutes, with a 50%% chance each time - you hear a faint clicking, and ten §6Meltdown Elementals§r appear around you, about 32 blocks away. They are immune to fire, have 120 health and hit for 16 damage. Their leader has 360 health and carries the §6Radiation Coin§r, which it always drops.%n%nElementals drop depleted ZIRNOX fuel rods - or nuclear waste if they die wet. A Looting weapon adds polonium nuggets.
+
+# Quest: Balls-O-Tron
+betterquesting.quest.ZeBLQUsPS72HAxsrR9s_3g.name=Cojones-O-Tron
+betterquesting.quest.ZeBLQUsPS72HAxsrR9s_3g.desc=Cojones-O-Tron es el segundo jefe de NTM. Se invoca en el círculo del mecánico, en el Templo de enargita de junglas, con una Llave de plata hecha con la Moneda Maskman, o fabricando su invocador.
 
 # Quest: Time to Kill (Spiders)
 betterquesting.quest.ZpKjClvCTGe4ytw_Yu6mYQ.name=Hora de matar (arañas)
@@ -4085,18 +4109,6 @@ betterquesting.quest.wxYZ8HbrSZap4h0G9H8ITA.desc=Some blocks fill the air around
 # Quest: Weapon Steel
 betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.name=Acero de armas
 betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=El §6Acero de armas§r es una aleación de acero que se obtiene refinando más el acero en un §3Horno rotatorio§r. Como indica su nombre, se usa para fabricar armas y munición. Es el siguiente nivel de aleación de armas tras el §6Metal de cañón§r. Necesita §bgas de coque§r de una §3Unidad de coquización§r como fluido del horno.
-
-# Quest: Balls-O-Tron
-betterquesting.quest.k-HwTdGiQVmikRwAeg_fkQ.name=Cojones-O-Tron
-betterquesting.quest.k-HwTdGiQVmikRwAeg_fkQ.desc=§4Cojones-O-Tron§r es el segundo jefe de §dNTM§r. Se invoca en el círculo del mecánico, en el §eTemplo de enargita§r de junglas, con una §6Llave de plata§r hecha con la Moneda Maskman o fabricando su invocador.
-
-# Quest: Martian Invasion Ship
-betterquesting.quest.q0Q4S7F-QlCzGWDkdOBMqw.name=OVNI
-betterquesting.quest.q0Q4S7F-QlCzGWDkdOBMqw.desc=The Martian Invasion Ship is a late-game boss which is killed to get the §6UFO Coin§r, used in crafting Gerald. Summon it with the item from the §6Hidden Catalog§r, or face it as the final wave of an Alien Invasion.
-
-# Quest: Redstone Fluid Overflow
-betterquesting.quest.ZTrtIRiyRO2J5jHQ4sroaQ.name=Desbordamiento de fluidos con redstone
-betterquesting.quest.ZTrtIRiyRO2J5jHQ4sroaQ.desc=§3Redstone-Over Radio§r in combination with a §3Redstone Fluid Valve§r can be used to detect when a tank is starting to fill up, and release the insides. This is useful for having buffers without having all the fluids being wasted.%n%n§2Here is an example of a tank that will only output fluid once it's full:§r%n%nFirstly, place a §6ROR Transmitter§r on one port of the tank, provide an ID and enable Polling.%n%n[img height=1000]betterquesting:textures/QB_Fluid1.png[/img]%n%nAfter that, place a §6ROR Logic Receiver§r next to the fluid valve and input the desired settings. Make sure that your signal is >= of your desired buffer. One redstone level equals to 16k mb.%n%n[img height=1000]betterquesting:textures/QB_Fluid2.png[/img]%n%nA §3Fluid Control Pump§r can also be used to limit throughput of fluids and to also add priorities.
 
 
 ### Quests in no quest lines ###
