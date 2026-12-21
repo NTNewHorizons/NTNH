@@ -23,7 +23,7 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5291 🏆</span></td>
+<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5316 🏆</span></td>
 <td align="center"><a href="https://github.com/Rerserder"><img src="https://avatars.githubusercontent.com/u/251956539?v=4" width="50" alt="Rerserder"/></a><br/><sub><b>Rerserder</b></sub><br/><span>749 🏆</span></td>
 <td align="center"><a href="https://github.com/BufkaSecond"><img src="https://avatars.githubusercontent.com/u/190631137?v=4" width="50" alt="BufkaSecond"/></a><br/><sub><b>BufkaSecond</b></sub><br/><span>481 🏆</span></td>
 <td align="center"><a href="https://github.com/THOMASS47"><img src="https://avatars.githubusercontent.com/u/63131669?v=4" width="50" alt="THOMASS47"/></a><br/><sub><b>THOMASS47</b></sub><br/><span>119 🏆</span></td>
@@ -469,13 +469,13 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 <table>
 <tr>
 <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/gustawj21"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17808885/medium/41a38de3530925ca564594a43378a165.jpeg" />
+        <a href="https://crowdin.com/profile/watercan8590"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17992339/medium/7f093bf71d53bfa18539bd8335aec68c.png" />
           <br />
-          <sub><b>Gustaw</b></sub>
+          <sub><b>Wa Ter</b></sub>
           <br />
-          <sub><b>(gustawj21)</b></sub></a>
+          <sub><b>(watercan8590)</b></sub></a>
         <br />
-        <sub><b>168 words</b></sub>
+        <sub><b>202 words</b></sub>
       </td>
 </tr>
 </table>
