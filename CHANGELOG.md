@@ -23,6 +23,10 @@
 * New sounds for typing in chat, clicking inventory slots, turning pages, equipping gear and drawing a bow
 * Metal Pipe SFX
 * Command history now saves your last 50 commands between sessions
+* Fast Equip
+	* Right-click armor in your hand or inventory to swap it with what you're wearing
+* Grass Is Annoying
+	* Attack mobs through grass, vines and other non-solid blocks
 * World border support in ServerUtilities
 * Server rack hum
 * /worldborder backport
