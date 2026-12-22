@@ -23,7 +23,7 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5316 🏆</span></td>
+<td align="center"><a href="https://github.com/Bufka2011"><img src="https://avatars.githubusercontent.com/u/85364803?v=4" width="50" alt="Bufka2011"/></a><br/><sub><b>Bufka2011</b></sub><br/><span>5318 🏆</span></td>
 <td align="center"><a href="https://github.com/Rerserder"><img src="https://avatars.githubusercontent.com/u/251956539?v=4" width="50" alt="Rerserder"/></a><br/><sub><b>Rerserder</b></sub><br/><span>749 🏆</span></td>
 <td align="center"><a href="https://github.com/BufkaSecond"><img src="https://avatars.githubusercontent.com/u/190631137?v=4" width="50" alt="BufkaSecond"/></a><br/><sub><b>BufkaSecond</b></sub><br/><span>481 🏆</span></td>
 <td align="center"><a href="https://github.com/THOMASS47"><img src="https://avatars.githubusercontent.com/u/63131669?v=4" width="50" alt="THOMASS47"/></a><br/><sub><b>THOMASS47</b></sub><br/><span>119 🏆</span></td>
@@ -48,7 +48,6 @@ Do not use a regular git clone. The history is over 2 GB and will bloat your dri
 <td align="center"><a href="https://github.com/AdUhTkJm"><img src="https://avatars.githubusercontent.com/u/30948580?v=4" width="50" alt="AdUhTkJm"/></a><br/><sub><b>AdUhTkJm</b></sub><br/><span>1 🏆</span></td>
 <td align="center"><a href="https://github.com/MrHome655"><img src="https://avatars.githubusercontent.com/u/193831595?v=4" width="50" alt="MrHome655"/></a><br/><sub><b>MrHome655</b></sub><br/><span>1 🏆</span></td>
 <td align="center"><a href="https://github.com/ShamansJackal"><img src="https://avatars.githubusercontent.com/u/74203576?v=4" width="50" alt="ShamansJackal"/></a><br/><sub><b>ShamansJackal</b></sub><br/><span>1 🏆</span></td>
-<td align="center"><a href="https://github.com/Zockernext"><img src="https://avatars.githubusercontent.com/u/113124644?v=4" width="50" alt="Zockernext"/></a><br/><sub><b>Zockernext</b></sub><br/><span>1 🏆</span></td>
 </tr>
 </table>
 
