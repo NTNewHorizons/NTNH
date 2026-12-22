@@ -31,6 +31,10 @@
 * Server rack hum
 * /worldborder backport
 	* Useful for server owners
+* Properly implemented the modular jetpack
+	* Parts are craftable now and are survival-usable
+	* Parts can be installed by equipping the jetpack and right clicking with the part
+	* The jetpack's general toggle keybind is still C, and now there's a keybind for switching the jetpack's mode, being F
 
 
 
@@ -50,6 +54,30 @@
 * Optimized fluid rendering and grouped large piles of mob drops into clusters
 * Server chunk pregeneration now adjusts to server tick times and resumes automatically after a restart
 * Updated quest translations and loading screen tips
+* The RoR calculation relay now has a concatenate mode
+	* The concatenate mode only does variable substitution, meaning text can be composed from RoR signals
+* The satellite QMAW page now mentions the `getpositiondata` command
+* Mass storage units set to continuous output mode now display their fill state in red instead of green, making the change visible even outside of the GUI
+* Guns can now shoot through fences and grates
+	* Fence posts can still be collided with
+	* Only works with vanilla and NTM fences
+* Disperser clouds of hot fluids now last one second instead of four, and the damage tick interval has been decreased
+* The AUTOCAL's hardware can now be controlled via an RoR controller
+	* `enable` and `disable` can toggle the unit remotely
+	* `suspend` and resume can temporarily pause the script evaluation without shutting the unit down
+	* When an AUTOCAL unit is suspended, the log switches from green to orange
+	* A suspended AUTOCAL unit can be resumed manually by clicking the on button
+* All RoR receivers can now be pinged by sending ping on a frequency that is being listened to
+	* The receiver will send pong in return on the same frequency
+	* This feature can be toggled with the ROR_ALLOW_PING server config
+* Updated the ZIRNOX GUI
+* Updated all DFC core recipes, they are now made in the plasma forge and their cost now more closely reflects their tier
+* Supply crates now use configurable loot pools instead of hardcoded lists
+	* Certain pools like machine and hazard crate pools have been updated, with many irrelevant items being cut
+	* Red crates no longer spawn every item in their pool, only three random ones
+	* Jungle dungeons still drop mainly gold ingots and crystals, but also vending machine tokens, cracked keys, alexandrite and certain red room items
+	* Starmetal ammo crate drop chances have been changed
+* Power armor passive power drain can now be toggled via the `ARMOR_PASSIVE_DRAIN` server config
 
 
 
@@ -62,6 +90,19 @@
 * Fixed ghost blocks when instantly mining blocks
 * Fixed incorrect fluid colors in Extra Utilities drums
 * Fixed cape physics
+* Fixed RoR calculation relay crashing when invalid statements are used
+* RBMK control rod insertion display now rounds the numbers instead of truncating them, fixing some values being off by one due to floating point inaccuracy
+* Fixed duplicate plate recipes in the anvil
+* Fixed FEL sound loop not having a keepalive time set and persisting after the FEL has been destroyed
+* Fixed chicago pile QMAW
+* Fixed primary tracking radars being able to run without power
+* Fixed an issue regarding the new weapon class
+* Fixed shift click functionality for the satellite cargo landing pad
+* Fixed overlay rendering on the gauge blocks
+* Fixed gamebreaking issues causing crashes, world corruption, bluescreens and electrical grid failures where the pneumatic storage access terminal had a missplleing
+* Fixed drone crate fluid mode. Again.
+* Fixed an exploit allowing filter slots
+* Fixed tons of machine ports not invalidating properly
 
 
 

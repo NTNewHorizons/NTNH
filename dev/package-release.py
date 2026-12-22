@@ -39,7 +39,7 @@ FORGE_ENTRY = "bin/modpack.jar"
 # open-source yet). They stay as raw JARs in mods/ and are injected into every
 # release archive instead of being resolved from a Packwiz download source.
 RAW_MODS = (
-    "mods/immersivevehicleslegacy-a33cd7c.jar",
+    "mods/immersivevehicleslegacy-c9a0b23-backport.jar",
     "mods/prospectingcraft-58b2c2e.jar",
 )
 
