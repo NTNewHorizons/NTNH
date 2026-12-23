@@ -35,6 +35,9 @@
 	* Parts are craftable now and are survival-usable
 	* Parts can be installed by equipping the jetpack and right clicking with the part
 	* The jetpack's general toggle keybind is still C, and now there's a keybind for switching the jetpack's mode, being F
+* Updated the Immersive Vehicles to include latest changes
+	* Not even entirely sure what was new there
+	* Lightning and then something else
 
 
 
@@ -103,6 +106,7 @@
 * Fixed drone crate fluid mode. Again.
 * Fixed an exploit allowing filter slots
 * Fixed tons of machine ports not invalidating properly
+* Fixed a lot of Immersive Vehicles bugs
 
 
 
