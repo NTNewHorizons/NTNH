@@ -1,0 +1,14 @@
+name = "lumi-mc1.7.10-1.2.2"
+filename = "lumi-mc1.7.10-1.2.2.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha256"
+hash = "27b82c720f368b437d3c15c6c8d86e1fdd366e2666d7026bca510be9f673a701"
+url = "https://github.com/GTMEGA/Lumi/releases/download/1.2.2/lumi-mc1.7.10-1.2.2.jar"
+
+[update.github]
+slug = "GTMEGA/Lumi"
+tag = "1.2.2"
+regex = "^lumi\\-mc1\\.7\\.10\\-.+\\.jar$"

@@ -38,6 +38,18 @@
 * Updated the Immersive Vehicles to include latest changes
 	* Not even entirely sure what was new there
 	* Lightning and then something else
+* Backported Iris and IrisAdditions shader features (Angelica)
+* Chunk fade-in effects (from modern versions i think)
+* Vanilla signs feature backport
+	* Signs can now be edited after being placed
+	* Waxing a sign with honeycomb will give the same sound and visual effect as in copper, and prevent the sign from being edited
+	* Signs can now have text on the back, which can be edited after the sign is placed
+	* Signs can also be dyed with any color dye
+	* The dye applies to both sides and formatting color codes can still be used to edit the sign color mid-line
+	* WAILA will show the dye and wax state
+* Anti-penis system
+	* no more dihs on public servers
+	* go try to build one
 
 
 

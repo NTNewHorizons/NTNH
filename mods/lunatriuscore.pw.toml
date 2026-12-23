@@ -1,9 +1,14 @@
-name = "LunatriusCore-1.2.1-GTNH"
-filename = "LunatriusCore-1.2.1-GTNH.jar"
+name = "LunatriusCore-1.3.0-GTNH"
+filename = "LunatriusCore-1.3.0-GTNH.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "887574ea5ea35f250c3c6483b77edd4923ebf2e73c688401c6dc3fceecc92ead"
-url = "https://github.com/GTNewHorizons/LunatriusCore/releases/download/1.2.1-GTNH/LunatriusCore-1.2.1-GTNH.jar"
+hash = "741b3e326f5d9a4a3e4b3419a3fe4404bf24721fcf61b9148fe07bab6cbef868"
+url = "https://github.com/GTNewHorizons/LunatriusCore/releases/download/1.3.0-GTNH/LunatriusCore-1.3.0-GTNH.jar"
+
+[update.github]
+slug = "GTNewHorizons/LunatriusCore"
+tag = "1.3.0-GTNH"
+regex = "^LunatriusCore\\-.+\\.jar$"
