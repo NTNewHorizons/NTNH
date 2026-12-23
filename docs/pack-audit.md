@@ -53,14 +53,14 @@
 | 50 | mods/CraftTweaker-1.7.10-3.1.0-legacy.jar | CraftTweaker | N/A |
 | 51 | mods/curvy_pipes-1.7.10-1.15.9.jar | Curvy Pipes | All Rights Reserved |
 | 52 | mods/custommainmenu-1.14.1.jar | Custom Main Menu | MIT License |
-| 53 | mods/CustomOreGen-1.7.10-1.2.26.jar | Custom Ore Generation | Artistic License 2.0 |
+| 53 | mods/CustomOreGen-1.2.29_NTNH.jar | CustomOreGen | Artistic License 2.0 |
 | 54 | mods/darkerer-1.1.0.jar | Darkerer | GNU Lesser General Public License v3.0 |
 | 55 | mods/defaultkeys-1.3.2.jar | Default Configs | MIT License |
 | 56 | mods/defaultserverlist-1.7.4.jar | DefaultServerList | GNU Lesser General Public License v3.0 |
 | 57 | mods/duradisplay-1.4.6.jar | DuraDisplay | MIT License |
 | 58 | mods/DynamicSurroundings-1.7.10-1.0.6.4.jar | Dynamic Surroundings | MIT License |
 | 59 | mods/e4mc-retro_forge-1.0.2+1.7.x.jar | e4mc Retro | Apache License 2.0 |
-| 60 | mods/effortless-0.10.0.jar | Effortless Building Gadgets | GNU Lesser General Public License v3.0 |
+| 60 | mods/effortless-0.10.1.jar | Effortless-Building-Gadgets | GNU Lesser General Public License v3.0 |
 | 61 | mods/endlessids-mc1.7.10-1.7.4.jar | EndlessIDs | GNU Lesser General Public License v3.0-only |
 | 62 | mods/emvforge-1.7.10-1.3.0.jar | Enhanced Mob Variants | GNU General Public License v3.0 |
 | 63 | mods/EnhancedLootBags-1.3.5.jar | EnhancedLootBags | GNU General Public License v3.0 |
@@ -90,7 +90,7 @@
 | 87 | mods/HardcoreEnderExpansion-1.12.28-GTNH.jar | Hardcore Ender Expansion | N/A |
 | 88 | mods/HelpFixer-1.3.2.jar | HelpFixer | WTFPL |
 | 89 | mods/hodgepodge-2.7.210.jar | Hodgepodge | GNU Lesser General Public License v3.0 |
-| 90 | mods/HungerOverhaul-1.1.0-GTNH.jar | Hunger Overhaul | All Rights Reserved |
+| 90 | mods/HungerOverhaul-1.1.0-GTNH.jar | HungerOverhaul | All Rights Reserved |
 | 91 | mods/iChunUtil-4.2.3.jar | iChunUtil | GNU Lesser General Public License v3.0 |
 | 92 | mods/Improving Minecraft-1.7.10-v5.jar | Improving Minecraft | All Rights Reserved |
 | 93 | mods/InGameInfoXML-2.9.7.jar | InGame Info XML | MIT License |
@@ -120,42 +120,42 @@
 | 117 | mods/NEIAddons-1.18.5.jar | NEI Addons | Minecraft Mod Public License 1.0.1 |
 | 118 | mods/NEIIntegration-1.5.3.jar | NEI Integration | GNU Lesser General Public License v3.0 |
 | 119 | mods/netherportalfix-1.4.0.jar | NetherPortalFix | N/A |
-| 120 | mods/NettyPatcher-0.2.jar | Netty Patcher | GNU General Public License v3.0 |
-| 121 | mods/NoMoreRecipeConflict-0.3(1.7.10).jar | NoMoreRecipeConflict | Public Domain |
-| 122 | mods/NotEnoughResources-1.7.10-0.1.0-122.jar | Not Enough Resources | Don't Be a Jerk License |
-| 123 | mods/NotEnoughEnergistics-1.7.44.jar | NotEnoughEnergistics | MIT License |
-| 124 | mods/NotEnoughItems-2.8.144-GTNH.jar | NotEnoughItems | GNU Lesser General Public License v3.0 |
-| 125 | mods/HBM-NTM-.1.0.27_X5835_NTNH.jar | NTM: Space | GNU Lesser General Public License v3.0 |
-| 126 | mods/ntnhcore-1.3.0.jar | NTNHCore | GNU General Public License v3.0 |
-| 127 | mods/oauth-1.3.4-GTNH.jar | OAuth | GNU General Public License v3.0 |
-| 128 | mods/OpenBlocks-1.12.22-GTNH.jar | OpenBlocks | MIT License |
-| 129 | mods/OpenComputers-1.12.61-GTNH.jar | OpenComputers | MIT License |
-| 130 | mods/OpenFM-1.7.10-0.1.0-45.jar | OpenFM | MIT License |
-| 131 | mods/OpenModsLibs-0.10.14.jar | OpenMods | MIT License |
-| 132 | mods/opensecurity-1.2.2-GTNH.jar | OpenSecurity | MIT License |
-| 133 | mods/Opis-1.4.12-mapless.jar | Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
-| 134 | mods/Pam's Harvest the Nether 1.7.10a.jar | Pam's Harvest the Nether | All Rights Reserved |
-| 135 | mods/Pam's HarvestCraft 1.7.10Lb.jar | Pam's HarvestCraft | All Rights Reserved |
-| 136 | mods/paniclecraft-1.7.10-2.7.2.1.jar | PanicleCraft | Mozilla Public License 2.0 |
-| 137 | mods/PassthroughSigns-1.7.10-1.0.1.B3-universal.jar | Passthrough Signs | All Rights Reserved |
-| 138 | mods/patpat-1.0.2.jar | PatPat NH | GNU Lesser General Public License v3.0 |
-| 139 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
-| 140 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | N/A |
-| 141 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
-| 142 | mods/prospectingcraft-0.1.0-alpha.2-snapshot.jar | ProspectingCraft NTNH | MIT License |
-| 143 | mods/RandomThings-2.7.11.jar | Random Things | MIT License |
-| 144 | mods/rechests-1.0.1.jar | Re: Chests | MIT License |
-| 145 | mods/RTG-1.2.1-GTNH.jar | Realistic Terrain Generation | GNU General Public License v3.0 |
-| 146 | mods/ResourcePackOrganizer  MC-1.7.10  v1.0.2.jar | Resource Pack Organizer | Mozilla Public License 2.0 |
-| 147 | mods/Schematica-1.12.6-GTNH.jar | Schematica | MIT License |
-| 148 | mods/ServerUtilities-2.4.13.jar | ServerUtilities | GNU Lesser General Public License v3.0 |
-| 149 | mods/SlimeVoid-Library-1.7.10.jar | Slimevoid Library | GNU Lesser General Public License v3.0 |
-| 150 | mods/SmartTreeFelling-1.7.10-1.3.0.jar | Smart Tree Felling | MIT License |
-| 151 | mods/SoundFilters-0.8_for_1.7.X.jar | Sound Filters | All Rights Reserved |
-| 152 | mods/SpecialAI-1.2.0.jar | Special AI | GNU General Public License v3.0 |
-| 153 | mods/SpecialMobs-3.7.7.jar | Special Mobs | GNU General Public License v3.0 |
-| 154 | mods/squidnoglitch-mc1.7.10-1.0.0.jar | Squid No Glitch | MIT License |
-| 155 | mods/Stackie-1.7.10-1.6.0.36-universal.jar | Stackie | MIT License |
+| 120 | mods/NettyPatcher-0.2.jar | Netty-Patcher | GNU General Public License v3.0 |
+| 121 | mods/NotEnoughResources-1.7.10-0.1.0-122.jar | Not Enough Resources | Don't Be a Jerk License |
+| 122 | mods/NotEnoughEnergistics-1.7.44.jar | NotEnoughEnergistics | MIT License |
+| 123 | mods/NotEnoughItems-2.8.144-GTNH.jar | NotEnoughItems | GNU Lesser General Public License v3.0 |
+| 124 | mods/HBM-NTM-.1.0.27_X5835_NTNH.jar | NTM: Space | GNU Lesser General Public License v3.0 |
+| 125 | mods/ntnhcore-1.3.0.jar | NTNHCore | GNU General Public License v3.0 |
+| 126 | mods/oauth-1.3.4-GTNH.jar | OAuth | GNU General Public License v3.0 |
+| 127 | mods/OpenBlocks-1.12.22-GTNH.jar | OpenBlocks | MIT License |
+| 128 | mods/OpenComputers-1.12.61-GTNH.jar | OpenComputers | MIT License |
+| 129 | mods/OpenFM-1.7.10-0.1.0-45.jar | OpenFM | MIT License |
+| 130 | mods/OpenModsLibs-0.10.14.jar | OpenMods | MIT License |
+| 131 | mods/opensecurity-1.2.2-GTNH.jar | OpenSecurity | MIT License |
+| 132 | mods/Opis-1.4.12-mapless.jar | Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
+| 133 | mods/Pam's Harvest the Nether 1.7.10a.jar | Pam's Harvest the Nether | All Rights Reserved |
+| 134 | mods/Pam's HarvestCraft 1.7.10Lb.jar | Pam's HarvestCraft | All Rights Reserved |
+| 135 | mods/paniclecraft-1.7.10-2.7.2.1.jar | PanicleCraft | Mozilla Public License 2.0 |
+| 136 | mods/PassthroughSigns-1.7.10-1.0.1.B3-universal.jar | Passthrough Signs | All Rights Reserved |
+| 137 | mods/patpat-1.0.2.jar | PatPat NH | GNU Lesser General Public License v3.0 |
+| 138 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
+| 139 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | N/A |
+| 140 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
+| 141 | mods/prospectingcraft-0.1.0-alpha.2-snapshot.jar | ProspectingCraft NTNH | MIT License |
+| 142 | mods/RandomThings-2.7.11.jar | Random Things | MIT License |
+| 143 | mods/rechests-1.0.1.jar | Re: Chests | MIT License |
+| 144 | mods/RTG-1.2.1-GTNH.jar | Realistic Terrain Generation | GNU General Public License v3.0 |
+| 145 | mods/ResourcePackOrganizer  MC-1.7.10  v1.0.2.jar | Resource Pack Organizer | Mozilla Public License 2.0 |
+| 146 | mods/Schematica-1.12.6-GTNH.jar | Schematica | MIT License |
+| 147 | mods/ServerUtilities-2.4.13.jar | ServerUtilities | GNU Lesser General Public License v3.0 |
+| 148 | mods/SlimeVoid-Library-1.7.10.jar | Slimevoid Library | GNU Lesser General Public License v3.0 |
+| 149 | mods/SmartTreeFelling-1.7.10-1.3.0.jar | Smart Tree Felling | MIT License |
+| 150 | mods/SoundFilters-0.8_for_1.7.X.jar | Sound Filters | All Rights Reserved |
+| 151 | mods/SpecialAI-1.2.0.jar | Special AI | GNU General Public License v3.0 |
+| 152 | mods/SpecialMobs-3.7.7.jar | Special Mobs | GNU General Public License v3.0 |
+| 153 | mods/squidnoglitch-mc1.7.10-1.0.0.jar | Squid No Glitch | MIT License |
+| 154 | mods/Stackie-1.7.10-1.6.0.36-universal.jar | Stackie | MIT License |
+| 155 | mods/NoMoreRecipeConflict-0.3(1.7.10).jar | stimmedcow : NoMoreRecipeConflict | Public Domain |
 | 156 | mods/StorageDrawers-2.2.31-GTNH.jar | Storage Drawers | GNU Lesser General Public License v3.0 |
 | 157 | mods/structurecompat-0.7.4.jar | StructureCompat | GNU Affero General Public License v3.0 |
 | 158 | mods/structurelib-1.4.44.jar | StructureLib | MIT License |
@@ -163,7 +163,7 @@
 | 160 | mods/Tile Entity Breaker 1.2.1.jar | Tile Entity Breaker | MIT License |
 | 161 | mods/TileEntityResetFix-1.0.1-noreq.jar | TileEntity Reset Fix | MIT License |
 | 162 | mods/TConstruct-1.15.10-GTNH.jar | Tinkers' Construct | GNU Lesser General Public License v3.0 |
-| 163 | mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar | TooManyDanyOres | N/A |
+| 163 | mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar | TooManyDanyOres | MIT License |
 | 164 | mods/txloader-1.9.1.jar | TX Loader | GNU Lesser General Public License v3.0 |
 | 165 | mods/underphangables-1.7.10-1.0.1.jar | Underp Hangables | GNU General Public License v3.0 |
 | 166 | mods/UniLib-1.2.1+1.7.10-forge.jar | UniLib | MIT License |

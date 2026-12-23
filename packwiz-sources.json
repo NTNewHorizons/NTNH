@@ -123,7 +123,7 @@
   },
   {
     "path": "mods/BetterQuesting-3.8.90-NTNH.jar",
-    "source": "gtnh",
+    "source": "ntnh",
     "url": "https://github.com/NTNewHorizons/BetterQuesting/releases/download/3.8.90-NTNH/BetterQuesting-3.8.90-NTNH.jar",
     "sha256": "26821cd8129f74781c2a74ab78cb5e87213ea8cf1e81b0c31da27cbb133b0f48",
     "side": "both",
@@ -257,14 +257,6 @@
     "metafile": "mods/crafttweaker.pw.toml"
   },
   {
-    "path": "mods/CustomOreGen-1.7.10-1.2.26.jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/CustomOreGen-1.7.10-1.2.26.jar",
-    "sha256": "57759e8344ecea59ae531b0a03f4c5bde036487ab82601360a69bf0c16a39e18",
-    "side": "both",
-    "metafile": "mods/custom-ore-generation.pw.toml"
-  },
-  {
     "path": "mods/DynamicSurroundings-1.7.10-1.0.6.4.jar",
     "source": "curseforge",
     "url": "https://edge.forgecdn.net/files/2642/381/DynamicSurroundings-1.7.10-1.0.6.4.jar",
@@ -377,14 +369,6 @@
     "side": "both",
     "metafile": "mods/helpfixer.pw.toml",
     "project": "GTNewHorizons/HelpFixer"
-  },
-  {
-    "path": "mods/HungerOverhaul-1.1.0-GTNH.jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/HungerOverhaul-1.1.0-GTNH.jar",
-    "sha256": "ebb5b4e09c04c24b4fb8583c0c93959d89b00899c4d1de83f10753584e364a64",
-    "side": "both",
-    "metafile": "mods/hunger-overhaul.pw.toml"
   },
   {
     "path": "mods/Improving Minecraft-1.7.10-v5.jar",
@@ -515,22 +499,6 @@
     "side": "both",
     "metafile": "mods/nei-integration.pw.toml",
     "project": "GTNewHorizons/NEI-Integration"
-  },
-  {
-    "path": "mods/NettyPatcher-0.2.jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/NettyPatcher-0.2.jar",
-    "sha256": "534ca95e5539ba040e04feaac2bf6093b6d49ef51461448a4ef8d47d5a3e9556",
-    "side": "both",
-    "metafile": "mods/netty-patcher.pw.toml"
-  },
-  {
-    "path": "mods/NoMoreRecipeConflict-0.3(1.7.10).jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/NoMoreRecipeConflict-0.3%281.7.10%29.jar",
-    "sha256": "6c235689f1053249347a2cb9cfe1aa73b47fd2a2263a014371246a09750fb7e1",
-    "side": "both",
-    "metafile": "mods/no-more-recipe-conflict.pw.toml"
   },
   {
     "path": "mods/NotEnoughEnergistics-1.8.0.jar",
@@ -784,14 +752,6 @@
     "sha256": "97fdd03ebf6b519c7687f05b7052acbd44c270248163f357001db207ac175474",
     "side": "both",
     "metafile": "mods/tileentity-reset-fix.pw.toml"
-  },
-  {
-    "path": "mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar",
-    "sha256": "f72e545e30b2521f8566ca8f787fabbb783d8bb49ac4c885630868f9acef3383",
-    "side": "both",
-    "metafile": "mods/too-many-dany-ores.pw.toml"
   },
   {
     "path": "mods/UniLib-1.2.1+1.7.10-forge.jar",
@@ -1147,14 +1107,6 @@
     "sha256": "f414af62c468bb8b9d780866bb7283fa2a9fb1c8c166e95a1ab5717fb61de300",
     "side": "both",
     "metafile": "mods/e4mc-retro.pw.toml"
-  },
-  {
-    "path": "mods/effortless-0.10.0.jar",
-    "source": "direct",
-    "url": "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/effortless-0.10.0.jar",
-    "sha256": "310a23365d7552e954c613f4950c7c3ced03b1b5f33a82a6ed54074ed4870267",
-    "side": "both",
-    "metafile": "mods/effortless-building-gadgets.pw.toml"
   },
   {
     "path": "mods/endlessids-mc1.7.10-1.7.4.jar",
@@ -1601,5 +1553,60 @@
     "side": "both",
     "metafile": "mods/lumi.pw.toml",
     "project": "GTMEGA/Lumi"
+  },
+  {
+    "path": "mods/NettyPatcher-0.2.jar",
+    "source": "direct",
+    "url": "https://github.com/draknyte1/Netty-Patcher/releases/download/Release_1/NettyPatcher-0.2.jar",
+    "sha256": "534ca95e5539ba040e04feaac2bf6093b6d49ef51461448a4ef8d47d5a3e9556",
+    "side": "both",
+    "metafile": "mods/netty-patcher.pw.toml"
+  },
+  {
+    "path": "mods/HungerOverhaul-1.1.0-GTNH.jar",
+    "source": "github",
+    "url": "https://github.com/GTNH-Museum/HungerOverhaul/releases/download/1.1.0-GTNH/HungerOverhaul-1.1.0-GTNH.jar",
+    "sha256": "ebb5b4e09c04c24b4fb8583c0c93959d89b00899c4d1de83f10753584e364a64",
+    "side": "both",
+    "metafile": "mods/hungeroverhaul.pw.toml",
+    "project": "GTNH-Museum/HungerOverhaul"
+  },
+  {
+    "path": "mods/effortless-0.10.1.jar",
+    "source": "github",
+    "url": "https://github.com/MellowArpeggiation/Effortless-Building-Gadgets/releases/download/0.10.1/effortless-0.10.1.jar",
+    "sha256": "897354aa36ec577593e9806fc9cb4a441a321c30652f0e38d05953ee0d910c3c",
+    "side": "both",
+    "metafile": "mods/effortless-building-gadgets.pw.toml",
+    "project": "MellowArpeggiation/Effortless-Building-Gadgets"
+  },
+  {
+    "path": "mods/CustomOreGen-1.2.29_NTNH.jar",
+    "source": "ntnh",
+    "url": "https://github.com/NTNewHorizons/CustomOreGen/releases/download/1.2.29_NTNH/CustomOreGen-1.2.29_NTNH.jar",
+    "sha256": "24686240dabb97951e198021fc9a01f232a168741ecd25fb111e147f19f67744",
+    "side": "both",
+    "metafile": "mods/customoregen.pw.toml",
+    "project": "NTNewHorizons/CustomOreGen"
+  },
+  {
+    "path": "mods/NoMoreRecipeConflict-0.3(1.7.10).jar",
+    "source": "curseforge",
+    "url": "https://edge.forgecdn.net/files/2267/374/NoMoreRecipeConflict-0.3(1.7.10).jar",
+    "project-id": 238123,
+    "file-id": 2267374,
+    "sha256": "6c235689f1053249347a2cb9cfe1aa73b47fd2a2263a014371246a09750fb7e1",
+    "side": "client",
+    "metafile": "mods/stimmedcow-nomorerecipeconflict.pw.toml"
+  },
+  {
+    "path": "mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar",
+    "source": "curseforge",
+    "url": "https://edge.forgecdn.net/files/2235/784/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar",
+    "project-id": 229949,
+    "file-id": 2235784,
+    "sha256": "f72e545e30b2521f8566ca8f787fabbb783d8bb49ac4c885630868f9acef3383",
+    "side": "both",
+    "metafile": "mods/toomanydanyores.pw.toml"
   }
 ]
