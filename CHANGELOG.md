@@ -50,6 +50,10 @@
 * Anti-penis system
 	* no more dihs on public servers
 	* go try to build one
+* Export upgrade
+	* Allows machines to push products into nearby inventories, like chests
+* Added lightning shadows with shader packs
+* Added modern Nether
 
 
 
@@ -119,6 +123,9 @@
 * Fixed an exploit allowing filter slots
 * Fixed tons of machine ports not invalidating properly
 * Fixed a lot of Immersive Vehicles bugs
+* Fixed stutter the first time terrain is drawn with shaders
+* Fixed mobs sinking into the floor when stepping under a low ceiling
+* Fixed missing infernal coal in the nether
 
 
 

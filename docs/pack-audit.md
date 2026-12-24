@@ -22,7 +22,7 @@
 | 19 | mods/BetterAchievements-0.3.3.jar | Better Achievements | Don't Be a Jerk License |
 | 20 | mods/Better HUD by NukeDuck [1.7.10][1.3.5].jar | Better HUD | MIT License |
 | 21 | mods/betterloadingscreen-1.7.18-GTNH.jar | Better Loading Screen GTNH | GNU General Public License v2.0 |
-| 22 | mods/BetterBuildersWands-0.13.12-GTNH.jar | BetterBuildersWands | N/A |
+| 22 | mods/BetterBuildersWands-0.13.12-GTNH.jar | BetterBuildersWands | No license file (GTNH fork made with permission) |
 | 23 | mods/bettercrashes-1.4.7-GTNH.jar | BetterCrashes | MIT License |
 | 24 | mods/betterp2p-1.4.7.jar | BetterP2P | GNU General Public License v3.0 |
 | 25 | mods/BetterQuesting-3.8.87-NTNH.jar | BetterQuesting | MIT License |
@@ -34,7 +34,7 @@
 | 31 | mods/CarbonConfig-1.7.10-2.0.2.1.jar | Carbon Config Library | Apache License 2.0 |
 | 32 | mods/CarpentersBlocks-3.7.3-GTNH.jar | Carpenter's Blocks | GNU Lesser General Public License v2.1 |
 | 33 | mods/catalogue-1.0.8-1.7.10.jar | Catalogue | MIT License |
-| 34 | mods/ChickenChunks-1.7.10-1.3.4.19-universal.jar | ChickenChunks | All Rights Reserved |
+| 34 | mods/ChickenChunks-1.7.10-1.3.4.19-universal.jar | ChickenChunks | MIT License |
 | 35 | mods/chisel-2.17.33-GTNH.jar | Chisel | GNU General Public License v2.0 |
 | 36 | mods/chromatictooltips-1.0.22.jar | ChromaticTooltips | GNU General Public License v3.0 |
 | 37 | mods/Chunk-Pregenerator-1.7.10-4.4.9.3.jar | Chunk-Pregenerator | All Rights Reserved |
@@ -50,7 +50,7 @@
 | 47 | mods/coretweaks-0.3.4.7-GTNH.jar | CoreTweaks | MIT License |
 | 48 | mods/coroutil-1.7.10-1.1.6.jar | CoroUtil Library | All Rights Reserved |
 | 49 | mods/CraftPresence-2.7.1+1.7.10-forge.jar | CraftPresence | MIT License |
-| 50 | mods/CraftTweaker-1.7.10-3.1.0-legacy.jar | CraftTweaker | N/A |
+| 50 | mods/CraftTweaker-1.7.10-3.1.0-legacy.jar | CraftTweaker | No license file (free modpacks allowed) |
 | 51 | mods/curvy_pipes-1.7.10-1.15.9.jar | Curvy Pipes | All Rights Reserved |
 | 52 | mods/custommainmenu-1.14.1.jar | Custom Main Menu | MIT License |
 | 53 | mods/CustomOreGen-1.2.29_NTNH.jar | CustomOreGen | Artistic License 2.0 |
@@ -87,91 +87,97 @@
 | 84 | mods/gregcaves-1.3.jar | Greg Caves | GNU Lesser General Public License v3.0-only |
 | 85 | mods/gtnhlib-0.11.51.jar | GTNHLib | GNU Lesser General Public License v3.0 |
 | 86 | mods/guidenh-1.3.35.jar | GuideNH | GNU Lesser General Public License v3.0-only |
-| 87 | mods/HardcoreEnderExpansion-1.12.28-GTNH.jar | Hardcore Ender Expansion | N/A |
+| 87 | mods/HardcoreEnderExpansion-1.12.28-GTNH.jar | Hardcore Ender Expansion | No license file (GTNH fork made with permission) |
 | 88 | mods/HelpFixer-1.3.2.jar | HelpFixer | WTFPL |
 | 89 | mods/hodgepodge-2.7.210.jar | Hodgepodge | GNU Lesser General Public License v3.0 |
 | 90 | mods/HungerOverhaul-1.1.0-GTNH.jar | HungerOverhaul | All Rights Reserved |
 | 91 | mods/iChunUtil-4.2.3.jar | iChunUtil | GNU Lesser General Public License v3.0 |
-| 92 | mods/Improving Minecraft-1.7.10-v5.jar | Improving Minecraft | All Rights Reserved |
-| 93 | mods/InGameInfoXML-2.9.7.jar | InGame Info XML | MIT License |
-| 94 | mods/bogosorter-1.3.51-GTNH.jar | Inventory BogoSorter | GNU Lesser General Public License v3.0 |
-| 95 | mods/IronChest-6.1.13.jar | Iron Chests | GNU General Public License v3.0 |
-| 96 | mods/itlt-1.7.10-1.0.4.jar | It's the little things | MIT License |
-| 97 | mods/JustEnoughCalculation-1.7.10-4.9.jar | Just Enough Calculation | GNU General Public License v3.0 |
-| 98 | mods/weather2-2.3.20_NTNH.jar | Localized Weather & Storms | GNU Lesser General Public License v2.1 |
-| 99 | mods/lumi-mc1.7.10-1.2.2.jar | Lumi | All Rights Reserved |
-| 100 | mods/LunatriusCore-1.2.1-GTNH.jar | LunatriusCore | MIT License |
-| 101 | mods/Mantle-0.5.4.jar | Mantle | MIT License |
-| 102 | mods/matter-manipulator-0.1.57-GTNH.jar | Matter Manipulator | GNU Lesser General Public License v3.0 |
-| 103 | mods/minemoticon-9ee9760-snapshot.jar | Minemoticon | GNU Lesser General Public License v3.0 |
-| 104 | mods/mobsinfo-0.6.0-GTNH.jar | Mobs Info | GNU Lesser General Public License v3.0 |
-| 105 | Pack Path / JAR (NTNH 2.15.0) | Mod Display Name | License Name |
-| 106 | mods/modernmarkings-0.3.13-1.7.10.jar | ModernMarkings | GNU General Public License v3.0 |
-| 107 | mods/Modpack Configuration Checker-1.7.10-v1.5.3.jar | Modpack Configuration Checker | Custom License |
-| 108 | mods/ModTweaker2-0.14.0.jar | ModTweaker 2 | MIT License |
-| 109 | mods/modularui-1.3.4.jar | ModularUI | GNU Lesser General Public License v3.0 |
-| 110 | mods/modularui2-2.3.91-1.7.10.jar | ModularUI 2 | GNU Lesser General Public License v3.0 |
-| 111 | mods/MouseTweaks-2.5.3-GTNH.jar | Mouse Tweaks | BSD 3-Clause License |
-| 112 | mods/MrCrayfishFurnitureModv3.4.7(1.7.10).jar | MrCrayfish's Furniture Mod | GNU General Public License v3.0 |
-| 113 | mods/MrTJPCore-1.3.7.jar | MrTJPCore | GNU Lesser General Public License v3.0 |
-| 114 | mods/+Mycelium-2.3.jar | Mycelium | GNU Lesser General Public License v2.1 |
-| 115 | mods/naturescompass-1.5.2-GTNH.jar | Nature's Compass | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 |
-| 116 | mods/navigator-1.1.10.jar | Navigator | GNU Lesser General Public License v3.0 |
-| 117 | mods/NEIAddons-1.18.5.jar | NEI Addons | Minecraft Mod Public License 1.0.1 |
-| 118 | mods/NEIIntegration-1.5.3.jar | NEI Integration | GNU Lesser General Public License v3.0 |
-| 119 | mods/netherportalfix-1.4.0.jar | NetherPortalFix | N/A |
-| 120 | mods/NettyPatcher-0.2.jar | Netty-Patcher | GNU General Public License v3.0 |
-| 121 | mods/NotEnoughResources-1.7.10-0.1.0-122.jar | Not Enough Resources | Don't Be a Jerk License |
-| 122 | mods/NotEnoughEnergistics-1.7.44.jar | NotEnoughEnergistics | MIT License |
-| 123 | mods/NotEnoughItems-2.8.144-GTNH.jar | NotEnoughItems | GNU Lesser General Public License v3.0 |
-| 124 | mods/HBM-NTM-.1.0.27_X5835_NTNH.jar | NTM: Space | GNU Lesser General Public License v3.0 |
-| 125 | mods/ntnhcore-1.3.0.jar | NTNHCore | GNU General Public License v3.0 |
-| 126 | mods/oauth-1.3.4-GTNH.jar | OAuth | GNU General Public License v3.0 |
-| 127 | mods/OpenBlocks-1.12.22-GTNH.jar | OpenBlocks | MIT License |
-| 128 | mods/OpenComputers-1.12.61-GTNH.jar | OpenComputers | MIT License |
-| 129 | mods/OpenFM-1.7.10-0.1.0-45.jar | OpenFM | MIT License |
-| 130 | mods/OpenModsLibs-0.10.14.jar | OpenMods | MIT License |
-| 131 | mods/opensecurity-1.2.2-GTNH.jar | OpenSecurity | MIT License |
-| 132 | mods/Opis-1.4.12-mapless.jar | Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
-| 133 | mods/Pam's Harvest the Nether 1.7.10a.jar | Pam's Harvest the Nether | All Rights Reserved |
-| 134 | mods/Pam's HarvestCraft 1.7.10Lb.jar | Pam's HarvestCraft | All Rights Reserved |
-| 135 | mods/paniclecraft-1.7.10-2.7.2.1.jar | PanicleCraft | Mozilla Public License 2.0 |
-| 136 | mods/PassthroughSigns-1.7.10-1.0.1.B3-universal.jar | Passthrough Signs | All Rights Reserved |
-| 137 | mods/patpat-1.0.2.jar | PatPat NH | GNU Lesser General Public License v3.0 |
-| 138 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
-| 139 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | N/A |
-| 140 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
-| 141 | mods/prospectingcraft-1.0.0.jar | ProspectingCraft-NTNH | MIT License |
-| 142 | mods/RandomThings-2.7.11.jar | Random Things | MIT License |
-| 143 | mods/rechests-1.0.1.jar | Re: Chests | MIT License |
-| 144 | mods/RTG-1.2.1-GTNH.jar | Realistic Terrain Generation | GNU General Public License v3.0 |
-| 145 | mods/ResourcePackOrganizer  MC-1.7.10  v1.0.2.jar | Resource Pack Organizer | Mozilla Public License 2.0 |
-| 146 | mods/Schematica-1.12.6-GTNH.jar | Schematica | MIT License |
-| 147 | mods/ServerUtilities-2.4.13.jar | ServerUtilities | GNU Lesser General Public License v3.0 |
-| 148 | mods/SlimeVoid-Library-1.7.10.jar | Slimevoid Library | GNU Lesser General Public License v3.0 |
-| 149 | mods/SmartTreeFelling-1.7.10-1.3.0.jar | Smart Tree Felling | MIT License |
-| 150 | mods/SoundFilters-0.8_for_1.7.X.jar | Sound Filters | All Rights Reserved |
-| 151 | mods/SpecialAI-1.2.0.jar | Special AI | GNU General Public License v3.0 |
-| 152 | mods/SpecialMobs-3.7.7.jar | Special Mobs | GNU General Public License v3.0 |
-| 153 | mods/squidnoglitch-mc1.7.10-1.0.0.jar | Squid No Glitch | MIT License |
-| 154 | mods/Stackie-1.7.10-1.6.0.36-universal.jar | Stackie | MIT License |
-| 155 | mods/NoMoreRecipeConflict-0.3(1.7.10).jar | stimmedcow : NoMoreRecipeConflict | Public Domain |
-| 156 | mods/StorageDrawers-2.2.31-GTNH.jar | Storage Drawers | GNU Lesser General Public License v3.0 |
-| 157 | mods/structurecompat-0.7.4.jar | StructureCompat | GNU Affero General Public License v3.0 |
-| 158 | mods/structurelib-1.4.44.jar | StructureLib | MIT License |
-| 159 | mods/SpiceOfLife-2.2.10-carrot.jar | The Spice of Life - Carrot Edition | GNU Lesser General Public License v3.0 |
-| 160 | mods/Tile Entity Breaker 1.2.1.jar | Tile Entity Breaker | MIT License |
-| 161 | mods/TileEntityResetFix-1.0.1-noreq.jar | TileEntity Reset Fix | MIT License |
-| 162 | mods/TConstruct-1.15.10-GTNH.jar | Tinkers' Construct | GNU Lesser General Public License v3.0 |
-| 163 | mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar | TooManyDanyOres | MIT License |
-| 164 | mods/txloader-1.9.1.jar | TX Loader | GNU Lesser General Public License v3.0 |
-| 165 | mods/underphangables-1.7.10-1.0.1.jar | Underp Hangables | GNU General Public License v3.0 |
-| 166 | mods/UniLib-1.2.1+1.7.10-forge.jar | UniLib | MIT License |
-| 167 | mods/+unimixins-all-1.7.10-0.3.2.jar | UniMixins | The Unlicense |
-| 168 | mods/VendingBlockRevived-v1.2.3.jar | Vending Block Revived | GNU General Public License v2.0 |
-| 169 | mods/vorbisspi-1.0.3-1.jar | VorbisSPI | GNU Lesser General Public License v2.1 |
-| 170 | mods/wdmla-2.8.2.jar | WDMla | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
-| 171 | mods/WirelessCraftingTerminal-1.12.16.jar | Wireless Crafting Terminal | GNU General Public License v3.0 |
-| 172 | mods/Xaeros_Minimap_21.10.44_Forge_1.7.10.jar | Xaero's Minimap | All Rights Reserved |
-| 173 | mods/XaerosWorldMap_1.14.1.33_Forge_1.7.10.jar | Xaero's World Map | All Rights Reserved |
-| 174 | mods/YAMCore-0.7.5.jar | YAMCore | GNU General Public License v2.0 |
+| 92 | mods/MTS Official Pack-1.20.1-V29.jar | Immersive Vehicles (MTS/IV) - Official Content Pack | All Rights Reserved |
+| 93 | mods/immersivevehicleslegacy-14d3478.jar | Immersive Vehicles: Legacy | Immersive Vehicles General Public License v1 (custom); JAAD: Apache License 2.0 |
+| 94 | mods/Improving Minecraft-1.7.10-v5.jar | Improving Minecraft Fork | MIT License |
+| 95 | mods/InGameInfoXML-2.9.7.jar | InGame Info XML | MIT License |
+| 96 | mods/bogosorter-1.3.51-GTNH.jar | Inventory BogoSorter | GNU Lesser General Public License v3.0 |
+| 97 | mods/IronChest-6.1.13.jar | Iron Chests | GNU General Public License v3.0 |
+| 98 | mods/itlt-1.7.10-1.0.4.jar | It's the little things | MIT License |
+| 99 | mods/JustEnoughCalculation-1.7.10-4.9.jar | Just Enough Calculation | GNU General Public License v3.0 |
+| 100 | mods/MTS40k-1.0.5_hotfix.jar | KnightCorp Pack (IV/MTS) | All Rights Reserved |
+| 101 | mods/weather2-2.3.20_NTNH.jar | Localized Weather & Storms | GNU Lesser General Public License v2.1 |
+| 102 | mods/lumi-mc1.7.10-1.2.2.jar | Lumi | GNU Lesser General Public License v3.0 or later |
+| 103 | mods/LunatriusCore-1.2.1-GTNH.jar | LunatriusCore | MIT License |
+| 104 | mods/Mantle-0.5.4.jar | Mantle | MIT License |
+| 105 | mods/matter-manipulator-0.1.57-GTNH.jar | Matter Manipulator | GNU Lesser General Public License v3.0 |
+| 106 | mods/minemoticon-9ee9760-snapshot.jar | Minemoticon | GNU Lesser General Public License v3.0 |
+| 107 | mods/mobsinfo-0.6.0-GTNH.jar | Mobs Info | GNU Lesser General Public License v3.0 |
+| 108 | Pack Path / JAR (NTNH 2.15.0) | Mod Display Name | License Name |
+| 109 | mods/modernmarkings-0.3.13-1.7.10.jar | ModernMarkings | GNU General Public License v3.0 |
+| 110 | mods/Modpack Configuration Checker-1.7.10-v1.5.3.jar | Modpack Configuration Checker | Custom License |
+| 111 | mods/modpackversionchecker-1.1.5.jar | Modpack Version Checker | PolyForm Noncommercial License 1.0.0 |
+| 112 | mods/ModTweaker2-0.14.0.jar | ModTweaker 2 | MIT License |
+| 113 | mods/modularui-1.3.4.jar | ModularUI | GNU Lesser General Public License v3.0 |
+| 114 | mods/modularui2-2.3.91-1.7.10.jar | ModularUI 2 | GNU Lesser General Public License v3.0 |
+| 115 | mods/MouseTweaks-2.5.3-GTNH.jar | Mouse Tweaks | BSD 3-Clause License |
+| 116 | mods/MrCrayfishFurnitureModv3.4.7(1.7.10).jar | MrCrayfish's Furniture Mod | GNU General Public License v3.0 |
+| 117 | mods/MrTJPCore-1.3.7.jar | MrTJPCore | GNU Lesser General Public License v3.0 |
+| 118 | mods/+Mycelium-2.3.jar | Mycelium | GNU Lesser General Public License v2.1 |
+| 119 | mods/naturescompass-1.5.2-GTNH.jar | Nature's Compass | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 |
+| 120 | mods/navigator-1.1.10.jar | Navigator | GNU Lesser General Public License v3.0 |
+| 121 | mods/NEIAddons-1.18.5.jar | NEI Addons | Minecraft Mod Public License 1.0.1 |
+| 122 | mods/NEIIntegration-1.5.3.jar | NEI Integration | GNU Lesser General Public License v3.0 |
+| 123 | mods/netherportalfix-1.4.0.jar | NetherPortalFix | All Rights Reserved (custom permissions) |
+| 124 | mods/NettyPatcher-0.2.jar | Netty-Patcher | GNU General Public License v3.0 |
+| 125 | mods/NotEnoughResources-1.7.10-0.1.0-122.jar | Not Enough Resources | Don't Be a Jerk License |
+| 126 | mods/NotEnoughEnergistics-1.7.44.jar | NotEnoughEnergistics | MIT License |
+| 127 | mods/NotEnoughItems-2.8.144-GTNH.jar | NotEnoughItems | GNU Lesser General Public License v3.0 |
+| 128 | mods/HBM-NTM-.1.0.27_X5835_NTNH.jar | NTM: Space | GNU Lesser General Public License v3.0 |
+| 129 | mods/ntm_vehicles-1.1.1.jar | NTM: Vehicles | MIT License |
+| 130 | mods/ntnhcore-1.3.0.jar | NTNHCore | GNU General Public License v3.0 |
+| 131 | mods/oauth-1.3.4-GTNH.jar | OAuth | GNU General Public License v3.0 |
+| 132 | mods/OpenBlocks-1.12.22-GTNH.jar | OpenBlocks | MIT License |
+| 133 | mods/OpenComputers-1.12.61-GTNH.jar | OpenComputers | MIT License |
+| 134 | mods/OpenFM-1.7.10-0.1.0-45.jar | OpenFM | MIT License |
+| 135 | mods/OpenModsLibs-0.10.14.jar | OpenMods | MIT License |
+| 136 | mods/opensecurity-1.2.2-GTNH.jar | OpenSecurity | MIT License |
+| 137 | mods/Opis-1.4.12-mapless.jar | Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
+| 138 | mods/Pam's Harvest the Nether 1.7.10a.jar | Pam's Harvest the Nether | All Rights Reserved |
+| 139 | mods/Pam's HarvestCraft 1.7.10Lb.jar | Pam's HarvestCraft | All Rights Reserved |
+| 140 | mods/paniclecraft-1.7.10-2.7.2.1.jar | PanicleCraft | Mozilla Public License 2.0 |
+| 141 | mods/PassthroughSigns-1.7.10-1.0.1.B3-universal.jar | Passthrough Signs | All Rights Reserved |
+| 142 | mods/patpat-1.0.2.jar | PatPat NH | GNU Lesser General Public License v3.0 |
+| 143 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
+| 144 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | Custom permissive license |
+| 145 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
+| 146 | mods/prospectingcraft-1.0.0.jar | ProspectingCraft-NTNH | MIT License |
+| 147 | mods/RandomThings-2.7.11.jar | Random Things | MIT License |
+| 148 | mods/rechests-1.0.1.jar | Re: Chests | MIT License |
+| 149 | mods/RTG-1.2.1-GTNH.jar | Realistic Terrain Generation | GNU General Public License v3.0 |
+| 150 | mods/ResourcePackOrganizer  MC-1.7.10  v1.0.2.jar | Resource Pack Organizer | Mozilla Public License 2.0 |
+| 151 | mods/Schematica-1.12.6-GTNH.jar | Schematica | MIT License |
+| 152 | mods/ServerUtilities-2.4.13.jar | ServerUtilities | GNU Lesser General Public License v3.0 |
+| 153 | mods/SignPicture-1.7.10-2.8.0-universal.jar | Sign Picture | GNU Lesser General Public License v3.0; textures and models: CC BY-NC-SA 4.0 |
+| 154 | mods/SlimeVoid-Library-1.7.10.jar | Slimevoid Library | GNU Lesser General Public License v3.0 |
+| 155 | mods/SmartTreeFelling-1.7.10-1.3.0.jar | Smart Tree Felling | MIT License |
+| 156 | mods/SoundFilters-0.8_for_1.7.X.jar | Sound Filters | All Rights Reserved |
+| 157 | mods/SpecialAI-1.2.0.jar | Special AI | GNU General Public License v3.0 |
+| 158 | mods/SpecialMobs-3.7.7.jar | Special Mobs | GNU General Public License v3.0 |
+| 159 | mods/squidnoglitch-mc1.7.10-1.0.0.jar | Squid No Glitch | MIT License |
+| 160 | mods/Stackie-1.7.10-1.6.0.36-universal.jar | Stackie | MIT License |
+| 161 | mods/NoMoreRecipeConflict-0.3(1.7.10).jar | stimmedcow : NoMoreRecipeConflict | Public Domain |
+| 162 | mods/StorageDrawers-2.2.31-GTNH.jar | Storage Drawers | GNU Lesser General Public License v3.0 |
+| 163 | mods/structurecompat-0.7.4.jar | StructureCompat | GNU Affero General Public License v3.0 |
+| 164 | mods/structurelib-1.4.44.jar | StructureLib | MIT License |
+| 165 | mods/SpiceOfLife-2.2.10-carrot.jar | The Spice of Life - Carrot Edition | GNU Lesser General Public License v3.0 |
+| 166 | mods/Tile Entity Breaker 1.2.1.jar | Tile Entity Breaker | MIT License |
+| 167 | mods/TileEntityResetFix-1.0.1-noreq.jar | TileEntity Reset Fix | MIT License |
+| 168 | mods/TConstruct-1.15.10-GTNH.jar | Tinkers' Construct | GNU Lesser General Public License v3.0 |
+| 169 | mods/TooManyDanyOres-1.7.10-b1.0-3-forge-1199.jar | TooManyDanyOres | MIT License |
+| 170 | mods/txloader-1.9.1.jar | TX Loader | GNU Lesser General Public License v3.0 |
+| 171 | mods/underphangables-1.7.10-1.0.1.jar | Underp Hangables | GNU General Public License v3.0 |
+| 172 | mods/UniLib-1.2.1+1.7.10-forge.jar | UniLib | MIT License |
+| 173 | mods/+unimixins-all-1.7.10-0.3.2.jar | UniMixins | The Unlicense |
+| 174 | mods/VendingBlockRevived-v1.2.3.jar | Vending Block Revived | GNU General Public License v2.0 |
+| 175 | mods/vorbisspi-1.0.3-1.jar | VorbisSPI | GNU Lesser General Public License v2.1 |
+| 176 | mods/wdmla-2.8.2.jar | WDMla | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International |
+| 177 | mods/WirelessCraftingTerminal-1.12.16.jar | Wireless Crafting Terminal | GNU General Public License v3.0 |
+| 178 | mods/Xaeros_Minimap_21.10.44_Forge_1.7.10.jar | Xaero's Minimap | All Rights Reserved |
+| 179 | mods/XaerosWorldMap_1.14.1.33_Forge_1.7.10.jar | Xaero's World Map | All Rights Reserved |
+| 180 | mods/YAMCore-0.7.5.jar | YAMCore | GNU General Public License v2.0 |
