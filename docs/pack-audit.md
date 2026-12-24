@@ -141,7 +141,7 @@
 | 138 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
 | 139 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | N/A |
 | 140 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
-| 141 | mods/prospectingcraft-0.1.0-alpha.2-snapshot.jar | ProspectingCraft NTNH | MIT License |
+| 141 | mods/prospectingcraft-1.0.0.jar | ProspectingCraft-NTNH | MIT License |
 | 142 | mods/RandomThings-2.7.11.jar | Random Things | MIT License |
 | 143 | mods/rechests-1.0.1.jar | Re: Chests | MIT License |
 | 144 | mods/RTG-1.2.1-GTNH.jar | Realistic Terrain Generation | GNU General Public License v3.0 |

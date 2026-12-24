@@ -40,7 +40,6 @@ FORGE_ENTRY = "bin/modpack.jar"
 # release archive instead of being resolved from a Packwiz download source.
 RAW_MODS = (
     "mods/immersivevehicleslegacy-14d3478.jar",
-    "mods/prospectingcraft-58b2c2e.jar",
 )
 
 

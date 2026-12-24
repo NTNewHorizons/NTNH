@@ -147,7 +147,7 @@
 | 142 | Ping | dmillerw / Girafi | https://www.curseforge.com/minecraft/mc-mods/ping | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ping/license |
 | 143 | Project Blue | gcewing / GTNH Team | https://github.com/GTNewHorizons/ProjectBlue | N/A | N/A |
 | 144 | ProjectRed | MrTJP | https://github.com/GTNewHorizons/ProjectRed | Redpower Source License 1.3.1 | https://github.com/GTNewHorizons/ProjectRed/blob/master/LICENSE |
-| 145 | ProspectingCraft NTNH | Johann Bernhardt / bluefalconeer1 | https://github.com/NTNewHorizons/ProspectingCraft-NTNH | MIT License | https://github.com/NTNewHorizons/ProspectingCraft-NTNH/blob/main/LICENSE |
+| 145 | ProspectingCraft-NTNH | NTNH Team | https://github.com/NTNewHorizons/ProspectingCraft-NTNH | MIT License | https://github.com/NTNewHorizons/ProspectingCraft-NTNH/blob/main/LICENSE |
 | 146 | Random Things | Lumien231 | https://github.com/GTNewHorizons/Random-Things | MIT License | https://github.com/GTNewHorizons/Random-Things/blob/master/LICENSE |
 | 147 | Re: Chests | Khikki | https://www.curseforge.com/minecraft/mc-mods/rechests | MIT License | https://www.curseforge.com/minecraft/mc-mods/rechests/license |
 | 148 | Realistic Terrain Generation | Team RTG / GTNH Team | https://github.com/GTNewHorizons/Realistic-Terrain-Generation | GNU General Public License v3.0 | https://github.com/GTNewHorizons/Realistic-Terrain-Generation/blob/master/LICENSE |
