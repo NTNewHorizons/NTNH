@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "With casting available through the §3Crucible§r, many gun parts can now be created such as §6Barrels§r and §6Grips§r. An §3Ammo Press§r is used to create the various ammunitions guns use.\n\nA §3Weapon Modification Table§r can be used to install weapon mods, such as §6Silencers§r and §6Scopes§r.\n\nThe §6Bullet Casing Bag§r will retrieve some of the casings when guns are fired. Start with black-powder loads; HE, express and starmetal rounds wear guns faster, starmetal is for the anti-materiel rifle only, and smokeless magnum shot is notably stronger than black-powder magnum.",
+      "desc:8": "With casting available through the §3Crucible§r, many gun parts can now be created such as §6Barrels§r and §6Grips§r. An §3Ammo Press§r is used to create the various ammunitions guns use.\n\nA §3Weapon Modification Table§r can be used to install weapon mods, such as §6Silencers§r and §6Scopes§r.\n\nThe §6Bullet Casing Bag§r will retrieve some of the casings when guns are fired. Start with black-powder loads; starmetal is for the anti-materiel rifle only, and smokeless magnum shot is notably stronger than black-powder magnum.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -60,7 +60,21 @@
   },
   "questIDHigh:4": 0,
   "questIDLow:4": 104,
-  "rewards:9": {},
+  "rewards:9": {
+    "0:10": {
+      "ignoreDisabled:1": 0,
+      "index:3": 0,
+      "rewardID:8": "bq_standard:item",
+      "rewards:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 100,
+          "OreDict:8": "",
+          "id:8": "enhancedlootbags:lootbag"
+        }
+      }
+    }
+  },
   "tasks:9": {
     "0:10": {
       "autoConsume:1": 0,

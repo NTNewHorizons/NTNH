@@ -56,6 +56,51 @@ def parse_time(value):
     return dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
 
 
+MINECRAFT_TOKEN = re.compile(r"(?i)(?:mc)?1\.7\.(?:10|x)")
+# A trailing build number counts too: OpenFM "0.1.0-45" is (0, 1, 0, 45).
+VERSION_NUMBER = re.compile(r"(?<![0-9A-Za-z])[vV]?(\d+(?:\.\d+)+)(?:[-_+](\d+))?(?![0-9A-Za-z])")
+
+
+def version_key(label):
+    """Numeric version of a release label, or None when it has none.
+
+    The Minecraft version (1.7.10) is ignored, so "modularui2-2.4.7-1.7.10" gives
+    (2, 4, 7). Commit-hash snapshots such as "c49b5f4-snapshot" give None.
+    """
+    if not label:
+        return None
+    match = VERSION_NUMBER.search(MINECRAFT_TOKEN.sub(" ", label))
+    if not match:
+        return None
+    parts = [int(part) for part in match.group(1).split(".")]
+    if match.group(2):
+        parts.append(int(match.group(2)))
+    while len(parts) > 1 and parts[-1] == 0:
+        parts.pop()
+    return tuple(parts)
+
+
+def is_newer(candidate_label, candidate_time, current_label, current_time):
+    """Order releases by version number, falling back to publish time.
+
+    Publish time alone is wrong when a project backports a fix to an older line:
+    MrTJPCore 1.3.8 was published after 1.4.1, and the updater downgraded to it.
+    """
+    candidate_key = version_key(candidate_label)
+    current_key = version_key(current_label)
+    if candidate_key and current_key and candidate_key != current_key:
+        return candidate_key > current_key
+    return parse_time(candidate_time) > parse_time(current_time)
+
+
+def newest(entries, label, time):
+    best = None
+    for entry in entries:
+        if best is None or is_newer(label(entry), time(entry), label(best), time(best)):
+            best = entry
+    return best
+
+
 def toml_string(value):
     return json.dumps(value, ensure_ascii=True)
 
@@ -177,6 +222,10 @@ def metafile_rename(source_item, update):
     return proposed
 
 
+def github_time(release):
+    return release.get("published_at") or release.get("created_at")
+
+
 def plan_github(item, api, args):
     current_tag, current_asset, prefix, suffix, regex = github_asset_template(item["url"])
     track = minecraft_track(current_tag) or minecraft_track(current_asset)
@@ -188,7 +237,11 @@ def plan_github(item, api, args):
         return {"status": "manual", "reason": f"GitHub tag {current_tag} was not found"}
     current = releases[current_index]
     eligible = []
-    for release in releases[current_index + 1 :]:
+    for release in releases:
+        if release is current or not is_newer(
+            release["tag_name"], github_time(release), current_tag, github_time(current)
+        ):
+            continue
         if release["prerelease"] and not (args.include_prereleases or current["prerelease"]):
             continue
         asset = matching_github_asset(release, prefix, suffix)
@@ -201,7 +254,9 @@ def plan_github(item, api, args):
             eligible.append((release, asset))
     if not eligible:
         return {"status": "current", "version": current_tag}
-    target_release, target_asset = eligible[-1]
+    target_release, target_asset = newest(
+        eligible, lambda entry: entry[0]["tag_name"], lambda entry: github_time(entry[0])
+    )
     changes = [
         {
             "version": release["tag_name"],
@@ -209,8 +264,11 @@ def plan_github(item, api, args):
             "body": (release.get("body") or "No changelog supplied.").strip(),
         }
         for release, _ in eligible
-        if parse_time(release.get("published_at") or release.get("created_at"))
-        <= parse_time(target_release.get("published_at") or target_release.get("created_at"))
+        if release is target_release
+        or not is_newer(
+            release["tag_name"], github_time(release),
+            target_release["tag_name"], github_time(target_release),
+        )
     ]
     return {
         "status": "update",
@@ -258,13 +316,27 @@ def plan_modrinth(item, api, args):
     current = versions[current_index]
     eligible = [
         version
-        for version in versions[current_index + 1 :]
-        if channel_allows(current["version_type"], version["version_type"], args.include_prereleases)
+        for version in versions
+        if version is not current
+        and is_newer(
+            version["version_number"], version["date_published"],
+            current["version_number"], current["date_published"],
+        )
+        and channel_allows(current["version_type"], version["version_type"], args.include_prereleases)
         and primary_modrinth_file(version)
     ]
     if not eligible:
         return {"status": "current", "version": current["version_number"]}
-    target = eligible[-1]
+    target = newest(eligible, lambda version: version["version_number"], lambda version: version["date_published"])
+    eligible = [
+        version
+        for version in eligible
+        if version is target
+        or not is_newer(
+            version["version_number"], version["date_published"],
+            target["version_number"], target["date_published"],
+        )
+    ]
     file = primary_modrinth_file(target)
     changes = [
         {
@@ -332,10 +404,21 @@ def plan_curseforge(item, api, args):
         )
     ]
     files.sort(key=lambda file: parse_time(file["fileDate"]))
-    eligible = [file for file in files if parse_time(file["fileDate"]) > parse_time(current_file["fileDate"])]
+    eligible = [
+        file
+        for file in files
+        if file["id"] != current_file["id"]
+        and is_newer(file["displayName"], file["fileDate"], current_file["displayName"], current_file["fileDate"])
+    ]
     if not eligible:
         return {"status": "current", "version": current_file["displayName"]}
-    target = eligible[-1]
+    target = newest(eligible, lambda file: file["displayName"], lambda file: file["fileDate"])
+    eligible = [
+        file
+        for file in eligible
+        if file is target
+        or not is_newer(file["displayName"], file["fileDate"], target["displayName"], target["fileDate"])
+    ]
     if not target.get("downloadUrl"):
         return {
             "status": "manual",
@@ -449,39 +532,84 @@ def render_metafile(path, update, sha256):
     return "\n".join(lines) + "\n"
 
 
+PULL_REQUEST_LINE = re.compile(
+    r"^(?P<title>.+?) by @(?P<author>[\w.-]+(?:\[bot\])?) in (?P<url>https://github\.com/\S+/pull/(?P<number>\d+))$"
+)
+NOISE_LINE = re.compile(
+    r"(?i)^(?:\*\*)?full changelog|^automated release build|^no changelog supplied|"
+    r"^(?:changelog|changes|what'?s changed)\s*:?$|^-{3,}$"
+)
+DEPENDENCY_BUMP = re.compile(r"(?i)^(?:bump|update|upgrade)\b.*\b(?:dependenc(?:y|ies)|deps|gradle|buildscript)\b")
+SKIPPED_SECTIONS = ("new contributors",)
+
+
+def changelog_items(body):
+    """Turn release notes into short bullet lines without GitHub boilerplate."""
+    items = []
+    skipping = False
+    body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    for raw in body.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        heading = re.match(r"^#+\s*(.*?)\s*#*$", line)
+        if heading:
+            skipping = heading.group(1).lower().startswith(SKIPPED_SECTIONS)
+            continue
+        if skipping or NOISE_LINE.search(line):
+            continue
+        line = re.sub(r"^(?:[-*+]|\d+\.)\s+", "", line).strip()
+        pull = PULL_REQUEST_LINE.match(line)
+        if pull:
+            if pull["author"].endswith("[bot]"):
+                continue
+            line = f"{pull['title']} ([#{pull['number']}]({pull['url']}))"
+        if line and not DEPENDENCY_BUMP.search(line):
+            items.append(line)
+    return items
+
+
+def changelog_link(update):
+    project = update.get("project")
+    if update["source"] in GITHUB_SOURCES and project:
+        return f"https://github.com/{project}/compare/{update['old_version']}...{update['new_version']}"
+    if update["changes"]:
+        return update["changes"][-1]["url"]
+    return None
+
+
 def write_changelog(path, updates, manual, held):
-    lines = [
-        "# Mod Update Changelog",
-        "",
-        f"Generated {dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}.",
-        "",
-        f"Updated mods: **{len(updates)}**",
-        "",
-    ]
-    for update in updates:
-        name = PurePosixPath(update["metafile"]).stem
-        lines += [
-            f"## {name}: {update['old_version']} -> {update['new_version']}",
-            "",
-        ]
+    generated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    lines = ["# Mod Update Changelog", "", f"{generated} · {len(updates)} mods updated", ""]
+    for update in sorted(updates, key=lambda update: PurePosixPath(update["metafile"]).name.lower()):
+        name = PurePosixPath(update["metafile"]).name.removesuffix(".pw.toml")
+        link = changelog_link(update)
+        title = f"[{name}]({link})" if link else name
+        old_version, new_version = (
+            re.sub(r"\.jar$", "", update[key]) for key in ("old_version", "new_version")
+        )
+        lines += [f"### {title} `{old_version}` → `{new_version}`", ""]
+        items = []
         for release in update["changes"]:
-            lines += [
-                f"### [{release['version']}]({release['url']})",
-                "",
-                release["body"],
-                "",
-            ]
-    if manual:
-        lines += ["## Manual Sources", ""]
-        for item in manual:
-            lines.append(f"- `{item['metafile']}`: {item['reason']}")
+            for item in changelog_items(release["body"]):
+                if item not in items:
+                    items.append(item)
+        if not items:
+            items = ["No release notes."]
+        lines += [f"- {item}" for item in items]
         lines.append("")
     if held:
-        lines += ["## Held Mods", ""]
-        for item in held:
-            lines.append(f"- `{item['metafile']}`: {hold_reason(item)}")
+        lines += ["## Held", ""]
+        lines += [f"- `{PurePosixPath(item['metafile']).name}`: {hold_reason(item)}" for item in held]
         lines.append("")
-    path.write_text("\n".join(lines))
+    if manual:
+        lines += ["## Check manually", ""]
+        reasons = {}
+        for item in manual:
+            reasons.setdefault(item["reason"], []).append(f"`{PurePosixPath(item['metafile']).name}`")
+        lines += [f"- {reason}: {', '.join(names)}" for reason, names in reasons.items()]
+        lines.append("")
+    path.write_text("\n".join(lines), encoding="utf-8")
 
 
 def apply_updates(updates, manual, held, sources, args):

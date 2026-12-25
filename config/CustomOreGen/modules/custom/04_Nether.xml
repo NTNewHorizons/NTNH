@@ -1,6 +1,6 @@
 <!-- =================================================================
      NTNH Custom Ore Generation: Nether Module
-     Vanilla Quartz Generation
+     Vanilla Quartz and Infernal Coal Generation
 
      Parameters copied from CustomOreGen/modules/default/Vanilla.xml
      ("vnlaNetherQuartzStandard", the Vanilla preset) so quartz matches
@@ -22,6 +22,20 @@
 
         <StandardGen name="NetherQuartzVanilla" block="minecraft:quartz_ore:0">
             <Description>Vanilla-style quartz ore generation, scoped to the Nether.</Description>
+            <Setting name="Size" avg=":= 10.667 * oreSize" range=":= 5.33 * oreSize" type="normal" />
+            <Setting name="Frequency" avg=":= 8.667 * oreFreq" range=":= 4.33 * oreFreq" type="normal" scaleTo="base" />
+            <Setting name="Height" avg="59" range="49" type="uniform" scaleTo="base" />
+            <Replaces block="minecraft:netherrack" />
+            <Biome name=".*" />
+        </StandardGen>
+
+    </IfCondition>
+
+    <!-- Et Futurum's Nether (NetherChunkProvider) always generates its own quartz, so only coal is added there. -->
+    <IfCondition condition=':= dimension.id = -1'>
+
+        <StandardGen name="NetherInfernalCoal" block="hbm:tile.ore_nether_coal:0">
+            <Description>Infernal Coal ore generation, same distribution as Nether quartz.</Description>
             <Setting name="Size" avg=":= 10.667 * oreSize" range=":= 5.33 * oreSize" type="normal" />
             <Setting name="Frequency" avg=":= 8.667 * oreFreq" range=":= 4.33 * oreFreq" type="normal" scaleTo="base" />
             <Setting name="Height" avg="59" range="49" type="uniform" scaleTo="base" />
