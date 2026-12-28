@@ -2,6 +2,26 @@
 
 ## What's changed?
 **Added**
+* Photolithography
+	* Advanced chips are now made from wafers in the new Photolithography Machine
+	* The machine needs a FEL beam, and each wafer type needs a different laser crystal
+	* If the beam cuts out mid-exposure, the wafer is scrapped. Yes, the whole wafer
+	* Wafers come out perfect, imprecise or damaged
+	* Sticking to one wafer type lowers the chance of damaged ones, switching types halves that bonus
+	* Damaged wafers can be stripped and reused, shredded or, for most types, downgraded to a simpler one
+	* 528 mode adds more layers and ion implantation in the Cyclotron
+* Logic Chip and High-Density Chip
+* Photolithography Overview in NEI
+* Chip quality for OpenComputers
+	* CPUs, APUs, graphics cards, memory and hard drives take the quality of the worst chip used to make them
+	* Perfect parts perform 25% better
+	* Perfect CPUs, APUs, graphics cards and memory can be overclocked with 2 tantalum capacitors for another 25%, but each one adds 50% to the computer's energy use
+* ME Data Bridge
+	* Stores AE2 items as data on OpenComputers drives. By default, 1 KB holds 64 items of one type
+	* Needs an archiver program running on the computer. The MEArchiver floppy has a simple one, and its README explains how to write a better one
+	* If the data gets lost, the items are frozen, not deleted
+* Auto switching can now be locked in the recipe selector, so the machine only runs the recipe you picked
+* Config options to turn off the electronics features separately or all at once
 * Tinkers' Construct and NTM integration
 	* Make tools out of desh, schrabidium, starmetal and other NTM metals
 	* Tools inherit their materials' traits, including heat and radiation. Yes, your pickaxe can be radioactive.
@@ -54,10 +74,30 @@
 	* Allows machines to push products into nearby inventories, like chests
 * Added lightning shadows with shader packs
 * Added modern Nether
+* Pet ducks
+	* The duck you get from the O button is now an actual pet
+	* Wild ducks can be tamed with seeds, and tamed ones can be bred
+	* Right-click your duck to make it sit or follow you
+	* Crouch right next to it and it hops on your head. Sneak-right-click a block with an empty hand to put it down
+	* Dress it up in a crown, cape, top hat, hazmat suit or steel, desh and schrabidium armor. Shears take the outfit off
+	* If your duck dies, it leaves a feather. Use it in a pedestal ritual to get the same duck back
+	* Quackos keeps the duck's name, owner and outfit, and you can steer it now
+	* Peas turn it back into your duck
+	* The O button has a 1 in 100 chance to give you a goose instead
+* Bedrock Ore Processing diagram in NEI
 
 
 
 **Changed**
+* Bismuth, quantum, gallium arsenide, hafnium and molybdenum chips now need photolithography
+	* Their old Assembly Machine and Precision Assembler recipes are gone, unless photolithography is turned off in the config
+* AE2 and AE2 Fluid Crafting storage components now need photolithography chips
+	* The 16384k ones only take perfect High-Density Chips
+* Tier 2 and 3 OpenComputers microchips now need Logic and Bismuth Chips
+* Crystal circuits now only take perfect Quantum Chips
+* The CMB laser crystal now uses an antimatter cell instead of an anti-schrabidium one
+	* Quantum Chips need this crystal, and the particle accelerator needs Quantum Chips
+* The Soldering Station now shows what it's making, its quality and if another quality is blocking the output
 * You'll need a Smeltery to make your first Blast Furnace
 	* Melt fireclay in the Smeltery and cast it into firebricks. A regular furnace won't do the trick anymore.
 	* Once you've built a Blast Furnace, you can still use it to make more firebricks
@@ -101,6 +141,8 @@
 
 
 **Fixed**
+* Fixed shift-clicking chips into the wrong Soldering Station slots
+* Fixed the FEL not showing an error again after its target is removed
 * Fixed several memory and GPU resource leaks
 * Fixed vertex pulling on AMD graphics cards under Windows
 * Fixed a bunch of Armored Arms issues
