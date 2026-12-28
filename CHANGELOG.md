@@ -99,6 +99,7 @@
 
 
 **Changed**
+* Changed the default day length from 20 to 40 minutes
 * Reworked overworld ore generation
 	* Coal and tin pockets and iron and copper veins now generate in every biome. They are rare, but big
 	* Diamonds now generate in dense vertical pipes in mountains, taigas and savannas
