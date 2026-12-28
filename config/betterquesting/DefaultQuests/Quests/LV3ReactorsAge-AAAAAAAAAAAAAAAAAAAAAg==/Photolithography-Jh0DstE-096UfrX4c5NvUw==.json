@@ -17,7 +17,7 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "Every chip better than a plain §6Microchip§r now has to be drawn onto a wafer with a laser. That is the job of the §3Photolithography Machine§r.\n\nPlace the §6Photolithography Machine Core§r and hold another one to see where the blocks go, or look the layout up in NEI. The machine is 3 wide, 4 tall and 11 long, and it assembles itself once the last block is in place.\n\nIt has no laser of its own. Point an §3FEL§r at the middle of its front side, one block above the ground. The front is the side that faced you when you placed the core. The machine and the FEL need power separately.",
+      "desc:8": "Every chip better than a plain §6Microchip§r now has to be drawn onto a wafer with a laser. That is the job of the §3Photolithography Machine§r.\n\nThe machine is a big multiblock, 3 wide, 4 tall and 11 long. Place the §6Photolithography Machine Core§r and it will show every block that is still missing. The parts list is also in NEI. The casings, sheets, ports, tanks, motors and circuits are all §6custom machine parts§r.\n\nBuild the middle row first. The optics, motors and circuits sit there, and you won\u0027t reach them once the walls are up. The machine assembles itself when the last block is in place, and breaking it gives all the parts back.\n\nIt has no laser of its own. Point an §3FEL§r at the middle of its front side, one block above the ground. The front is the side that faced you when you placed the core. The machine and the FEL need power separately.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
@@ -92,22 +92,76 @@
           "id:8": "hbm:tile.struct_lithograph_core"
         },
         "1:10": {
-          "Count:3": 32,
+          "Count:3": 26,
           "Damage:2": 0,
           "OreDict:8": "",
-          "id:8": "hbm:tile.block_steel"
+          "id:8": "hbm:tile.cm_block"
         },
         "2:10": {
-          "Count:3": 88,
+          "Count:3": 27,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_sheet"
+        },
+        "3:10": {
+          "Count:3": 26,
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "hbm:tile.deco_steel"
         },
-        "3:10": {
-          "Count:3": 11,
+        "4:10": {
+          "Count:3": 21,
           "Damage:2": 0,
           "OreDict:8": "",
           "id:8": "hbm:tile.glass_polarized"
+        },
+        "5:10": {
+          "Count:3": 6,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_port"
+        },
+        "6:10": {
+          "Count:3": 6,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_tank"
+        },
+        "7:10": {
+          "Count:3": 4,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.machine_transformer"
+        },
+        "8:10": {
+          "Count:3": 4,
+          "Damage:2": 2,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_circuit"
+        },
+        "9:10": {
+          "Count:3": 4,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.deco_beryllium"
+        },
+        "10:10": {
+          "Count:3": 3,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.glass_quartz"
+        },
+        "11:10": {
+          "Count:3": 2,
+          "Damage:2": 1,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_engine"
+        },
+        "12:10": {
+          "Count:3": 2,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "hbm:tile.cm_heat"
         }
       },
       "taskID:8": "bq_standard:retrieval"
