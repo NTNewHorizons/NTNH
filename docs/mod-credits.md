@@ -145,7 +145,7 @@
 | 140 | Passthrough Signs | Girafi | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs/license |
 | 141 | PatPat NH | HFstudio / ABKQPO | https://github.com/ABKQPO/PatPatNH | GNU Lesser General Public License v3.0 | https://github.com/ABKQPO/PatPatNH/blob/master/LICENSE.txt |
 | 142 | Ping | dmillerw / Girafi | https://www.curseforge.com/minecraft/mc-mods/ping | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ping/license |
-| 143 | primordium | N/A | N/A | N/A | N/A |
+| 143 | Primordium | NTNH Team | https://github.com/NTNewHorizons/Primordium | MIT License | https://github.com/NTNewHorizons/Primordium/blob/master/LICENSE-template |
 | 144 | Project Blue | gcewing / GTNH Team | https://github.com/GTNewHorizons/ProjectBlue | Custom permissive license | https://github.com/GTNewHorizons/ProjectBlue/blob/master/LICENSE |
 | 145 | ProjectRed | MrTJP | https://github.com/GTNewHorizons/ProjectRed | Redpower Source License 1.3.1 | https://github.com/GTNewHorizons/ProjectRed/blob/master/LICENSE |
 | 146 | ProspectingCraft-NTNH | NTNH Team | https://github.com/NTNewHorizons/ProspectingCraft-NTNH | MIT License | https://github.com/NTNewHorizons/ProspectingCraft-NTNH/blob/main/LICENSE |
