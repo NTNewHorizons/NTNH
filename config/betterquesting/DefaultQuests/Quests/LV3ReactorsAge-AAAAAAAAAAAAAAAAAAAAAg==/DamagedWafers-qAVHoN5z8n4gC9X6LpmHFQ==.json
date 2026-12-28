@@ -17,13 +17,13 @@
         "id:8": "minecraft:stick"
       },
       "countAsQuest:1": 1,
-      "desc:8": "A damaged wafer is not trash yet:\n- Strip it with §bSolvent§r in a §3Chemical Plant§r. You have a 75% chance to get the bare wafer back. This also works for wafers ruined by a lost beam.\n- Downgrade it with §bPhotoresist§r in an §3Assembly Machine§r. It becomes an imprecise finished wafer of a simpler kind, for example bismuth into logic. Logic wafers have nothing below them.\n- Shred it for silicon or gallium arsenide nuggets.\n\nIf you already cut it, the §3Centrifuge§r gets the most out of damaged chips: it also returns the gold and the polymer. A damaged §6Logic Chip§r still fits tier 2 §dOpenComputers§r microchips.",
+      "desc:8": "A damaged wafer can\u0027t become a chip any more, but it is not trash yet:\n- Strip it with §bSolvent§r in a §3Chemical Plant§r. You have a 75% chance to get the bare wafer back. This also works for wafers ruined by a lost beam.\n- Downgrade it with §bPhotoresist§r in an §3Assembly Machine§r. It becomes an imprecise finished wafer of a simpler kind, for example bismuth into logic. Logic wafers have nothing below them.\n- Shred it for silicon or gallium arsenide nuggets.\n\nOnly want perfect chips? You can strip and shred imprecise wafers too. Stripping is the better deal, because you don\u0027t lose the bismuth or osmiridium inside.\n\nIf you already cut the wafer, the §3Shredder§r takes damaged and imprecise crystals. Finished chips go into a §3Centrifuge§r, which gives back a nugget of the material, a gold nugget and the insulator.\n\n§2The centrifuge takes perfect chips as well, so don\u0027t mix them in.",
       "globalShare:1": 0,
       "icon:10": {
         "Count:3": 1,
-        "Damage:2": 31,
+        "Damage:2": 3,
         "OreDict:8": "",
-        "id:8": "hbm:item.circuit_damaged"
+        "id:8": "hbm:item.litho_crystal"
       },
       "isMain:1": 0,
       "isSilent:1": 0,
