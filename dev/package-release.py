@@ -40,7 +40,7 @@ FORGE_ENTRY = "bin/modpack.jar"
 # release archive instead of being resolved from a Packwiz download source.
 RAW_MODS = (
     "mods/immersivevehicleslegacy-14d3478.jar",
-    "mods/Primordium-0.10-wip.jar",
+    "mods/Primordium-0.11-wip.jar",
 )
 
 
