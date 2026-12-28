@@ -37,6 +37,7 @@
         <Veins name="Duna_zinc" block="hbm:tile.ore_zinc:4" inherits="PresetDuna" />
         <Veins name="Duna_Aluminium" block="hbm:tile.ore_aluminium:4" inherits="PresetDuna" />
         <Veins name="Duna_Tungsten" block="hbm:tile.ore_tungsten:4" inherits="PresetDuna" />
+        <Veins name="Duna_Cinnabar" block="hbm:tile.ore_cinnebar:4" inherits="PresetDuna" />
     </IfCondition>
 
     <!-- === Ike (Dimension 17, Host Rock: ike_stone, Ore Meta :8) === -->
@@ -240,6 +241,10 @@
         </Veins>
         <Veins name="Tekto_Plutonium" block="hbm:tile.ore_plutonium:10" inherits="PresetTekto">
             <Setting name="MotherlodeHeight" avg="15" range="5" type="uniform" />
+        </Veins>
+        <Veins name="Tekto_Cinnabar" block="hbm:tile.ore_cinnebar:10" inherits="PresetTekto">
+            <Setting name="MotherlodeFrequency" avg=":= 0.02 * oreFreq" />
+            <Setting name="MotherlodeHeight" avg="28" range="12" type="uniform" />
         </Veins>
         <Veins name="Tekto_Beryllium" block="hbm:tile.ore_beryllium:10" inherits="PresetTekto">
             <Setting name="MotherlodeHeight" avg="55" range="10" type="uniform" />
