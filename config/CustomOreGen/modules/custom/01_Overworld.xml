@@ -1,7 +1,7 @@
 <!-- =================================================================
      NTNH Custom Ore Generation: Overworld Module
      Every biome has its own ores. Coal, iron, copper and tin also turn up
-     everywhere in small pockets, so no start leaves a player without them.
+     everywhere in rare medium pockets and veins, so no start leaves a player without them.
      ================================================================= -->
 <ConfigSection>
 
@@ -15,39 +15,24 @@
         <Replaces block="hbm:tile.stone_gneiss_var:0" />
     </StandardGen>
 
-    <!-- === EVERYWHERE: small pockets of the basics === -->
+    <!-- === EVERYWHERE: rare medium pockets and veins of the basics === -->
     <IfCondition condition=':= dimension.id = 0'>
-        <StandardGen name="CoalPockets" block="minecraft:coal_ore:0">
-            <Setting name="Size" avg=":= 10 * oreSize" />
-            <Setting name="Frequency" avg=":= 1.5 * oreFreq" />
-            <Setting name="Height" avg="42" range="22" type="uniform" />
+        <Cloud name="CoalPockets" block="minecraft:coal_ore:0" inherits="PresetCommonPocket">
             <Biome name=".*" />
-            <ReplacesOre block="stone" />
-        </StandardGen>
+        </Cloud>
 
-        <StandardGen name="IronPockets" block="minecraft:iron_ore:0">
-            <Setting name="Size" avg=":= 7 * oreSize" />
-            <Setting name="Frequency" avg=":= 1.5 * oreFreq" />
-            <Setting name="Height" avg="36" range="24" type="uniform" />
+        <Veins name="IronVeins" block="minecraft:iron_ore:0" inherits="PresetCommonVeins">
             <Biome name=".*" />
-            <ReplacesOre block="stone" />
-        </StandardGen>
+        </Veins>
 
-        <StandardGen name="CopperPockets" block="hbm:tile.ore_copper:0">
-            <Setting name="Size" avg=":= 7 * oreSize" />
-            <Setting name="Frequency" avg=":= 1.5 * oreFreq" />
-            <Setting name="Height" avg="38" range="20" type="uniform" />
+        <Veins name="CopperVeins" block="hbm:tile.ore_copper:0" inherits="PresetCommonVeins">
             <Biome name=".*" />
-            <ReplacesOre block="stone" />
-        </StandardGen>
+        </Veins>
 
-        <StandardGen name="TinPockets" block="ProjRed|Exploration:projectred.exploration.ore:4">
-            <Setting name="Size" avg=":= 6 * oreSize" />
-            <Setting name="Frequency" avg=":= 1.2 * oreFreq" />
-            <Setting name="Height" avg="34" range="18" type="uniform" />
+        <Cloud name="TinPockets" block="ProjRed|Exploration:projectred.exploration.ore:4" inherits="PresetCommonPocket">
+            <Setting name="DistributionFrequency" avg=":= 0.01 * oreFreq" />
             <Biome name=".*" />
-            <ReplacesOre block="stone" />
-        </StandardGen>
+        </Cloud>
     </IfCondition>
 
     <!-- === HILLS / MOUNTAINS: coal, hard-rock ores === -->

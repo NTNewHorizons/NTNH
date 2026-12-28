@@ -36,7 +36,9 @@
 * ProjectRed Exploration
 	* Look for rubies in Extreme Hills and Ice Mountains, peridot in savannas and sapphires in swamps and rivers
 	* Tin generates in Plains, Sunflower Plains and Ice Plains
-* New quests for the Tool Workshop, Smeltery, Tool Forge and firebricks
+* New Tinkers' Construct questline
+	* Covers the Tool Workshop, Smeltery, Tool Forge, firebricks, modifiers, NTM materials and more
+* New quests for photolithography, chip quality, laser crystals, the ME Data Bridge, overclocking and the modular jetpack
 * Java 17+ builds using LWJGL3ify alongside the usual Java 8 builds
 	* Prism Launcher, MultiMC and CurseForge can launch directly on Java 17+
 	* The native and Modrinth builds start on Java 8 and prompt you to pick a Java 17+ runtime
@@ -55,6 +57,8 @@
 	* Parts are craftable now and are survival-usable
 	* Parts can be installed by equipping the jetpack and right clicking with the part
 	* The jetpack's general toggle keybind is still C, and now there's a keybind for switching the jetpack's mode, being F
+	* Wings can carry an LMG, HMG, laser, rockets or bombs
+	* The jetpack HUD can be moved and scaled in the config
 * Updated the Immersive Vehicles to include latest changes
 	* Not even entirely sure what was new there
 	* Lightning and then something else
@@ -85,10 +89,22 @@
 	* Peas turn it back into your duck
 	* The O button has a 1 in 100 chance to give you a goose instead
 * Bedrock Ore Processing diagram in NEI
+* Most turrets can now be placed upside down on ceilings
+* Conveyors now move players and mobs
+	* Sneak to stay in place
+* Recipe options panel in NEI
+* A lot of new building blocks in Chisel
+* Dev Fluid Barrel and Infinite Fluid Barrel Placer for creative mode
 
 
 
 **Changed**
+* Reworked overworld ore generation
+	* Coal and tin pockets and iron and copper veins now generate in every biome. They are rare, but big
+	* Diamonds now generate in dense vertical pipes in mountains, taigas and savannas
+	* Cinnabar no longer generates everywhere. Look for it in mountains, deserts, mesas and mushroom islands, or on Minmus, Duna and Tekto
+	* Birch forests now have copper, zinc and redstone, beaches have titanium, rivers have gold, swamps have iron, and mushroom islands have sulfur and peridot
+	* Random coltan veins in 528 mode are now 3 times rarer
 * Bismuth, quantum, gallium arsenide, hafnium and molybdenum chips now need photolithography
 	* Their old Assembly Machine and Precision Assembler recipes are gone, unless photolithography is turned off in the config
 * AE2 and AE2 Fluid Crafting storage components now need photolithography chips
@@ -113,6 +129,15 @@
 * Optimized fluid rendering and grouped large piles of mob drops into clusters
 * Server chunk pregeneration now adjusts to server tick times and resumes automatically after a restart
 * Updated quest translations and loading screen tips
+* Changed some quest rewards, and removed or merged a few old quests
+* Placing lines of cables and pipes now finds a way around obstacles
+* Lowered some default settings for better performance
+	* Render distance is now 8 instead of 12
+	* Cooling tower particles are off and rebar uses simple rendering
+	* Immersive Vehicles dynamic lights no longer cast shadows, and only 16 can be active at once instead of 48
+* XP now drops as a single orb
+* Nuclear explosions now take up less time per tick, so there should be less lag, but big craters can take longer to finish
+* ServerUtilities backups now freeze the server for much less time
 * The RoR calculation relay now has a concatenate mode
 	* The concatenate mode only does variable substitution, meaning text can be composed from RoR signals
 * The satellite QMAW page now mentions the `getpositiondata` command
@@ -168,6 +193,10 @@
 * Fixed stutter the first time terrain is drawn with shaders
 * Fixed mobs sinking into the floor when stepping under a low ceiling
 * Fixed missing infernal coal in the nether
+* Fixed spent custom fuel sometimes having more fissile material than it started with
+* Fixed the Moxer sometimes voiding the wrong isotope
+* Fixed fluids being duplicated or lost when using NTM fluid containers on tanks from other mods
+* Fixed a crash when using tab completion in chat
 
 
 
