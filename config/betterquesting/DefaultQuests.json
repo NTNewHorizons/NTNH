@@ -52927,7 +52927,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "You don\u0027t need the pit kiln for metal anymore. The §3Charcoal Forge§r melts copper, tin and bronze, and later it will heat metal for the anvil. It gets to 1350 C, a campfire only gets to 730 C.\n\nDig a hole one block deep in stone, pile up at least 7 charcoal in it and light it. The forge does not disappear like the pits do: when the fuel runs out, add more and light it again.\n\nRight-click it to open:\n- the slots with a coal icon are for charcoal\n- the 5 slots above them are for what you want to heat\n- the 4 slots on the right are for empty molds. Small ores, ores and ingots melt right into them, but only when one slot has enough metal for the whole mold\n\nA §6Small Vessel§r melts in the forge too. Take it out and pour it yourself, the same way as before.\n\n§3Bellows§r next to the forge add another 400 C, but burn the fuel faster. They need leather, so come back for them later.",
+          "desc:8": "You don\u0027t need the pit kiln for metal anymore. The §3Charcoal Forge§r melts copper, tin and bronze, and later it will heat metal for the anvil. It gets to 1350 C, a campfire only gets to 730 C.\n\nDig a hole one block deep and line it with stone or cobblestone, the floor too. Dirt can\u0027t take the heat. Pile up at least 7 charcoal in it and light it. The forge does not disappear like the pits do: when the fuel runs out, add more and light it again.\n\nRight-click it to open:\n- the slots with a coal icon are for charcoal\n- the 5 slots above them are for what you want to heat\n- the 4 slots on the right are for empty molds. Small ores, ores and ingots melt right into them, but only when one slot has enough metal for the whole mold\n\nA §6Small Vessel§r melts in the forge too. Take it out and pour it yourself, the same way as before.\n\n§3Bellows§r next to the forge add another 400 C, but burn the fuel faster. They need leather, so come back for them later.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -59493,94 +59493,6 @@
     "591:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 8074853537679558018,
-          "questIDLow:4": -7963164589498473551
-        }
-      },
-      "properties:10": {
-        "betterquesting:10": {
-          "autoClaim:1": 0,
-          "completion_animation:8": "default",
-          "completion_particle:8": "default",
-          "confetti_icon:10": {
-            "Count:3": 0,
-            "Damage:2": 0,
-            "OreDict:8": "",
-            "id:8": "minecraft:stick"
-          },
-          "countAsQuest:1": 1,
-          "desc:8": "Now that you can mine, the mine can kill you. Below Y 60 every block of rock you break has a small chance to bring the ceiling down.\n\nA §6Support Beam§r holds everything up to 4 blocks to the sides, 3 above and 2 below it. It is crafted from logs and a saw. Dirt, sand and cobblestone also slide down when you dig away what holds them.\n\nSteel pickaxes and better don\u0027t cause any of this, so it\u0027s only a problem for now.",
-          "globalShare:1": 0,
-          "icon:10": {
-            "Count:3": 1,
-            "Damage:2": 0,
-            "OreDict:8": "",
-            "id:8": "primordium:support_beam"
-          },
-          "isMain:1": 0,
-          "isSilent:1": 0,
-          "is_final:1": 0,
-          "lockedProgress:1": 0,
-          "name:8": "Cave-ins",
-          "notification_duration:5": -1.0,
-          "notification_effect:3": -1,
-          "notification_fade_in:5": -1.0,
-          "notification_fade_out:5": -1.0,
-          "notification_icon_offset_y:3": -2147483648,
-          "notification_icon_scale:5": -1.0,
-          "notification_pos_x:3": -2147483648,
-          "notification_pos_y:3": -2147483648,
-          "notification_show_icon:8": "default",
-          "notification_style:8": "default",
-          "notification_subtitle:8": "",
-          "notification_subtitle_scale:5": -1.0,
-          "notification_title:8": "",
-          "notification_title_scale:5": -1.0,
-          "particle_count:3": -1,
-          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
-          "poem_music:8": "",
-          "poem_text:8": "betterquesting:texts/end_poem",
-          "questLogic:8": "AND",
-          "repeatTime:3": -1,
-          "repeat_relative:1": 1,
-          "simultaneous:1": 0,
-          "snd_complete:8": "random.levelup",
-          "snd_update:8": "random.levelup",
-          "taskLogic:8": "AND",
-          "visibility:8": "NORMAL"
-        }
-      },
-      "questIDHigh:4": 5775538519904912887,
-      "questIDLow:4": -953912739980421615,
-      "rewards:9": {},
-      "tasks:9": {
-        "0:10": {
-          "index:3": 0,
-          "taskID:8": "bq_standard:checkbox"
-        },
-        "1:10": {
-          "autoConsume:1": 0,
-          "consume:1": 0,
-          "groupDetect:1": 0,
-          "ignoreNBT:1": 1,
-          "index:3": 1,
-          "partialMatch:1": 1,
-          "requireOnlyOneItem:1": 0,
-          "requiredItems:9": {
-            "0:10": {
-              "Count:3": 1,
-              "Damage:2": 0,
-              "OreDict:8": "",
-              "id:8": "primordium:support_beam"
-            }
-          },
-          "taskID:8": "bq_standard:optional_retrieval"
-        }
-      }
-    },
-    "592:10": {
-      "preRequisites:9": {
-        "0:10": {
           "questIDHigh:4": -888930270320571569,
           "questIDLow:4": -8310210583713046166
         }
@@ -59662,7 +59574,7 @@
         }
       }
     },
-    "593:10": {
+    "592:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -59746,7 +59658,7 @@
         }
       }
     },
-    "594:10": {
+    "593:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -572308088633408364,
@@ -59830,7 +59742,7 @@
         }
       }
     },
-    "595:10": {
+    "594:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7954574926455246675,
@@ -59936,7 +59848,7 @@
         }
       }
     },
-    "596:10": {
+    "595:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -60080,7 +59992,7 @@
         }
       }
     },
-    "597:10": {
+    "596:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -60164,7 +60076,7 @@
         }
       }
     },
-    "598:10": {
+    "597:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4607922834847872677,
@@ -60254,7 +60166,7 @@
         }
       }
     },
-    "599:10": {
+    "598:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5042443090973867998,
@@ -60342,7 +60254,7 @@
         }
       }
     },
-    "600:10": {
+    "599:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -60486,7 +60398,7 @@
         }
       }
     },
-    "601:10": {
+    "600:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -60588,7 +60500,7 @@
         }
       }
     },
-    "602:10": {
+    "601:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4289191482994460864,
@@ -60672,7 +60584,7 @@
         }
       }
     },
-    "603:10": {
+    "602:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2956680218970272069,
@@ -60898,7 +60810,7 @@
         }
       }
     },
-    "604:10": {
+    "603:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -60982,7 +60894,7 @@
         }
       }
     },
-    "605:10": {
+    "604:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6403423461322305633,
@@ -61098,7 +61010,7 @@
         }
       }
     },
-    "606:10": {
+    "605:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8074853537679558018,
@@ -61284,7 +61196,7 @@
         }
       }
     },
-    "607:10": {
+    "606:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5371432744959951090,
@@ -61372,7 +61284,7 @@
         }
       }
     },
-    "608:10": {
+    "607:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1977404459837440487,
@@ -61470,7 +61382,7 @@
         }
       }
     },
-    "609:10": {
+    "608:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7110633256642261858,
@@ -61560,7 +61472,7 @@
         }
       }
     },
-    "610:10": {
+    "609:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -61650,7 +61562,7 @@
         }
       }
     },
-    "611:10": {
+    "610:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3637578079703577877,
@@ -61762,7 +61674,7 @@
         }
       }
     },
-    "612:10": {
+    "611:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -61864,7 +61776,7 @@
         }
       }
     },
-    "613:10": {
+    "612:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -61948,7 +61860,7 @@
         }
       }
     },
-    "614:10": {
+    "613:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -62018,7 +61930,7 @@
         }
       }
     },
-    "615:10": {
+    "614:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1597156130510686175,
@@ -62206,7 +62118,7 @@
         }
       }
     },
-    "616:10": {
+    "615:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7759675952233758520,
@@ -62276,7 +62188,7 @@
         }
       }
     },
-    "617:10": {
+    "616:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5414272911860649617,
@@ -62360,7 +62272,7 @@
         }
       }
     },
-    "618:10": {
+    "617:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1137739474903742698,
@@ -62458,7 +62370,7 @@
         }
       }
     },
-    "619:10": {
+    "618:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7859074527344246205,
@@ -62528,7 +62440,7 @@
         }
       }
     },
-    "620:10": {
+    "619:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -62626,7 +62538,7 @@
         }
       }
     },
-    "621:10": {
+    "620:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -62734,7 +62646,7 @@
         }
       }
     },
-    "622:10": {
+    "621:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -62860,7 +62772,7 @@
         }
       }
     },
-    "623:10": {
+    "622:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6467247789862269309,
@@ -62944,7 +62856,7 @@
         }
       }
     },
-    "624:10": {
+    "623:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4793694436581793191,
@@ -63052,7 +62964,7 @@
         }
       }
     },
-    "625:10": {
+    "624:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63122,7 +63034,7 @@
         }
       }
     },
-    "626:10": {
+    "625:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63206,7 +63118,7 @@
         }
       }
     },
-    "627:10": {
+    "626:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63290,7 +63202,7 @@
         }
       }
     },
-    "628:10": {
+    "627:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63390,7 +63302,7 @@
         }
       }
     },
-    "629:10": {
+    "628:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63508,7 +63420,7 @@
         }
       }
     },
-    "630:10": {
+    "629:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8952569304068829753,
@@ -63594,7 +63506,7 @@
         }
       }
     },
-    "631:10": {
+    "630:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 409672666446187249,
@@ -63700,7 +63612,7 @@
         }
       }
     },
-    "632:10": {
+    "631:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -63806,7 +63718,7 @@
         }
       }
     },
-    "633:10": {
+    "632:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4356235348570976913,
@@ -63880,7 +63792,7 @@
         }
       }
     },
-    "634:10": {
+    "633:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -63988,7 +63900,7 @@
         }
       }
     },
-    "635:10": {
+    "634:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6504691810740880273,
@@ -64062,7 +63974,7 @@
         }
       }
     },
-    "636:10": {
+    "635:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -64151,7 +64063,7 @@
         }
       }
     },
-    "637:10": {
+    "636:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -64235,7 +64147,7 @@
         }
       }
     },
-    "638:10": {
+    "637:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1562879166582469695,
@@ -64327,7 +64239,7 @@
         }
       }
     },
-    "639:10": {
+    "638:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1809908221839128987,
@@ -64461,7 +64373,7 @@
         }
       }
     },
-    "640:10": {
+    "639:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7902600621291977162,
@@ -64597,7 +64509,7 @@
         }
       }
     },
-    "641:10": {
+    "640:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -64681,7 +64593,7 @@
         }
       }
     },
-    "642:10": {
+    "641:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1100830882678590018,
@@ -64769,7 +64681,7 @@
         }
       }
     },
-    "643:10": {
+    "642:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7648677138104690753,
@@ -64923,7 +64835,7 @@
         }
       }
     },
-    "644:10": {
+    "643:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1250592840944208741,
@@ -65021,7 +64933,7 @@
         }
       }
     },
-    "645:10": {
+    "644:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7081680688144954182,
@@ -65110,7 +65022,7 @@
         }
       }
     },
-    "646:10": {
+    "645:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4978016939531056740,
@@ -65235,7 +65147,7 @@
         }
       }
     },
-    "647:10": {
+    "646:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5937928490042409527,
@@ -65388,7 +65300,7 @@
         }
       }
     },
-    "648:10": {
+    "647:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8596690386966751954,
@@ -65508,7 +65420,7 @@
         }
       }
     },
-    "649:10": {
+    "648:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6107657297413227965,
@@ -65578,7 +65490,7 @@
         }
       }
     },
-    "650:10": {
+    "649:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1027212781923908880,
@@ -65670,7 +65582,7 @@
         }
       }
     },
-    "651:10": {
+    "650:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -65754,7 +65666,7 @@
         }
       }
     },
-    "652:10": {
+    "651:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2266313491009253076,
@@ -65838,7 +65750,7 @@
         }
       }
     },
-    "653:10": {
+    "652:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6646299504385537269,
@@ -65922,7 +65834,7 @@
         }
       }
     },
-    "654:10": {
+    "653:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1454114878271765610,
@@ -66006,7 +65918,7 @@
         }
       }
     },
-    "655:10": {
+    "654:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4024679454257008463,
@@ -66120,7 +66032,7 @@
         }
       }
     },
-    "656:10": {
+    "655:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6466463926402370883,
@@ -66204,7 +66116,7 @@
         }
       }
     },
-    "657:10": {
+    "656:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -66294,7 +66206,7 @@
         }
       }
     },
-    "658:10": {
+    "657:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -66384,7 +66296,7 @@
         }
       }
     },
-    "659:10": {
+    "658:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4848198512208791425,
@@ -66468,7 +66380,7 @@
         }
       }
     },
-    "660:10": {
+    "659:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -66554,7 +66466,7 @@
         }
       }
     },
-    "661:10": {
+    "660:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8577169131124537851,
@@ -66642,7 +66554,7 @@
         }
       }
     },
-    "662:10": {
+    "661:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -66752,7 +66664,7 @@
         }
       }
     },
-    "663:10": {
+    "662:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3163659380794018993,
@@ -66822,7 +66734,7 @@
         }
       }
     },
-    "664:10": {
+    "663:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6504691810740880273,
@@ -66906,7 +66818,7 @@
         }
       }
     },
-    "665:10": {
+    "664:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7081680688144954182,
@@ -66990,7 +66902,7 @@
         }
       }
     },
-    "666:10": {
+    "665:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -67080,7 +66992,7 @@
         }
       }
     },
-    "667:10": {
+    "666:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -67182,7 +67094,7 @@
         }
       }
     },
-    "668:10": {
+    "667:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -67300,7 +67212,7 @@
         }
       }
     },
-    "669:10": {
+    "668:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3300935411432441238,
@@ -67418,7 +67330,7 @@
         }
       }
     },
-    "670:10": {
+    "669:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1480799430013988952,
@@ -67488,7 +67400,7 @@
         }
       }
     },
-    "671:10": {
+    "670:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2921513330843732185,
@@ -67640,7 +67552,7 @@
         }
       }
     },
-    "672:10": {
+    "671:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -67730,7 +67642,7 @@
         }
       }
     },
-    "673:10": {
+    "672:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -680092926773773418,
@@ -67814,7 +67726,7 @@
         }
       }
     },
-    "674:10": {
+    "673:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8210029682397105281,
@@ -67960,7 +67872,7 @@
         }
       }
     },
-    "675:10": {
+    "674:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -68068,7 +67980,7 @@
         }
       }
     },
-    "676:10": {
+    "675:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6228436931326501001,
@@ -68158,7 +68070,7 @@
         }
       }
     },
-    "677:10": {
+    "676:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -68290,7 +68202,7 @@
         }
       }
     },
-    "678:10": {
+    "677:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1146466773266971367,
@@ -68392,7 +68304,7 @@
         }
       }
     },
-    "679:10": {
+    "678:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3347434590198908605,
@@ -68500,7 +68412,7 @@
         }
       }
     },
-    "680:10": {
+    "679:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -68584,7 +68496,7 @@
         }
       }
     },
-    "681:10": {
+    "680:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -68720,7 +68632,7 @@
         }
       }
     },
-    "682:10": {
+    "681:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -68865,7 +68777,7 @@
         }
       }
     },
-    "683:10": {
+    "682:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8162125792545885492,
@@ -68949,7 +68861,7 @@
         }
       }
     },
-    "684:10": {
+    "683:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -69059,7 +68971,7 @@
         }
       }
     },
-    "685:10": {
+    "684:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1159436809681416789,
@@ -69179,7 +69091,7 @@
         }
       }
     },
-    "686:10": {
+    "685:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -69267,7 +69179,7 @@
         }
       }
     },
-    "687:10": {
+    "686:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -69453,7 +69365,7 @@
         }
       }
     },
-    "688:10": {
+    "687:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -69579,7 +69491,7 @@
         }
       }
     },
-    "689:10": {
+    "688:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -69681,7 +69593,7 @@
         }
       }
     },
-    "690:10": {
+    "689:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7859074527344246205,
@@ -69807,7 +69719,7 @@
         }
       }
     },
-    "691:10": {
+    "690:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4320821330289574011,
@@ -69909,7 +69821,7 @@
         }
       }
     },
-    "692:10": {
+    "691:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6587825540121869126,
@@ -70026,7 +69938,7 @@
         }
       }
     },
-    "693:10": {
+    "692:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4848198512208791425,
@@ -70110,7 +70022,7 @@
         }
       }
     },
-    "694:10": {
+    "693:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6943556945311535928,
@@ -70212,7 +70124,7 @@
         }
       }
     },
-    "695:10": {
+    "694:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6504691810740880273,
@@ -70296,7 +70208,7 @@
         }
       }
     },
-    "696:10": {
+    "695:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4354817471846657111,
@@ -70403,7 +70315,7 @@
         }
       }
     },
-    "697:10": {
+    "696:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -70487,7 +70399,7 @@
         }
       }
     },
-    "698:10": {
+    "697:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3962321330966250483,
@@ -70599,7 +70511,7 @@
         }
       }
     },
-    "699:10": {
+    "698:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1206229632949400496,
@@ -70724,7 +70636,7 @@
         }
       }
     },
-    "700:10": {
+    "699:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -70808,7 +70720,7 @@
         }
       }
     },
-    "701:10": {
+    "700:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5666426435339225118,
@@ -70898,7 +70810,7 @@
         }
       }
     },
-    "702:10": {
+    "701:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -70988,7 +70900,7 @@
         }
       }
     },
-    "703:10": {
+    "702:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -71076,7 +70988,7 @@
         }
       }
     },
-    "704:10": {
+    "703:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4978326806692802365,
@@ -71160,7 +71072,7 @@
         }
       }
     },
-    "705:10": {
+    "704:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -71244,7 +71156,7 @@
         }
       }
     },
-    "706:10": {
+    "705:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6784220399579514915,
@@ -71368,7 +71280,7 @@
         }
       }
     },
-    "707:10": {
+    "706:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6546284112554378894,
@@ -71460,7 +71372,7 @@
         }
       }
     },
-    "708:10": {
+    "707:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6466463926402370883,
@@ -71548,7 +71460,7 @@
         }
       }
     },
-    "709:10": {
+    "708:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -71662,7 +71574,7 @@
         }
       }
     },
-    "710:10": {
+    "709:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3710328466238127381,
@@ -71756,7 +71668,7 @@
         }
       }
     },
-    "711:10": {
+    "710:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -71840,7 +71752,7 @@
         }
       }
     },
-    "712:10": {
+    "711:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7269967256698702332,
@@ -71918,7 +71830,7 @@
         }
       }
     },
-    "713:10": {
+    "712:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -72006,7 +71918,7 @@
         }
       }
     },
-    "714:10": {
+    "713:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6332929714028997918,
@@ -72104,7 +72016,7 @@
         }
       }
     },
-    "715:10": {
+    "714:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2565793389317242141,
@@ -72200,7 +72112,7 @@
         }
       }
     },
-    "716:10": {
+    "715:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5753423036809461689,
@@ -72332,7 +72244,7 @@
         }
       }
     },
-    "717:10": {
+    "716:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -72448,7 +72360,7 @@
         }
       }
     },
-    "718:10": {
+    "717:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -72532,7 +72444,7 @@
         }
       }
     },
-    "719:10": {
+    "718:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -72702,7 +72614,7 @@
         }
       }
     },
-    "720:10": {
+    "719:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7124390086227678128,
@@ -72786,7 +72698,7 @@
         }
       }
     },
-    "721:10": {
+    "720:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 165201183718657813,
@@ -72924,7 +72836,7 @@
         }
       }
     },
-    "722:10": {
+    "721:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7408403791236087342,
@@ -73024,7 +72936,7 @@
         }
       }
     },
-    "723:10": {
+    "722:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -73132,7 +73044,7 @@
         }
       }
     },
-    "724:10": {
+    "723:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6546284112554378894,
@@ -73242,7 +73154,7 @@
         }
       }
     },
-    "725:10": {
+    "724:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4835946095099397745,
@@ -73326,7 +73238,7 @@
         }
       }
     },
-    "726:10": {
+    "725:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -73428,7 +73340,7 @@
         }
       }
     },
-    "727:10": {
+    "726:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4920474714509559557,
@@ -73528,7 +73440,7 @@
         }
       }
     },
-    "728:10": {
+    "727:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5021609194468981133,
@@ -73646,7 +73558,7 @@
         }
       }
     },
-    "729:10": {
+    "728:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4848198512208791425,
@@ -73730,7 +73642,7 @@
         }
       }
     },
-    "730:10": {
+    "729:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2966349620086983069,
@@ -73878,7 +73790,7 @@
         }
       }
     },
-    "731:10": {
+    "730:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2980932894283183447,
@@ -73984,7 +73896,7 @@
         }
       }
     },
-    "732:10": {
+    "731:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6291481075129508931,
@@ -74109,7 +74021,7 @@
         }
       }
     },
-    "733:10": {
+    "732:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -74193,7 +74105,7 @@
         }
       }
     },
-    "734:10": {
+    "733:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7607277087013076976,
@@ -74306,7 +74218,7 @@
         }
       }
     },
-    "735:10": {
+    "734:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -74390,7 +74302,7 @@
         }
       }
     },
-    "736:10": {
+    "735:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6466463926402370883,
@@ -74474,7 +74386,7 @@
         }
       }
     },
-    "737:10": {
+    "736:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6541277924072011943,
@@ -74574,7 +74486,7 @@
         }
       }
     },
-    "738:10": {
+    "737:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -74666,7 +74578,7 @@
         }
       }
     },
-    "739:10": {
+    "738:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1922987534854173511,
@@ -74736,7 +74648,7 @@
         }
       }
     },
-    "740:10": {
+    "739:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -628520801877274685,
@@ -74820,7 +74732,7 @@
         }
       }
     },
-    "741:10": {
+    "740:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8814956637734549230,
@@ -74904,7 +74816,7 @@
         }
       }
     },
-    "742:10": {
+    "741:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 789312680171004316,
@@ -74988,7 +74900,7 @@
         }
       }
     },
-    "743:10": {
+    "742:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -75090,7 +75002,7 @@
         }
       }
     },
-    "744:10": {
+    "743:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -435226125124604781,
@@ -75178,7 +75090,7 @@
         }
       }
     },
-    "745:10": {
+    "744:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4978016939531056740,
@@ -75285,7 +75197,7 @@
         }
       }
     },
-    "746:10": {
+    "745:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5414272911860649617,
@@ -75387,7 +75299,7 @@
         }
       }
     },
-    "747:10": {
+    "746:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -75531,7 +75443,7 @@
         }
       }
     },
-    "748:10": {
+    "747:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3049837447604715338,
@@ -75601,7 +75513,7 @@
         }
       }
     },
-    "749:10": {
+    "748:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6771452432460498436,
@@ -75721,7 +75633,7 @@
         }
       }
     },
-    "750:10": {
+    "749:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2870886993118644556,
@@ -75819,7 +75731,7 @@
         }
       }
     },
-    "751:10": {
+    "750:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -75911,7 +75823,7 @@
         }
       }
     },
-    "752:10": {
+    "751:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -75995,7 +75907,7 @@
         }
       }
     },
-    "753:10": {
+    "752:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1206229632949400496,
@@ -76103,7 +76015,7 @@
         }
       }
     },
-    "754:10": {
+    "753:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -76288,7 +76200,7 @@
         }
       }
     },
-    "755:10": {
+    "754:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 9135382564129426290,
@@ -76402,7 +76314,7 @@
         }
       }
     },
-    "756:10": {
+    "755:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4835946095099397745,
@@ -76486,7 +76398,7 @@
         }
       }
     },
-    "757:10": {
+    "756:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -76592,7 +76504,7 @@
         }
       }
     },
-    "758:10": {
+    "757:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6945006935922855413,
@@ -76684,7 +76596,7 @@
         }
       }
     },
-    "759:10": {
+    "758:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -76798,7 +76710,7 @@
         }
       }
     },
-    "760:10": {
+    "759:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -76886,7 +76798,7 @@
         }
       }
     },
-    "761:10": {
+    "760:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -77008,7 +76920,7 @@
         }
       }
     },
-    "762:10": {
+    "761:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -77150,7 +77062,7 @@
         }
       }
     },
-    "763:10": {
+    "762:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1482510697200306394,
@@ -77310,7 +77222,7 @@
         }
       }
     },
-    "764:10": {
+    "763:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8210029682397105281,
@@ -77448,7 +77360,7 @@
         }
       }
     },
-    "765:10": {
+    "764:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -77538,7 +77450,7 @@
         }
       }
     },
-    "766:10": {
+    "765:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1597156130510686175,
@@ -77684,7 +77596,7 @@
         }
       }
     },
-    "767:10": {
+    "766:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -77804,7 +77716,7 @@
         }
       }
     },
-    "768:10": {
+    "767:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -77906,7 +77818,7 @@
         }
       }
     },
-    "769:10": {
+    "768:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1000830747582415130,
@@ -78010,7 +77922,7 @@
         }
       }
     },
-    "770:10": {
+    "769:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7629688333458488457,
@@ -78099,7 +78011,7 @@
         }
       }
     },
-    "771:10": {
+    "770:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4832590744995078304,
@@ -78189,7 +78101,7 @@
         }
       }
     },
-    "772:10": {
+    "771:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7853898675283183983,
@@ -78291,7 +78203,7 @@
         }
       }
     },
-    "773:10": {
+    "772:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6522950791734409860,
@@ -78397,7 +78309,7 @@
         }
       }
     },
-    "774:10": {
+    "773:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7517402119794504946,
@@ -78481,7 +78393,7 @@
         }
       }
     },
-    "775:10": {
+    "774:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7859074527344246205,
@@ -78579,7 +78491,7 @@
         }
       }
     },
-    "776:10": {
+    "775:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1044641322075339141,
@@ -78679,7 +78591,7 @@
         }
       }
     },
-    "777:10": {
+    "776:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6107657297413227965,
@@ -78799,7 +78711,7 @@
         }
       }
     },
-    "778:10": {
+    "777:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7902600621291977162,
@@ -78901,7 +78813,7 @@
         }
       }
     },
-    "779:10": {
+    "778:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -459311557983844238,
@@ -79043,7 +78955,7 @@
         }
       }
     },
-    "780:10": {
+    "779:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -79221,7 +79133,7 @@
         }
       }
     },
-    "781:10": {
+    "780:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2306956816106802527,
@@ -79335,7 +79247,7 @@
         }
       }
     },
-    "782:10": {
+    "781:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5957263978157480195,
@@ -79443,7 +79355,7 @@
         }
       }
     },
-    "783:10": {
+    "782:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -79535,7 +79447,7 @@
         }
       }
     },
-    "784:10": {
+    "783:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -79619,7 +79531,7 @@
         }
       }
     },
-    "785:10": {
+    "784:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -79707,7 +79619,7 @@
         }
       }
     },
-    "786:10": {
+    "785:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -79797,7 +79709,7 @@
         }
       }
     },
-    "787:10": {
+    "786:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1930408845920998153,
@@ -79899,7 +79811,7 @@
         }
       }
     },
-    "788:10": {
+    "787:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7471477228283643074,
@@ -79983,7 +79895,7 @@
         }
       }
     },
-    "789:10": {
+    "788:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3478476786110318643,
@@ -80134,7 +80046,7 @@
         }
       }
     },
-    "790:10": {
+    "789:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4821959902488317033,
@@ -80223,7 +80135,7 @@
         }
       }
     },
-    "791:10": {
+    "790:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -80347,7 +80259,7 @@
         }
       }
     },
-    "792:10": {
+    "791:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4848198512208791425,
@@ -80445,7 +80357,7 @@
         }
       }
     },
-    "793:10": {
+    "792:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -80553,7 +80465,7 @@
         }
       }
     },
-    "794:10": {
+    "793:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7629688333458488457,
@@ -80676,7 +80588,7 @@
         }
       }
     },
-    "795:10": {
+    "794:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -80800,7 +80712,7 @@
         }
       }
     },
-    "796:10": {
+    "795:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -80888,7 +80800,7 @@
         }
       }
     },
-    "797:10": {
+    "796:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5480478594726251954,
@@ -80990,7 +80902,7 @@
         }
       }
     },
-    "798:10": {
+    "797:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5067789327936574846,
@@ -81122,7 +81034,7 @@
         }
       }
     },
-    "799:10": {
+    "798:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -81224,7 +81136,7 @@
         }
       }
     },
-    "800:10": {
+    "799:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8243349716852164300,
@@ -81328,7 +81240,7 @@
         }
       }
     },
-    "801:10": {
+    "800:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2980932894283183447,
@@ -81434,7 +81346,7 @@
         }
       }
     },
-    "802:10": {
+    "801:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -81518,7 +81430,7 @@
         }
       }
     },
-    "803:10": {
+    "802:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7623698422531862605,
@@ -81697,7 +81609,7 @@
         }
       }
     },
-    "804:10": {
+    "803:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2454242965352891519,
@@ -81823,7 +81735,7 @@
         }
       }
     },
-    "805:10": {
+    "804:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -81925,7 +81837,7 @@
         }
       }
     },
-    "806:10": {
+    "805:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -82023,7 +81935,7 @@
         }
       }
     },
-    "807:10": {
+    "806:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2966349620086983069,
@@ -82143,7 +82055,7 @@
         }
       }
     },
-    "808:10": {
+    "807:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1247131825417861085,
@@ -82365,7 +82277,7 @@
         }
       }
     },
-    "809:10": {
+    "808:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4844227977968821050,
@@ -82467,7 +82379,7 @@
         }
       }
     },
-    "810:10": {
+    "809:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -82565,7 +82477,7 @@
         }
       }
     },
-    "811:10": {
+    "810:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -82659,7 +82571,7 @@
         }
       }
     },
-    "812:10": {
+    "811:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1689097962315685080,
@@ -82749,7 +82661,7 @@
         }
       }
     },
-    "813:10": {
+    "812:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6522950791734409860,
@@ -82855,7 +82767,7 @@
         }
       }
     },
-    "814:10": {
+    "813:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -82971,7 +82883,7 @@
         }
       }
     },
-    "815:10": {
+    "814:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -680092926773773418,
@@ -83055,7 +82967,7 @@
         }
       }
     },
-    "816:10": {
+    "815:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4356235348570976913,
@@ -83125,7 +83037,7 @@
         }
       }
     },
-    "817:10": {
+    "816:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4920474714509559557,
@@ -83213,7 +83125,7 @@
         }
       }
     },
-    "818:10": {
+    "817:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5042443090973867998,
@@ -83313,7 +83225,7 @@
         }
       }
     },
-    "819:10": {
+    "818:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7759675952233758520,
@@ -83452,7 +83364,7 @@
         }
       }
     },
-    "820:10": {
+    "819:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3958845447658157693,
@@ -83555,7 +83467,7 @@
         }
       }
     },
-    "821:10": {
+    "820:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6504691810740880273,
@@ -83657,7 +83569,7 @@
         }
       }
     },
-    "822:10": {
+    "821:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1809908221839128987,
@@ -83769,7 +83681,7 @@
         }
       }
     },
-    "823:10": {
+    "822:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8185187397359552077,
@@ -83867,7 +83779,7 @@
         }
       }
     },
-    "824:10": {
+    "823:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -83951,7 +83863,7 @@
         }
       }
     },
-    "825:10": {
+    "824:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -84037,7 +83949,7 @@
         }
       }
     },
-    "826:10": {
+    "825:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -84121,7 +84033,7 @@
         }
       }
     },
-    "827:10": {
+    "826:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4978016939531056740,
@@ -84229,7 +84141,7 @@
         }
       }
     },
-    "828:10": {
+    "827:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8798994759352712537,
@@ -84340,7 +84252,7 @@
         }
       }
     },
-    "829:10": {
+    "828:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6222004806918030376,
@@ -84428,7 +84340,7 @@
         }
       }
     },
-    "830:10": {
+    "829:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -84552,7 +84464,7 @@
         }
       }
     },
-    "831:10": {
+    "830:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -84680,7 +84592,7 @@
         }
       }
     },
-    "832:10": {
+    "831:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6943556945311535928,
@@ -84806,7 +84718,7 @@
         }
       }
     },
-    "833:10": {
+    "832:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -84989,7 +84901,7 @@
         }
       }
     },
-    "834:10": {
+    "833:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -85109,7 +85021,7 @@
         }
       }
     },
-    "835:10": {
+    "834:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -85246,7 +85158,7 @@
         }
       }
     },
-    "836:10": {
+    "835:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5989374342053678858,
@@ -85330,7 +85242,7 @@
         }
       }
     },
-    "837:10": {
+    "836:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2385743191731216584,
@@ -85414,7 +85326,7 @@
         }
       }
     },
-    "838:10": {
+    "837:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6466463926402370883,
@@ -85498,7 +85410,7 @@
         }
       }
     },
-    "839:10": {
+    "838:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -85594,7 +85506,7 @@
         }
       }
     },
-    "840:10": {
+    "839:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1142299974232917545,
@@ -85678,7 +85590,7 @@
         }
       }
     },
-    "841:10": {
+    "840:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7533526259676852721,
@@ -85762,7 +85674,7 @@
         }
       }
     },
-    "842:10": {
+    "841:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6522950791734409860,
@@ -85850,7 +85762,7 @@
         }
       }
     },
-    "843:10": {
+    "842:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3862147968578074343,
@@ -85938,7 +85850,7 @@
         }
       }
     },
-    "844:10": {
+    "843:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -86022,7 +85934,7 @@
         }
       }
     },
-    "845:10": {
+    "844:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2842851005158671166,
@@ -86106,7 +86018,7 @@
         }
       }
     },
-    "846:10": {
+    "845:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6663568669699783320,
@@ -86208,7 +86120,7 @@
         }
       }
     },
-    "847:10": {
+    "846:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -86324,7 +86236,7 @@
         }
       }
     },
-    "848:10": {
+    "847:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2029298397552947381,
@@ -86412,7 +86324,7 @@
         }
       }
     },
-    "849:10": {
+    "848:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1137739474903742698,
@@ -86496,7 +86408,7 @@
         }
       }
     },
-    "850:10": {
+    "849:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -86616,7 +86528,7 @@
         }
       }
     },
-    "851:10": {
+    "850:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8728878524116324073,
@@ -86726,7 +86638,7 @@
         }
       }
     },
-    "852:10": {
+    "851:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4323201697992913312,
@@ -86810,7 +86722,7 @@
         }
       }
     },
-    "853:10": {
+    "852:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8986849317647399582,
@@ -86912,7 +86824,7 @@
         }
       }
     },
-    "854:10": {
+    "853:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -87028,7 +86940,7 @@
         }
       }
     },
-    "855:10": {
+    "854:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8036000502216148548,
@@ -87098,7 +87010,7 @@
         }
       }
     },
-    "856:10": {
+    "855:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -87182,7 +87094,7 @@
         }
       }
     },
-    "857:10": {
+    "856:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6019261448661808939,
@@ -87266,7 +87178,7 @@
         }
       }
     },
-    "858:10": {
+    "857:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4822610149369232889,
@@ -87350,7 +87262,7 @@
         }
       }
     },
-    "859:10": {
+    "858:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8986632531639880419,
@@ -87438,7 +87350,7 @@
         }
       }
     },
-    "860:10": {
+    "859:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -87548,7 +87460,7 @@
         }
       }
     },
-    "861:10": {
+    "860:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -9057858770117904985,
@@ -87632,7 +87544,7 @@
         }
       }
     },
-    "862:10": {
+    "861:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -87726,7 +87638,7 @@
         }
       }
     },
-    "863:10": {
+    "862:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -87800,7 +87712,7 @@
         }
       }
     },
-    "864:10": {
+    "863:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1339498245599674666,
@@ -87928,7 +87840,7 @@
         }
       }
     },
-    "865:10": {
+    "864:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5710383793196056753,
@@ -88023,7 +87935,7 @@
         }
       }
     },
-    "866:10": {
+    "865:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8577169131124537851,
@@ -88119,7 +88031,7 @@
         }
       }
     },
-    "867:10": {
+    "866:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -88217,7 +88129,7 @@
         }
       }
     },
-    "868:10": {
+    "867:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1922987534854173511,
@@ -88287,7 +88199,7 @@
         }
       }
     },
-    "869:10": {
+    "868:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -88371,7 +88283,7 @@
         }
       }
     },
-    "870:10": {
+    "869:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -88495,7 +88407,7 @@
         }
       }
     },
-    "871:10": {
+    "870:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -88583,7 +88495,7 @@
         }
       }
     },
-    "872:10": {
+    "871:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -88671,7 +88583,7 @@
         }
       }
     },
-    "873:10": {
+    "872:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -88783,7 +88695,7 @@
         }
       }
     },
-    "874:10": {
+    "873:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7029195880203994751,
@@ -88867,7 +88779,7 @@
         }
       }
     },
-    "875:10": {
+    "874:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1296840899460707062,
@@ -88969,7 +88881,7 @@
         }
       }
     },
-    "876:10": {
+    "875:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6222004806918030376,
@@ -89053,7 +88965,7 @@
         }
       }
     },
-    "877:10": {
+    "876:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1949711717405472886,
@@ -89155,7 +89067,7 @@
         }
       }
     },
-    "878:10": {
+    "877:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1733169742553988360,
@@ -89262,7 +89174,7 @@
         }
       }
     },
-    "879:10": {
+    "878:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7759675952233758520,
@@ -89346,7 +89258,7 @@
         }
       }
     },
-    "880:10": {
+    "879:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4356235348570976913,
@@ -89541,7 +89453,7 @@
         }
       }
     },
-    "881:10": {
+    "880:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1013587336620610175,
@@ -89648,7 +89560,7 @@
         }
       }
     },
-    "882:10": {
+    "881:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7501432138583648654,
@@ -89756,7 +89668,7 @@
         }
       }
     },
-    "883:10": {
+    "882:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8074853537679558018,
@@ -89840,7 +89752,7 @@
         }
       }
     },
-    "884:10": {
+    "883:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4409850503871914298,
@@ -89948,7 +89860,7 @@
         }
       }
     },
-    "885:10": {
+    "884:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -90038,7 +89950,7 @@
         }
       }
     },
-    "886:10": {
+    "885:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -90122,7 +90034,7 @@
         }
       }
     },
-    "887:10": {
+    "886:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -90230,7 +90142,7 @@
         }
       }
     },
-    "888:10": {
+    "887:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -9085226357160449429,
@@ -90319,7 +90231,7 @@
         }
       }
     },
-    "889:10": {
+    "888:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -90446,7 +90358,7 @@
         }
       }
     },
-    "890:10": {
+    "889:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -90572,7 +90484,7 @@
         }
       }
     },
-    "891:10": {
+    "890:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3710328466238127381,
@@ -90740,7 +90652,7 @@
         }
       }
     },
-    "892:10": {
+    "891:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7623698422531862605,
@@ -90840,7 +90752,7 @@
         }
       }
     },
-    "893:10": {
+    "892:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -628520801877274685,
@@ -90924,7 +90836,7 @@
         }
       }
     },
-    "894:10": {
+    "893:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -91106,7 +91018,7 @@
         }
       }
     },
-    "895:10": {
+    "894:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8230734542605238237,
@@ -91208,7 +91120,7 @@
         }
       }
     },
-    "896:10": {
+    "895:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4920474714509559557,
@@ -91304,7 +91216,7 @@
         }
       }
     },
-    "897:10": {
+    "896:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2005054634318282625,
@@ -91410,7 +91322,7 @@
         }
       }
     },
-    "898:10": {
+    "897:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4323201697992913312,
@@ -91498,7 +91410,7 @@
         }
       }
     },
-    "899:10": {
+    "898:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3726345668281548031,
@@ -91596,7 +91508,7 @@
         }
       }
     },
-    "900:10": {
+    "899:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1253085718964516817,
@@ -91680,7 +91592,7 @@
         }
       }
     },
-    "901:10": {
+    "900:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -91764,7 +91676,7 @@
         }
       }
     },
-    "902:10": {
+    "901:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2171037489483201764,
@@ -91834,7 +91746,7 @@
         }
       }
     },
-    "903:10": {
+    "902:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -91938,7 +91850,7 @@
         }
       }
     },
-    "904:10": {
+    "903:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3818632394583945445,
@@ -92042,7 +91954,7 @@
         }
       }
     },
-    "905:10": {
+    "904:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2245296404590816877,
@@ -92156,7 +92068,7 @@
         }
       }
     },
-    "906:10": {
+    "905:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7790681663354027687,
@@ -92370,7 +92282,7 @@
         }
       }
     },
-    "907:10": {
+    "906:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7623698422531862605,
@@ -92553,7 +92465,7 @@
         }
       }
     },
-    "908:10": {
+    "907:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5136387555530598324,
@@ -92637,7 +92549,7 @@
         }
       }
     },
-    "909:10": {
+    "908:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -92725,7 +92637,7 @@
         }
       }
     },
-    "910:10": {
+    "909:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7029195880203994751,
@@ -92827,7 +92739,7 @@
         }
       }
     },
-    "911:10": {
+    "910:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 280117383498890613,
@@ -92846,7 +92758,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "No pickaxe, no ore? Rivers have you covered. Right-click gravel or sand with a §6Pan§r, then hold right-click on water. One load is good for 4 washes and gives small ores of copper, tin and a few other metals.\n\nAlso look at your feet while you walk: small ores on the ground mean that there is a rich vein below. Remember that place.\n\n4 §6Small Copper Ore§r make one ingot.",
+          "desc:8": "No pickaxe, no ore? Rivers have you covered. Right-click gravel or sand with a §6Pan§r, then hold right-click on water. One load is good for 4 washes and gives small ores of copper, tin and a few other metals.\n\nAlso look at your feet while you walk: small ores on the ground mean that there is a rich vein below. It is deep, usually 30 to 50 blocks straight down, so remember that place until you have a pickaxe.\n\n4 §6Small Copper Ore§r make one ingot.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -92917,7 +92829,7 @@
         }
       }
     },
-    "912:10": {
+    "911:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -93001,7 +92913,7 @@
         }
       }
     },
-    "913:10": {
+    "912:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6504268382655527520,
@@ -93085,7 +92997,7 @@
         }
       }
     },
-    "914:10": {
+    "913:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -93179,7 +93091,7 @@
         }
       }
     },
-    "915:10": {
+    "914:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8596690386966751954,
@@ -93287,7 +93199,7 @@
         }
       }
     },
-    "916:10": {
+    "915:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6273216181797536169,
@@ -93473,7 +93385,7 @@
         }
       }
     },
-    "917:10": {
+    "916:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2230394018560756069,
@@ -93575,7 +93487,7 @@
         }
       }
     },
-    "918:10": {
+    "917:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8456688258166377270,
@@ -93659,7 +93571,7 @@
         }
       }
     },
-    "919:10": {
+    "918:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7340101258682910999,
@@ -93729,7 +93641,7 @@
         }
       }
     },
-    "920:10": {
+    "919:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5871977961404836297,
@@ -93831,7 +93743,7 @@
         }
       }
     },
-    "921:10": {
+    "920:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -93935,7 +93847,7 @@
         }
       }
     },
-    "922:10": {
+    "921:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1454114878271765610,
@@ -94023,7 +93935,7 @@
         }
       }
     },
-    "923:10": {
+    "922:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6787868727436752418,
@@ -94129,7 +94041,7 @@
         }
       }
     },
-    "924:10": {
+    "923:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7533526259676852721,
@@ -94213,7 +94125,7 @@
         }
       }
     },
-    "925:10": {
+    "924:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6546284112554378894,
@@ -94311,7 +94223,7 @@
         }
       }
     },
-    "926:10": {
+    "925:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 687731528747535133,
@@ -94395,7 +94307,7 @@
         }
       }
     },
-    "927:10": {
+    "926:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -94519,7 +94431,7 @@
         }
       }
     },
-    "928:10": {
+    "927:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -94589,7 +94501,7 @@
         }
       }
     },
-    "929:10": {
+    "928:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7841021219636091744,
@@ -94678,7 +94590,7 @@
         }
       }
     },
-    "930:10": {
+    "929:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -94767,7 +94679,7 @@
         }
       }
     },
-    "931:10": {
+    "930:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -94869,7 +94781,7 @@
         }
       }
     },
-    "932:10": {
+    "931:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -94957,7 +94869,7 @@
         }
       }
     },
-    "933:10": {
+    "932:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -95047,7 +94959,7 @@
         }
       }
     },
-    "934:10": {
+    "933:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3347434590198908605,
@@ -95155,7 +95067,7 @@
         }
       }
     },
-    "935:10": {
+    "934:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4706895528217954200,
@@ -95251,7 +95163,7 @@
         }
       }
     },
-    "936:10": {
+    "935:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8185187397359552077,
@@ -95335,7 +95247,7 @@
         }
       }
     },
-    "937:10": {
+    "936:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -95419,7 +95331,7 @@
         }
       }
     },
-    "938:10": {
+    "937:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1285650114769931561,
@@ -95503,7 +95415,7 @@
         }
       }
     },
-    "939:10": {
+    "938:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -95591,7 +95503,7 @@
         }
       }
     },
-    "940:10": {
+    "939:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8986632531639880419,
@@ -95679,7 +95591,7 @@
         }
       }
     },
-    "941:10": {
+    "940:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4631287548178222526,
@@ -95763,7 +95675,7 @@
         }
       }
     },
-    "942:10": {
+    "941:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -95872,7 +95784,7 @@
         }
       }
     },
-    "943:10": {
+    "942:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -96249,7 +96161,7 @@
         }
       }
     },
-    "944:10": {
+    "943:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4978016939531056740,
@@ -96339,7 +96251,7 @@
         }
       }
     },
-    "945:10": {
+    "944:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7275503112583856267,
@@ -96427,7 +96339,7 @@
         }
       }
     },
-    "946:10": {
+    "945:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4212181034253857693,
@@ -96553,7 +96465,7 @@
         }
       }
     },
-    "947:10": {
+    "946:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8645281072263351006,
@@ -96657,7 +96569,7 @@
         }
       }
     },
-    "948:10": {
+    "947:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -96741,7 +96653,7 @@
         }
       }
     },
-    "949:10": {
+    "948:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -96829,7 +96741,7 @@
         }
       }
     },
-    "950:10": {
+    "949:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7902600621291977162,
@@ -96918,7 +96830,7 @@
         }
       }
     },
-    "951:10": {
+    "950:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97020,7 +96932,7 @@
         }
       }
     },
-    "952:10": {
+    "951:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97128,7 +97040,7 @@
         }
       }
     },
-    "953:10": {
+    "952:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97217,7 +97129,7 @@
         }
       }
     },
-    "954:10": {
+    "953:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8952569304068829753,
@@ -97301,7 +97213,7 @@
         }
       }
     },
-    "955:10": {
+    "954:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2549337488949951986,
@@ -97371,7 +97283,7 @@
         }
       }
     },
-    "956:10": {
+    "955:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97459,7 +97371,7 @@
         }
       }
     },
-    "957:10": {
+    "956:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97543,7 +97455,7 @@
         }
       }
     },
-    "958:10": {
+    "957:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -97631,7 +97543,7 @@
         }
       }
     },
-    "959:10": {
+    "958:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6966843995726461496,
@@ -97715,7 +97627,7 @@
         }
       }
     },
-    "960:10": {
+    "959:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3216936886722971351,
@@ -97811,7 +97723,7 @@
         }
       }
     },
-    "961:10": {
+    "960:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -210966866053216921,
@@ -97895,7 +97807,7 @@
         }
       }
     },
-    "962:10": {
+    "961:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5871977961404836297,
@@ -97979,7 +97891,7 @@
         }
       }
     },
-    "963:10": {
+    "962:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -98067,7 +97979,7 @@
         }
       }
     },
-    "964:10": {
+    "963:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7606679157914027127,
@@ -98151,7 +98063,7 @@
         }
       }
     },
-    "965:10": {
+    "964:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6403423461322305633,
@@ -98246,7 +98158,7 @@
         }
       }
     },
-    "966:10": {
+    "965:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 4024679454257008463,
@@ -98330,7 +98242,7 @@
         }
       }
     },
-    "967:10": {
+    "966:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -98418,7 +98330,7 @@
         }
       }
     },
-    "968:10": {
+    "967:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -98502,7 +98414,7 @@
         }
       }
     },
-    "969:10": {
+    "968:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3300935411432441238,
@@ -98596,7 +98508,7 @@
         }
       }
     },
-    "970:10": {
+    "969:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -98698,7 +98610,7 @@
         }
       }
     },
-    "971:10": {
+    "970:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -98824,7 +98736,7 @@
         }
       }
     },
-    "972:10": {
+    "971:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 617070013922166627,
@@ -98912,7 +98824,7 @@
         }
       }
     },
-    "973:10": {
+    "972:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -349997764306918159,
@@ -99038,7 +98950,7 @@
         }
       }
     },
-    "974:10": {
+    "973:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 754276164754367294,
@@ -99128,7 +99040,7 @@
         }
       }
     },
-    "975:10": {
+    "974:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8968939762743708559,
@@ -99280,7 +99192,7 @@
         }
       }
     },
-    "976:10": {
+    "975:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4323201697992913312,
@@ -99364,7 +99276,7 @@
         }
       }
     },
-    "977:10": {
+    "976:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3932849537190903247,
@@ -99458,7 +99370,7 @@
         }
       }
     },
-    "978:10": {
+    "977:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3923678375914455644,
@@ -99560,7 +99472,7 @@
         }
       }
     },
-    "979:10": {
+    "978:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4633657087608009019,
@@ -99644,7 +99556,7 @@
         }
       }
     },
-    "980:10": {
+    "979:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -99750,7 +99662,7 @@
         }
       }
     },
-    "981:10": {
+    "980:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 3300935411432441238,
@@ -99838,7 +99750,7 @@
         }
       }
     },
-    "982:10": {
+    "981:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1296840899460707062,
@@ -99922,7 +99834,7 @@
         }
       }
     },
-    "983:10": {
+    "982:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5753423036809461689,
@@ -100024,7 +99936,7 @@
         }
       }
     },
-    "984:10": {
+    "983:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -13678292057017264,
@@ -100108,7 +100020,7 @@
         }
       }
     },
-    "985:10": {
+    "984:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -100229,7 +100141,7 @@
         }
       }
     },
-    "986:10": {
+    "985:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 654278939527758023,
@@ -100299,7 +100211,7 @@
         }
       }
     },
-    "987:10": {
+    "986:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2607096665474053437,
@@ -100405,7 +100317,7 @@
         }
       }
     },
-    "988:10": {
+    "987:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2451141085209015770,
@@ -100513,7 +100425,7 @@
         }
       }
     },
-    "989:10": {
+    "988:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7029195880203994751,
@@ -100620,7 +100532,7 @@
         }
       }
     },
-    "990:10": {
+    "989:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7902600621291977162,
@@ -100709,7 +100621,7 @@
         }
       }
     },
-    "991:10": {
+    "990:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1177126603571575366,
@@ -100827,7 +100739,7 @@
         }
       }
     },
-    "992:10": {
+    "991:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -100931,7 +100843,7 @@
         }
       }
     },
-    "993:10": {
+    "992:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7018651477296855465,
@@ -101015,7 +100927,7 @@
         }
       }
     },
-    "994:10": {
+    "993:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5394858915794892304,
@@ -101104,7 +101016,7 @@
         }
       }
     },
-    "995:10": {
+    "994:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6784220399579514915,
@@ -101200,7 +101112,7 @@
         }
       }
     },
-    "996:10": {
+    "995:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1809908221839128987,
@@ -101289,7 +101201,7 @@
         }
       }
     },
-    "997:10": {
+    "996:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -101389,7 +101301,7 @@
         }
       }
     },
-    "998:10": {
+    "997:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 8210029682397105281,
@@ -101473,7 +101385,7 @@
         }
       }
     },
-    "999:10": {
+    "998:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6432556703531286608,
@@ -101557,7 +101469,7 @@
         }
       }
     },
-    "1000:10": {
+    "999:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5067789327936574846,
@@ -101665,7 +101577,7 @@
         }
       }
     },
-    "1001:10": {
+    "1000:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4086515413551488868,
@@ -101773,7 +101685,7 @@
         }
       }
     },
-    "1002:10": {
+    "1001:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -101857,7 +101769,7 @@
         }
       }
     },
-    "1003:10": {
+    "1002:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7340101258682910999,
@@ -101927,7 +101839,7 @@
         }
       }
     },
-    "1004:10": {
+    "1003:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7841021219636091744,
@@ -102029,7 +101941,7 @@
         }
       }
     },
-    "1005:10": {
+    "1004:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6798552924257080536,
@@ -102131,7 +102043,7 @@
         }
       }
     },
-    "1006:10": {
+    "1005:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -102215,7 +102127,7 @@
         }
       }
     },
-    "1007:10": {
+    "1006:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 7789265426315285506,
@@ -102299,7 +102211,7 @@
         }
       }
     },
-    "1008:10": {
+    "1007:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1206229632949400496,
@@ -102397,7 +102309,7 @@
         }
       }
     },
-    "1009:10": {
+    "1008:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7029195880203994751,
@@ -102481,7 +102393,7 @@
         }
       }
     },
-    "1010:10": {
+    "1009:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -102565,7 +102477,7 @@
         }
       }
     },
-    "1011:10": {
+    "1010:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -6787868727436752418,
@@ -102671,7 +102583,7 @@
         }
       }
     },
-    "1012:10": {
+    "1011:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -102755,7 +102667,7 @@
         }
       }
     },
-    "1013:10": {
+    "1012:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5021609194468981133,
@@ -102879,7 +102791,7 @@
         }
       }
     },
-    "1014:10": {
+    "1013:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4812035679007519365,
@@ -102999,7 +102911,7 @@
         }
       }
     },
-    "1015:10": {
+    "1014:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1276458623384728704,
@@ -103083,7 +102995,7 @@
         }
       }
     },
-    "1016:10": {
+    "1015:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7648677138104690753,
@@ -103213,7 +103125,7 @@
         }
       }
     },
-    "1017:10": {
+    "1016:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -210966866053216921,
@@ -103301,7 +103213,7 @@
         }
       }
     },
-    "1018:10": {
+    "1017:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5414272911860649617,
@@ -103403,7 +103315,7 @@
         }
       }
     },
-    "1019:10": {
+    "1018:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 1482510697200306394,
@@ -103473,7 +103385,7 @@
         }
       }
     },
-    "1020:10": {
+    "1019:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -103561,7 +103473,7 @@
         }
       }
     },
-    "1021:10": {
+    "1020:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -103645,7 +103557,7 @@
         }
       }
     },
-    "1022:10": {
+    "1021:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7531527575189439095,
@@ -103734,7 +103646,7 @@
         }
       }
     },
-    "1023:10": {
+    "1022:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -4323201697992913312,
@@ -103846,7 +103758,7 @@
         }
       }
     },
-    "1024:10": {
+    "1023:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6191132467602672579,
@@ -103942,7 +103854,7 @@
         }
       }
     },
-    "1025:10": {
+    "1024:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -104032,7 +103944,7 @@
         }
       }
     },
-    "1026:10": {
+    "1025:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2005054634318282625,
@@ -104116,7 +104028,7 @@
         }
       }
     },
-    "1027:10": {
+    "1026:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -680092926773773418,
@@ -104206,7 +104118,7 @@
         }
       }
     },
-    "1028:10": {
+    "1027:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -104314,7 +104226,7 @@
         }
       }
     },
-    "1029:10": {
+    "1028:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -5329374405835404860,
@@ -104420,7 +104332,7 @@
         }
       }
     },
-    "1030:10": {
+    "1029:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -104510,7 +104422,7 @@
         }
       }
     },
-    "1031:10": {
+    "1030:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8327253549148190124,
@@ -104618,7 +104530,7 @@
         }
       }
     },
-    "1032:10": {
+    "1031:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -2046269294520939250,
@@ -104688,7 +104600,7 @@
         }
       }
     },
-    "1033:10": {
+    "1032:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -7110633256642261858,
@@ -104772,7 +104684,7 @@
         }
       }
     },
-    "1034:10": {
+    "1033:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -8968939762743708559,
@@ -104867,7 +104779,7 @@
         }
       }
     },
-    "1035:10": {
+    "1034:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -104951,7 +104863,7 @@
         }
       }
     },
-    "1036:10": {
+    "1035:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 9020305243522809957,
@@ -106870,7 +106782,7 @@
         }
       }
     },
-    "1037:10": {
+    "1036:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -628520801877274685,
@@ -106954,7 +106866,7 @@
         }
       }
     },
-    "1038:10": {
+    "1037:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 5871977961404836297,
@@ -107074,7 +106986,7 @@
         }
       }
     },
-    "1039:10": {
+    "1038:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 6432556703531286608,
@@ -107158,7 +107070,7 @@
         }
       }
     },
-    "1040:10": {
+    "1039:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 2245296404590816877,
@@ -107228,7 +107140,7 @@
         }
       }
     },
-    "1041:10": {
+    "1040:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": 0,
@@ -107326,7 +107238,7 @@
         }
       }
     },
-    "1042:10": {
+    "1041:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -493788123841541968,
@@ -107428,7 +107340,7 @@
         }
       }
     },
-    "1043:10": {
+    "1042:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -680092926773773418,
@@ -107530,7 +107442,7 @@
         }
       }
     },
-    "1044:10": {
+    "1043:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -3281386642356247911,
@@ -107632,7 +107544,7 @@
         }
       }
     },
-    "1045:10": {
+    "1044:10": {
       "preRequisites:9": {
         "0:10": {
           "questIDHigh:4": -1276458623384728704,
@@ -116627,14 +116539,6 @@
           "y:3": 624
         },
         "27:10": {
-          "questIDHigh:4": 5775538519904912887,
-          "questIDLow:4": -953912739980421615,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": 492
-        },
-        "28:10": {
           "questIDHigh:4": 5871977961404836297,
           "questIDLow:4": -9138800926654110501,
           "sizeX:3": 48,
@@ -116642,7 +116546,7 @@
           "x:3": -24,
           "y:3": 696
         },
-        "29:10": {
+        "28:10": {
           "questIDHigh:4": 6107657297413227965,
           "questIDLow:4": -5024519252989972104,
           "sizeX:3": 48,
@@ -116650,7 +116554,7 @@
           "x:3": 48,
           "y:3": 480
         },
-        "30:10": {
+        "29:10": {
           "questIDHigh:4": 7340101258682910999,
           "questIDLow:4": -7010980744998178033,
           "sizeX:3": 24,
@@ -116658,7 +116562,7 @@
           "x:3": -60,
           "y:3": 60
         },
-        "31:10": {
+        "30:10": {
           "questIDHigh:4": 7393826177143426704,
           "questIDLow:4": -5800711279727378144,
           "sizeX:3": 24,
@@ -116666,7 +116570,7 @@
           "x:3": -60,
           "y:3": 192
         },
-        "32:10": {
+        "31:10": {
           "questIDHigh:4": 7417650169475686076,
           "questIDLow:4": -3601884100049873186,
           "sizeX:3": 48,
@@ -116674,7 +116578,7 @@
           "x:3": -96,
           "y:3": 1128
         },
-        "33:10": {
+        "32:10": {
           "questIDHigh:4": -13678292057017264,
           "questIDLow:4": 7920579975592221560,
           "sizeX:3": 48,
@@ -116682,7 +116586,7 @@
           "x:3": -24,
           "y:3": 840
         },
-        "34:10": {
+        "33:10": {
           "questIDHigh:4": 8074853537679558018,
           "questIDLow:4": -7963164589498473551,
           "sizeX:3": 48,
@@ -116690,7 +116594,7 @@
           "x:3": -24,
           "y:3": 480
         },
-        "35:10": {
+        "34:10": {
           "questIDHigh:4": 8210029682397105281,
           "questIDLow:4": -7292245397308826679,
           "sizeX:3": 48,
@@ -116698,7 +116602,7 @@
           "x:3": -24,
           "y:3": 1128
         },
-        "36:10": {
+        "35:10": {
           "questIDHigh:4": 8734571997805300442,
           "questIDLow:4": -8718371644389677501,
           "sizeX:3": 24,
@@ -116706,7 +116610,7 @@
           "x:3": 0,
           "y:3": -60
         },
-        "37:10": {
+        "36:10": {
           "questIDHigh:4": -9177172482455221374,
           "questIDLow:4": -6300314152617983166,
           "sizeX:3": 24,
@@ -116714,7 +116618,7 @@
           "x:3": 36,
           "y:3": 1152
         },
-        "38:10": {
+        "37:10": {
           "questIDHigh:4": -9057858770117904985,
           "questIDLow:4": -2945993287660433687,
           "sizeX:3": 48,
@@ -116722,7 +116626,7 @@
           "x:3": -24,
           "y:3": 984
         },
-        "39:10": {
+        "38:10": {
           "questIDHigh:4": -8916718248866987042,
           "questIDLow:4": -5181963635192243083,
           "sizeX:3": 24,
@@ -116730,7 +116634,7 @@
           "x:3": 108,
           "y:3": 480
         },
-        "40:10": {
+        "39:10": {
           "questIDHigh:4": -8367973611508447554,
           "questIDLow:4": -7809869369909249400,
           "sizeX:3": 24,
@@ -116738,7 +116642,7 @@
           "x:3": -60,
           "y:3": 1284
         },
-        "41:10": {
+        "40:10": {
           "questIDHigh:4": -7938919840154957576,
           "questIDLow:4": -7762979477273495086,
           "sizeX:3": 24,
@@ -116746,7 +116650,7 @@
           "x:3": 36,
           "y:3": 216
         },
-        "42:10": {
+        "41:10": {
           "questIDHigh:4": -7124390086227678128,
           "questIDLow:4": -3441594591993856838,
           "sizeX:3": 48,
@@ -116754,7 +116658,7 @@
           "x:3": -24,
           "y:3": 1056
         },
-        "43:10": {
+        "42:10": {
           "questIDHigh:4": -7018857519747610537,
           "questIDLow:4": -9105593870909274062,
           "sizeX:3": 24,
@@ -116762,7 +116666,7 @@
           "x:3": -24,
           "y:3": -60
         },
-        "44:10": {
+        "43:10": {
           "questIDHigh:4": -7018651477296855465,
           "questIDLow:4": -8725395520225007410,
           "sizeX:3": 48,
@@ -116770,7 +116674,7 @@
           "x:3": -24,
           "y:3": 1272
         },
-        "45:10": {
+        "44:10": {
           "questIDHigh:4": -6740309365351262214,
           "questIDLow:4": -8967198299155624729,
           "sizeX:3": 48,
@@ -116778,7 +116682,7 @@
           "x:3": -24,
           "y:3": 552
         },
-        "46:10": {
+        "45:10": {
           "questIDHigh:4": -6589747009032694572,
           "questIDLow:4": 5569648398643347953,
           "sizeX:3": 48,
@@ -116786,7 +116690,7 @@
           "x:3": -144,
           "y:3": 696
         },
-        "47:10": {
+        "46:10": {
           "questIDHigh:4": -6489789683214170590,
           "questIDLow:4": -9069698327776450710,
           "sizeX:3": 24,
@@ -116794,7 +116698,7 @@
           "x:3": 72,
           "y:3": 60
         },
-        "48:10": {
+        "47:10": {
           "questIDHigh:4": -6332929714028997918,
           "questIDLow:4": 1209143861202290660,
           "sizeX:3": 48,
@@ -116802,7 +116706,7 @@
           "x:3": -24,
           "y:3": 408
         },
-        "49:10": {
+        "48:10": {
           "questIDHigh:4": -6228436931326501001,
           "questIDLow:4": 2437868306667018738,
           "sizeX:3": 48,
@@ -116810,7 +116714,7 @@
           "x:3": -24,
           "y:3": 768
         },
-        "50:10": {
+        "49:10": {
           "questIDHigh:4": -4911709104599685840,
           "questIDLow:4": 5222320273685127500,
           "sizeX:3": 24,
@@ -116818,7 +116722,7 @@
           "x:3": 36,
           "y:3": 732
         },
-        "51:10": {
+        "50:10": {
           "questIDHigh:4": -4832590744995078304,
           "questIDLow:4": 1114628228284457731,
           "sizeX:3": 48,
@@ -116826,7 +116730,7 @@
           "x:3": -24,
           "y:3": 912
         },
-        "52:10": {
+        "51:10": {
           "questIDHigh:4": -4528572839507964865,
           "questIDLow:4": -4808784924194840949,
           "sizeX:3": 24,
@@ -116834,7 +116738,7 @@
           "x:3": 36,
           "y:3": 1128
         },
-        "53:10": {
+        "52:10": {
           "questIDHigh:4": -4389292266247992938,
           "questIDLow:4": -6205365420854146996,
           "sizeX:3": 24,
@@ -116842,7 +116746,7 @@
           "x:3": -120,
           "y:3": 60
         },
-        "54:10": {
+        "53:10": {
           "questIDHigh:4": -3894422327576932604,
           "questIDLow:4": -8870866079077399040,
           "sizeX:3": 24,
@@ -116850,7 +116754,7 @@
           "x:3": 36,
           "y:3": 192
         },
-        "55:10": {
+        "54:10": {
           "questIDHigh:4": -3710328466238127381,
           "questIDLow:4": -3700397761169003861,
           "sizeX:3": 24,
@@ -116858,7 +116762,7 @@
           "x:3": -72,
           "y:3": 708
         },
-        "56:10": {
+        "55:10": {
           "questIDHigh:4": -3543687055803659602,
           "questIDLow:4": -6798996681743515122,
           "sizeX:3": 24,

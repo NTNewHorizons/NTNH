@@ -143,7 +143,7 @@
 | 140 | mods/PassthroughSigns-1.7.10-1.0.1.B3-universal.jar | Passthrough Signs | All Rights Reserved |
 | 141 | mods/patpat-1.0.2.jar | PatPat NH | GNU Lesser General Public License v3.0 |
 | 142 | mods/Ping-1.7.X-1.0.3.B7-universal.jar | Ping | All Rights Reserved |
-| 143 | mods/primordium-1.0.0.jar | Primordium | MIT License |
+| 143 | mods/primordium-0.12-wip.jar | Primordium | MIT License |
 | 144 | mods/ProjectBlue-1.2.10-GTNH.jar | Project Blue | Custom permissive license |
 | 145 | mods/ProjRed-4.12.43-GTNH.jar | ProjectRed | Redpower Source License 1.3.1 |
 | 146 | mods/prospectingcraft-1.0.0.jar | ProspectingCraft-NTNH | MIT License |
