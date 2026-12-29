@@ -232,4 +232,4 @@
 [CurseForge](https://www.curseforge.com/minecraft/modpacks/ntnewhorizons)
 [Website](https://ntnewhorizons.com/download)
 [Technic](https://www.technicpack.net/modpack/nuclear-tech-new-horizons)
-[67minecraft 🥀](https://67minecraft.com/modpack/ntnh/)
+[67minecraft 🥀](https://67minecraft.com/modpack/ntnh)
