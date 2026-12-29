@@ -1,5 +1,4 @@
 # 2.17.0 Release
-
 ## What's changed?
 **Added**
 * Photolithography
@@ -95,9 +94,6 @@
 * Recipe options panel in NEI
 * A lot of new building blocks in Chisel
 * Dev Fluid Barrel and Infinite Fluid Barrel Placer for creative mode
-
-
-
 * Electric Thresher and Buzzsaw
 	* New electric machines, with recipes and textures
 * Redstone-over-Radio torches now support AE2 facades
@@ -109,6 +105,9 @@
 	* Shift-left-click destroys all loaded fuel, shift-right-click destroys one rod
 	* Requires core heat at or below 10% capacity, so it can't be used to panic-stop a meltdown
 	* The ROR jettison function stays unrestricted for automated SCRAM setups
+
+
+
 **Changed**
 * Changed the default day length from 20 to 40 minutes
 * Reworked overworld ore generation
@@ -175,15 +174,17 @@
 	* Jungle dungeons still drop mainly gold ingots and crystals, but also vending machine tokens, cracked keys, alexandrite and certain red room items
 	* Starmetal ammo crate drop chances have been changed
 * Power armor passive power drain can now be toggled via the `ARMOR_PASSIVE_DRAIN` server config
-
-
-
 * The Plasma Forge and FEL can now be controlled via an RoR controller
 	* `setrecipe!name` sets the Plasma Forge recipe, matching the Fusion Torus
 	* `setstate!state` turns the FEL on or off remotely, no external power switch needed
 	* The FEL also provides its state, power, wavelength and crystal as RoR values
 	* RoR torches now also work on the FEL's rear port
+
+
+
 **Fixed**
+* Fixed HELLA OUTDATED loot tables in dungeons
+	* Adding lootbags via a config instead of NTM code was a horrible idea
 * Fixed meteorite swords and ability tools turning invisible in NEI
 	* The glint renderers zeroed out the framebuffer alpha on the item quad, vanishing items in NEI's cached panels and bookmarks
 * Fixed the PWR reactor sound continuing to play after a reactor block is broken
