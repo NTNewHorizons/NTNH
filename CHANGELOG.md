@@ -98,6 +98,17 @@
 
 
 
+* Electric Thresher and Buzzsaw
+	* New electric machines, with recipes and textures
+* Redstone-over-Radio torches now support AE2 facades
+	* Right-click or shift-right-click with a facade to cover any of the torch's six faces
+	* Shift-right-click with a wrench or empty hand (or use an NTM wrench, screwdriver, or hand drill) to pop the facade off the aimed face
+	* Covered faces count as solid sides and seal space station atmospheres
+* Fuel jettison button in the PWR controller GUI
+	* Clears loaded fuel rods so you can swap fuel types without breaking the controller and losing the coolant
+	* Shift-left-click destroys all loaded fuel, shift-right-click destroys one rod
+	* Requires core heat at or below 10% capacity, so it can't be used to panic-stop a meltdown
+	* The ROR jettison function stays unrestricted for automated SCRAM setups
 **Changed**
 * Changed the default day length from 20 to 40 minutes
 * Reworked overworld ore generation
@@ -136,6 +147,7 @@
 	* Render distance is now 8 instead of 12
 	* Cooling tower particles are off and rebar uses simple rendering
 	* Immersive Vehicles dynamic lights no longer cast shadows, and only 16 can be active at once instead of 48
+* Loot bags in structures are now about 3 times rarer
 * XP now drops as a single orb
 * Nuclear explosions now take up less time per tick, so there should be less lag, but big craters can take longer to finish
 * ServerUtilities backups now freeze the server for much less time
@@ -166,7 +178,19 @@
 
 
 
+* The Plasma Forge and FEL can now be controlled via an RoR controller
+	* `setrecipe!name` sets the Plasma Forge recipe, matching the Fusion Torus
+	* `setstate!state` turns the FEL on or off remotely, no external power switch needed
+	* The FEL also provides its state, power, wavelength and crystal as RoR values
+	* RoR torches now also work on the FEL's rear port
 **Fixed**
+* Fixed meteorite swords and ability tools turning invisible in NEI
+	* The glint renderers zeroed out the framebuffer alpha on the item quad, vanishing items in NEI's cached panels and bookmarks
+* Fixed the PWR reactor sound continuing to play after a reactor block is broken
+* Fixed atmospheric vents leaking their atmosphere blob on chunk unload
+	* Unloading and reloading chunks left stale pump entries, stacking phantom pressure in rooms
+* Fixed atmosphere blob threading bugs
+	* Blobs could permanently lock up when the worker queue filled, and blocks, plants and depressurization entities were being mutated off the server thread
 * Fixed shift-clicking chips into the wrong Soldering Station slots
 * Fixed the FEL not showing an error again after its target is removed
 * Fixed several memory and GPU resource leaks
