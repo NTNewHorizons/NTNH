@@ -763,9 +763,9 @@ betterquesting.quest.29WtP39ZRSClYLinoAxQpQ.desc=The §3Plasma Forge§r is a lar
 betterquesting.quest.2JMb-t2STTKM5sxV5Z7WOQ.name=Gas Centrifuge
 betterquesting.quest.2JMb-t2STTKM5sxV5Z7WOQ.desc=The §3Gas Centrifuge§r is used to centrifuge §bUranium/Plutonium Hexafluoride§r to obtain enriched fuel for bombs and reactor fuel.%n%nTwo gas centrifuges in a row will yield §6Uranium-238§r and §6Uranium Fuel§r used in reactors. The uranium hexafluoride processing line does not consume the §6Sulfur§r and §6Fluorite§r, so loops are recommended.%n%nThe §6Gas Centrifuge Overclocking Upgrade§r is needed to obtain §6Uranium-235§r. Four gas centrifuges will have to be placed in a row and the upgrade on the last of them to obtain uranium-235 nuggets.%n%n[F1] For more information.%n
 
-# Quest: FEL Laser Crystals
-betterquesting.quest.5_KLTUedQvi2RktZhFVJuA.name=FEL Laser Crystals
-betterquesting.quest.5_KLTUedQvi2RktZhFVJuA.desc=The crystal in the FEL decides the laser's wavelength, and every SILEX recipe needs a minimum wavelength: infrared, visible, ultraviolet, X-ray, gamma and finally digamma. A stronger laser also runs weaker recipes much faster.%n%n§6Bismuth§r (visible) - uranium, thorium-232, bismuth and a rare earth crystal.%n§6Iron-Arsenide§r (X-ray) - gallium arsenide and iron crystals.%n§6CMB-Schrabidate§r (ultraviolet) - CMB steel, ferric schrabidate and an anti-schrabidium cell.
+# Quest: Bismuth Laser Crystal
+betterquesting.quest.5_KLTUedQvi2RktZhFVJuA.name=Bismuth Laser Crystal
+betterquesting.quest.5_KLTUedQvi2RktZhFVJuA.desc=The crystal in the FEL decides the laser's wavelength. A SILEX recipe needs at least a certain wavelength, and a stronger laser runs weaker recipes much faster. From weakest to strongest: infrared, visible, ultraviolet, X-ray, gamma and digamma.%n%nThe §3Photolithography Machine§r is pickier: every wafer needs exactly its own crystal.%n%nThis one gives visible light, for bismuth wafers. It is made from uranium, thorium-232, a rare earth crystal and 2 nuggets of §6Bismuth§r. Arsenic does not work here.
 
 # Quest: RBMK ReaSim Columns
 betterquesting.quest.60Iqw2PsTqisQwiGBgMS6w.name=RBMK ReaSim Columns
@@ -841,7 +841,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAJw.desc=§6Starmetal§r is a unique all
 
 # Quest: Versatile Integrated Circuit
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKA.name=Versatile Integrated Circuit
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKA.desc=The §6Versatile Integrated Circuit§r is the first circuit to use §6Bismuth/Arsenic§r. It is used in more advanced machines such as the §3Vacuum Refinery§r and is one of the main components of §6Versatile Circuit Boards§r.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAKA.desc=The §6Versatile Integrated Circuit§r is the first circuit to use §6Bismuth/Arsenic§r. It is made in the §3Photolithography Machine§r from a bismuth wafer, which takes 3 layers, the §6Bismuth Laser Crystal§r and §bNitric Acid§r for etching.%n%nIt is used in more advanced machines such as the §3Vacuum Refinery§r and is one of the main components of §6Versatile Circuit Boards§r.
 
 # Quest: Liquidator Medal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAALQ.name=Liquidator Medal
@@ -1115,6 +1115,26 @@ betterquesting.quest.yYyMBFJrRUOt39If3zFaFg.desc=The §3Deuterium Extraction Tow
 betterquesting.quest.ymbk4pboSRmxQ0WaVRkaVg.name=Reactor Age Anvils
 betterquesting.quest.ymbk4pboSRmxQ0WaVRkaVg.desc=The next anvil tier can be reached three ways. Smith a basic iron or lead anvil with ten ingots of §6saturnite§r, §6bismuth bronze§r or §6arsenic bronze§r - whichever you can make first. The §3Saturnite Anvil§r, §3Bismuth Bronze Anvil§r and §3Arsenic Bronze Anvil§r are the same tier and unlock the same construction recipes of the reactor age.%n%nBoth bronzes are alloyed in the crucible from copper, flux and bismuth or arsenic.
 
+# Quest: Photolithography Machine
+betterquesting.quest.Jh0DstE-096UfrX4c5NvUw.name=Photolithography Machine
+betterquesting.quest.Jh0DstE-096UfrX4c5NvUw.desc=Every chip better than a plain §6Microchip§r now has to be drawn onto a wafer with a laser. That is the job of the §3Photolithography Machine§r.%n%nThe machine is a big multiblock, 3 wide, 4 tall and 11 long. Place the §6Photolithography Machine Core§r and it will show every block that is still missing. The parts list is also in NEI. The casings, sheets, ports, tanks, motors and circuits are all §6custom machine parts§r.%n%nBuild the middle row first. The optics, motors and circuits sit there, and you won't reach them once the walls are up. The machine assembles itself when the last block is in place, and breaking it gives all the parts back.%n%nIt has no laser of its own. Point an §3FEL§r at the middle of its front side, one block above the ground. The front is the side that faced you when you placed the core. The machine and the FEL need power separately.
+
+# Quest: Logic Chip
+betterquesting.quest.bADJbbH4dB1pqrQCG9OVCQ.name=Logic Chip
+betterquesting.quest.bADJbbH4dB1pqrQCG9OVCQ.desc=The first chip to come out of the §3Photolithography Machine§r. It goes into §dAE2§r storage components and tier 2 §dOpenComputers§r microchips.%n%n1. Mix plastic and §bSolvent§r into §bPhotoresist§r in a §3Chemical Plant§r.%n2. Make a §6Logic Wafer§r from a §6Printed Silicon Wafer§r and §bHydrogen Peroxide§r in an §3Assembly Machine§r.%n3. Coat the wafer with photoresist in a chemical plant.%n4. Expose it in the photolithography machine. Logic wafers need the §6CO2-Desh Laser Crystal§r in the FEL. Pick a coolant recipe in the machine, water is fine.%n5. Etch it with solvent and §bSulfuric Acid§r in a chemical plant.%n6. Repeat steps 3 to 5 for the second layer.%n7. Cut the wafer into crystals and package them into chips with an assembly machine.%n%nLost track? The tooltip of a wafer always says what comes next, and the §6Photolithography Overview§r page in NEI shows the whole chain.%n%n§2Do not cut the beam during an exposure, that ruins the wafer.
+
+# Quest: Chip Quality
+betterquesting.quest.z06I5mJjdQVsdNI5Uhr5Ig.name=Chip Quality
+betterquesting.quest.z06I5mJjdQVsdNI5Uhr5Ig.desc=The last exposure decides how good a wafer turns out:%n- §bPerfect§r - gives twice as many crystals. Some recipes take only perfect chips%n- §eImprecise§r - the normal result, works in almost everything%n- §cDamaged§r - can't become a chip, only be recycled%n%nYou can change the odds:%n- Every finished wafer of the same kind makes damaged ones rarer, down to half the chance after 32. Switching to another kind halves this bonus.%n- §bCold Perfluoromethyl§r is 2 times faster than water and §bHelium-4§r 5 times, but both ruin more wafers.%n- §6Effectiveness Upgrades§r raise the perfect chance and lower the damaged one, but slow the machine down. §6Speed Upgrades§r lower the perfect chance.%n%nHold Shift over the chances in the GUI to see where the numbers come from.
+
+# Quest: Damaged Wafers
+betterquesting.quest.qAVHoN5z8n4gC9X6LpmHFQ.name=Damaged Wafers
+betterquesting.quest.qAVHoN5z8n4gC9X6LpmHFQ.desc=A damaged wafer can't become a chip any more, but it is not trash yet:%n- Strip it with §bSolvent§r in a §3Chemical Plant§r. You have a 75%% chance to get the bare wafer back. This also works for wafers ruined by a lost beam.%n- Downgrade it with §bPhotoresist§r in an §3Assembly Machine§r. It becomes an imprecise finished wafer of a simpler kind, for example bismuth into logic. Logic wafers have nothing below them.%n- Shred it for silicon or gallium arsenide nuggets.%n%nOnly want perfect chips? You can strip and shred imprecise wafers too. Stripping is the better deal, because you usually keep the bismuth or osmiridium inside.%n%nIf you already cut the wafer, the §3Shredder§r takes damaged and imprecise crystals. Finished chips go into a §3Centrifuge§r, which gives back a nugget of the material, a gold nugget and the insulator.%n%n§2The centrifuge takes perfect chips as well, so don't mix them in.
+
+# Quest: CMB-Schrabidate Laser Crystal
+betterquesting.quest.s-9obwwygRgZUYtdsU8LVA.name=CMB-Schrabidate Laser Crystal
+betterquesting.quest.s-9obwwygRgZUYtdsU8LVA.desc=Gives ultraviolet light, which quantum wafers need in the §3Photolithography Machine§r.%n%nIt is made from §6CMB Steel§r, §6Ferric Schrabidate§r, quartz glass and an §6Antimatter Cell§r. You do not need a Particle Accelerator for the antimatter, the §3Cyclotron§r makes it too.
+
 
 ## Quest Line: LV3.5 - Space Age
 betterquesting.questline.enTskTtvRdajee3UMSgXKg.name=LV3.5 - Space Age
@@ -1226,7 +1246,7 @@ betterquesting.quest.Q0hC3CjIR4GB7MtYPpxXgA.desc=§6Stainless Steel§r is an all
 
 # Quest: Drive Processor Tier 2
 betterquesting.quest.QVJAi3JOR5in6VwMOEyL6w.name=Drive Processor Tier 2
-betterquesting.quest.QVJAi3JOR5in6VwMOEyL6w.desc=The §3Drive Processor Tier 2§r allows for travel to §eDres§r and §eEve§r.
+betterquesting.quest.QVJAi3JOR5in6VwMOEyL6w.desc=The §3Drive Processor Tier 2§r allows for travel to §eDres§r and §eEve§r. It takes 16 §6GaAs Microchips§r.
 
 # Quest: Outposts Among the Stars
 betterquesting.quest.QnIqh1HvQJm5n0RZ7OWSlg.name=Outposts Among the Stars
@@ -1242,7 +1262,7 @@ betterquesting.quest.Rln_1bNXSHmwrz3lNURhwA.desc=Jool is a gas giant planet with
 
 # Quest: Hafnium
 betterquesting.quest.S0AQWdCYSeiUnhi2CmLszA.name=Hafnium
-betterquesting.quest.S0AQWdCYSeiUnhi2CmLszA.desc=§6Hafnium§r is a rare light metal needed to produce the §6Hafnium chips§r, which at this stage in progression can only be obtained by centrifuging niobium crystals, which must be created from niobium ore, only found on §eDres§r and §eEve§r.
+betterquesting.quest.S0AQWdCYSeiUnhi2CmLszA.desc=§6Hafnium§r is a rare light metal needed to package gallium arsenide crystals into §6Hafnium Microchips§r for the tier 3 drive processor. At this stage in progression it can only be obtained by centrifuging niobium crystals, which must be created from niobium ore, only found on §eDres§r and §eEve§r.
 
 # Quest: Landing Legs
 betterquesting.quest.S_ByYThqQB-o9O-sgarv7w.name=Landing Legs
@@ -1404,6 +1424,14 @@ betterquesting.quest.yWu2LtytQjGg65tFXTo2ow.desc=A fair-dinkum planet, hot as he
 betterquesting.quest.zz4hh45sTNGAW_14YlIfSA.name=Noble Gases
 betterquesting.quest.zz4hh45sTNGAW_14YlIfSA.desc=Cryogenic distillation is the only source of the noble gases, and each comes from a different world:%n%n- §bKrypton§r - from Earth air. Used for the entanglement kit and stainless steel beams.%n- §bArgon§r - from Duna air. Used for the Xenon Ion Engine and stainless steel beams.%n- §bNeon§r - from Jool gas, next to helium-3. Needed to weld the CMB Insert.%n- §bXenon§r - from Eve air, or straight from Laythe's atmosphere.
 
+# Quest: Iron-Arsenide Laser Crystal
+betterquesting.quest.ydOrST-wRP-AvebybljtKQ.name=Iron-Arsenide Laser Crystal
+betterquesting.quest.ydOrST-wRP-AvebybljtKQ.desc=Gives X-rays, which gallium arsenide wafers need in the §3Photolithography Machine§r.%n%nThe crystal takes gallium arsenide ingots, crystallized iron, quartz glass and a §6Balefire Shard§r. If you never went looking for balefire, now is the time.
+
+# Quest: GaAs Microchip
+betterquesting.quest.RlMghj5vA21RJ0AyuOAkIA.name=GaAs Microchip
+betterquesting.quest.RlMghj5vA21RJ0AyuOAkIA.desc=Made in the §3Photolithography Machine§r like a Logic Chip, but from a §6Printed GaAs Wafer§r. It takes 3 layers, needs X-rays from the §6Iron-Arsenide Laser Crystal§r and is etched with §bHydrogen Peroxide§r.%n%nOne gallium arsenide crystal can become three different chips. Packaged as is, it is a §6GaAs Microchip§r. Add a hafnium nugget for a §6Hafnium Microchip§r, or molysite powder for a §6Molysite-Etched Microchip§r.%n%nThe tier 2 drive processor needs 16 of them, so make a few wafers in a row.
+
 
 ## Quest Line: LV4 - End Game
 betterquesting.questline.AAAAAAAAAAAAAAAAAAAAAw.name=LV4 - End Game
@@ -1439,7 +1467,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAFg.desc=The §6Quantum Computer§r is t
 
 # Quest: Solid State Quantum Processor
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.name=Solid State Quantum Processor
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.desc=The §6Solid State Quantum Processor§r is the first quantum circuit related component needed to make §6Quantum Processing Units§r and §6Quantum Computers§r.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAGA.desc=The §6Solid State Quantum Processor§r is the first quantum circuit related component needed to make §6Quantum Processing Units§r and §6Quantum Computers§r.%n%nIt is made in the §3Photolithography Machine§r. A quantum wafer takes dense BSCCO wire, §6Ionized Particles§r and 4 layers, needs the §6CMB-Schrabidate Laser Crystal§r and is etched with §bNitric Acid§r. It gives only 2 crystals, or 4 if it comes out perfect.%n%n§2Put the perfect ones aside, the Crystal Circuit Board takes nothing else.
 
 # Quest: DFC
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAANw.name=DFC
@@ -1527,7 +1555,7 @@ betterquesting.quest.DOSq2NdFQ3Ojsk2F4OtgMQ.desc=§3Magnetohydrodynamic Turbines
 
 # Quest: Crystal Circuit Board
 betterquesting.quest.EmH6dgR3QM-VsLSlbNmeyQ.name=Crystal Circuit Board
-betterquesting.quest.EmH6dgR3QM-VsLSlbNmeyQ.desc=The §6Crystal Circuit Board§r is an end game circuit used for making §6Gerald§r and the §3DFC§r. The finished item will be received via the §3Cargo Landing Pad§r.
+betterquesting.quest.EmH6dgR3QM-VsLSlbNmeyQ.desc=The §6Crystal Circuit Board§r is an end game circuit used for making §6Gerald§r and the §3DFC§r. Its orbital assembly takes 4 §bperfect§r §6Solid State Quantum Processors§r. The finished item will be received via the §3Cargo Landing Pad§r.
 
 # Quest: Done
 betterquesting.quest.FmWwl9ntTjeMSWhXcVcTdg.name=§cDone
@@ -1604,6 +1632,10 @@ betterquesting.quest.nqmqybchRzWn-T46-3vHmQ.desc=§2This quest provides an optio
 # Quest: Welded Osmiridium Plate
 betterquesting.quest.xYmNHPDAQkSwXHOow8--4g.name=Welded Osmiridium Plate
 betterquesting.quest.xYmNHPDAQkSwXHOow8--4g.desc=§6Welded Osmiridium Plates§r cost 300 Billion §eHE§r to produce, so good energy generation and storage infrastructure is needed.
+
+# Quest: High-Density Chip
+betterquesting.quest.vGEjANbRlUktkJFy4BIUyQ.name=High-Density Chip
+betterquesting.quest.vGEjANbRlUktkJFy4BIUyQ.desc=The hardest chip to make. The wafer needs an §6Osmiridium§r nugget, 5 layers and gamma rays from the §6Spark Laser Crystal§r, and it is etched with §bHydrogen Peroxide§r. Only 2 in 100 wafers come out perfect.%n%nIt is used in the 4096k and 16384k §dAE2§r storage components. The 16384k one takes only §bperfect§r chips, 4 at a time. Good luck.
 
 
 ## Quest Line: Tips and Tricks
@@ -2028,7 +2060,7 @@ betterquesting.quest.Y20fwI65TCBP6GLSq4F1jQ.desc=Cells are gates with a wire run
 
 # Quest: Project Red Exploration
 betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.name=Project Red Exploration
-betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.desc=§3Project Red Exploration§r adds new ores, generated by §3Custom Ore Generation§r in these biomes:%n- §6Tin Ore§r - Plains, Sunflower Plains and Ice Plains, Y 16-48%n- §6Ruby Ore§r - Extreme Hills and Ice Mountains, Y 8-40%n- §6Sapphire Ore§r - Swamps and rivers, Y 8-40%n- §6Peridot Ore§r - Savannas, Y 8-40%n%nThe ore table in the §6Guide Book§r lists them too. Project Red copper, silver and electrotine ores do not generate.
+betterquesting.quest.YFx4QNL9kzhtD7ltMNUEwA.desc=§3Project Red Exploration§r adds new ores, generated by §3Custom Ore Generation§r in these biomes:%n- §6Tin Ore§r - Plains, Sunflower Plains and Ice Plains, Y 16-48. Rare pockets in every biome%n- §6Ruby Ore§r - Extreme Hills and Ice Mountains, Y 8-40%n- §6Sapphire Ore§r - Swamps and rivers, Y 8-40%n- §6Peridot Ore§r - Savannas, Y 8-40, and mushroom islands, Y 16-48%n%nThe ore table in the §6Guide Book§r lists them too. Project Red copper, silver and electrotine ores do not generate.
 
 # Quest: Wool Gin
 betterquesting.quest.ZOQW7WpdiSrIeumATVovXQ.name=Wool Gin
@@ -2249,7 +2281,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAXQ.desc=Link the §6Wireless Terminal§
 
 # Quest: Storage Components
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.name=Storage Components
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.desc=The §6ME Storage Housing§r is the outer shell of a §6Storage Cell§r. There are many tiers of storage cells, all of which require the use of NTM machines to be crafted.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAYQ.desc=The §6ME Storage Housing§r is the outer shell of a §6Storage Cell§r. There are many tiers of storage cells, all of which require the use of NTM machines to be crafted. Even the first component needs a §6Logic Chip§r.
 
 # Quest: Fluix Crystal
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAbA.name=Fluix Crystal
@@ -2409,7 +2441,7 @@ betterquesting.quest.WUUIPZ-KQFCpsXAcpOxwqw.desc=§2This quest serves an a guide
 
 # Quest: Advanced Storage Cells
 betterquesting.quest.YDj1XdBjuA3CluBoON8dVA.name=Advanced Storage Cells
-betterquesting.quest.YDj1XdBjuA3CluBoON8dVA.desc=The 256k, 1024k, 4096k and 16384k cells use the §6Advanced Storage Housing§r. Their components are also soldered from three components of the tier below.%n%nThey still hold 63 types, but a lot more items per type.
+betterquesting.quest.YDj1XdBjuA3CluBoON8dVA.desc=The 256k, 1024k, 4096k and 16384k cells use the §6Advanced Storage Housing§r. Their components are also soldered from three components of the tier below, plus chips:%n- 256k - 2 §6GaAs Microchips§r%n- 1024k - 4 §6GaAs Microchips§r%n- 4096k - 2 §6High-Density Chips§r%n- 16384k - 4 §bperfect§r §6High-Density Chips§r%n%nThey still hold 63 types, but a lot more items per type.
 
 # Quest: Cell Workbench
 betterquesting.quest._RJ-wMmFRWepNEgav4H2ZQ.name=Cell Workbench
@@ -2425,7 +2457,7 @@ betterquesting.quest.b4Wb4VV0RkSBMjTUJj8Idg.desc=The §3ME Storage Bus§r, when 
 
 # Quest: Bigger Storage Cells
 betterquesting.quest.d02UXBcrKtIeiWIDvyEGaw.name=Bigger Storage Cells
-betterquesting.quest.d02UXBcrKtIeiWIDvyEGaw.desc=Each tier of §6Storage Component§r is soldered from three components of the tier below, and an §3Arc Welder§r puts it into a §6Storage Housing§r. Every cell holds up to 63 item types; the bigger the tier, the more items it holds.%n%nEach cell in a drive adds a little idle power drain, so prefer a few big cells over many small ones.
+betterquesting.quest.d02UXBcrKtIeiWIDvyEGaw.desc=Each tier of §6Storage Component§r is soldered from three components of the tier below, and an §3Arc Welder§r puts it into a §6Storage Housing§r. Every cell holds up to 63 item types; the bigger the tier, the more items it holds.%n%nBigger components also need better chips, 2 per component:%n- 4k - §6Logic Chip§r%n- 16k - §6Versatile Integrated Circuit§r%n- 64k - §6Solid State Quantum Processor§r%n%nEach cell in a drive adds a little idle power drain, so prefer a few big cells over many small ones.
 
 # Quest: Pattern Capacity Card
 betterquesting.quest.d4NudAjPT3G3f26jL0-SaA.name=Pattern Capacity Card
@@ -2602,7 +2634,7 @@ betterquesting.quest.4mqgDbpuQkPMrGOhbmgKzQ.desc=With the §6Experience Upgrade�
 
 # Quest: Microchips
 betterquesting.quest.5uHqD8E4RmWlcVca_5CJnQ.name=Microchips
-betterquesting.quest.5uHqD8E4RmWlcVca_5CJnQ.desc=§6Microchips§r are the bread and butter of electronic component crafting. They come in different tiers, for crafting different tiers of components.
+betterquesting.quest.5uHqD8E4RmWlcVca_5CJnQ.desc=§6Microchips§r are the bread and butter of electronic component crafting. They come in different tiers, for crafting different tiers of components.%n%nTier 1 only needs a printed silicon wafer. Tier 2 takes a §6Logic Chip§r and tier 3 a §6Versatile Integrated Circuit§r from NTM's §3Photolithography Machine§r.
 
 # Quest: Analyzer
 betterquesting.quest.66q2TTaa24V64IP5--igOA.name=Analyzer
@@ -2867,6 +2899,14 @@ betterquesting.quest.zcR6r2-yrnHq3Q-Mfx4V_g.desc=An §6APU§r is a CPU and a Gra
 # Quest: Hologram Projectors
 betterquesting.quest.zx4uJrEGpa-mnqLP-ejJdw.name=Hologram Projectors
 betterquesting.quest.zx4uJrEGpa-mnqLP-ejJdw.desc=The §3Hologram Projector§r draws a 48x32x48 voxel picture above itself. Tier 1 has one color, tier 2 has three colors and can be scaled bigger. A classic use is a 3D terrain map made with a §3Geolyzer§r. It is made in the §3Assembly Machine§r.
+
+# Quest: Silicon Lottery
+betterquesting.quest.yoFDgG0nE4Ak3ZgDIBkxZA.name=Silicon Lottery
+betterquesting.quest.yoFDgG0nE4Ak3ZgDIBkxZA.desc=The quality of a chip carries over to the parts you make from it, and the worst chip decides. Only processors, APUs, graphics cards, memory and hard drives care about it, starting from tier 2:%n- §bPerfect§r - 125%% performance%n- §eImprecise§r - 100%%, the usual OpenComputers values%n%nFor memory that means its size, for hard drives their speed.%n%nImprecise chips are still fine for a computer that only has to open a door.
+
+# Quest: Overclocking
+betterquesting.quest.wcCThA8NtJQCM5yPAQqo1Q.name=Overclocking
+betterquesting.quest.wcCThA8NtJQCM5yPAQqo1Q.desc=Craft a §bperfect§r processor, APU, graphics card or memory stick together with two §6Tantalum Capacitors§r to overclock it. It goes from 125%% to 150%% performance.%n%nEach overclocked part adds 50%% to the energy use of the computer, and a part can be overclocked only once.
 
 
 ## Quest Line: Building and Decorating
@@ -4021,7 +4061,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAANQ.desc=The §6DNT Nanosuit§r is final
 
 # Quest: Desh
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAQg.name=Desh
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAQg.desc=§6Desh§r is an alloy made up of 9 rare earth metals to make its blend form, which is solidified and refined using §bMercury§r and §bLight oil§r in the §3Chemical Plant§r. %n%n§a§2Desh can also be made using DeshReady™ in a Rotary Furnace, or later on, in an Ore Acidizer.§r%n%nMercury at this stage of the game can be obtained from centrifuging §eRedstone Ore§r or putting §eCinnabar§r in a §3Combination Oven§r. Large cinnabar veins can be found as depth ore.%n%nLater on, mercury can be obtained from processing §bOre Slop§r or §bVitriol§r in an §3Electrolyzer§r.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAQg.desc=§6Desh§r is an alloy made up of 9 rare earth metals to make its blend form, which is solidified and refined using §bMercury§r and §bLight oil§r in the §3Chemical Plant§r. %n%n§a§2Desh can also be made using DeshReady™ in a Rotary Furnace, or later on, in an Ore Acidizer.§r%n%nMercury at this stage of the game can be obtained from centrifuging §eRedstone Ore§r or putting §eCinnabar§r in a §3Combination Oven§r. Cinnabar veins run through mountains, deserts, mesas and mushroom islands, Y 16-44. Large deposits can also be found as depth ore.%n%nLater on, mercury can be obtained from processing §bOre Slop§r or §bVitriol§r in an §3Electrolyzer§r.
 
 # Quest: Saturnite
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAASQ.name=Saturnite
@@ -4037,7 +4077,7 @@ betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhA.desc=The §6HEV Mark IV§r is a stro
 
 # Quest: Bismuth
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.name=Bismuth
-betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.desc=§6Bismuth§r is an important material needed in many advanced crafting recipes. Bismuth can be obtained from either §3RBMK§r fuel depletion and processing though a §3FEL§r and §3SILEX§r, or from bedrock ore processing using §bHigh-Performance Solvent§r. %n%n§2Due to the lack of bismuth bedrock ore available on earth and the amount of time it takes to process RBMK fuels, it is recommended that some arsenic is used instead of bismuth.
+betterquesting.quest.AAAAAAAAAAAAAAAAAAAAhw.desc=§6Bismuth§r is an important material needed in many advanced crafting recipes. Bismuth can be obtained from either §3RBMK§r fuel depletion and processing though a §3FEL§r and §3SILEX§r, or from bedrock ore processing using §bHigh-Performance Solvent§r. %n%n§2Due to the lack of bismuth bedrock ore available on earth and the amount of time it takes to process RBMK fuels, it is recommended that some arsenic is used instead of bismuth. Save 2 nuggets of real bismuth for the Bismuth Laser Crystal though.
 
 # Quest: Tantalium
 betterquesting.quest.AAAAAAAAAAAAAAAAAAAAiw.name=Tantalium
@@ -4190,6 +4230,10 @@ betterquesting.quest.xADm9gLETmCgiS3amOTUcQ.desc=§6Weapon steel§r is a steel a
 # Quest: Tool Workshop
 betterquesting.quest.zIJD6wnbQuvMpYvXfd7qqw.name=Tool Workshop
 betterquesting.quest.zIJD6wnbQuvMpYvXfd7qqw.desc=§3Tinkers' Construct§r builds tools from parts, and every part can be made of a different material. Three tables make up the workshop:%n- §3Stencil Table§r - cuts a §6Blank Pattern§r into the shape of a part.%n- §3Part Builder§r - turns a pattern and a material (wood, stone, flint, bone, cactus...) into a part.%n- §3Tool Station§r - puts the parts together into a tool.%n%nThe §3Pattern Chest§r keeps all your patterns in one place. The §6Materials and You§r book you spawned with explains the basics.%n%nIn this pack metal parts cannot be made in the Part Builder: they are cast in the §3Smeltery§r.
+
+# Quest: ME Data Bridge
+betterquesting.quest.-ePDvYifKYYCCgNwRrEG1A.name=ME Data Bridge
+betterquesting.quest.-ePDvYifKYYCCgNwRrEG1A.desc=The §3ME Data Bridge§r lets an ME network keep its items on the drives of an §dOpenComputers§r computer. Every item type becomes data blocks of 1 KB, one per 64 items, so more drive space means more storage.%n%nConnect the bridge to your ME network and to a computer. Craft a floppy disk with a §6Logic Chip§r to get the §6MEArchiver§r disk and run its program. The bridge only takes and gives items while it is running.%n%nThe bridge regularly asks for a block back. If the data does not return, that item type is frozen until it does, so do not wipe your drives. Right-click the bridge with an empty hand to see how it is doing.%n%nThe included program wastes a lot of space on purpose. Write a better one: the README on the disk explains how, and a good archiver fits several times more items on the same drives.
 
 
 ### Quests in no quest lines ###
