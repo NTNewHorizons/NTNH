@@ -20027,7 +20027,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §6Solid State Quantum Processor§r is the first quantum circuit related component needed to make §6Quantum Processing Units§r and §6Quantum Computers§r.\n\nIt is made in the §3Photolithography Machine§r. A quantum wafer takes dense BSCCO wire, §6Ionized Particles§r and 4 layers, needs the §6CMB-Schrabidate Laser Crystal§r and is etched with §bNitric Acid§r. It gives only 2 crystals, or 4 if it comes out perfect.\n\n§2Put the perfect ones aside, the Crystal Circuit Board takes nothing else.",
+          "desc:8": "The §6Solid State Quantum Processor§r is the first quantum circuit related component needed to make §6Quantum Processing Units§r and §6Quantum Computers§r.\n\nIt is made in the §3Photolithography Machine§r. A quantum wafer takes dense BSCCO wire, §6Ionized Particles§r and 4 layers, needs the §6CMB-Schrabidate Laser Crystal§r and is etched with §bNitric Acid§r and §bHigh-Performance Solvent§r. It gives only 2 crystals, or 4 if it comes out perfect.\n\nThe layers need extra steps in between:\n- 2nd layer - implant it in a §3Cyclotron§r with a §6Box of Carbon Dust§r\n- 3rd layer - anneal it in a furnace\n- 4th layer - polish it with quartz powder and water in an §3Assembly Machine§r\n\n§2Put the perfect ones aside, the Crystal Circuit Board takes nothing else.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -21614,7 +21614,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §6Versatile Integrated Circuit§r is the first circuit to use §6Bismuth/Arsenic§r. It is made in the §3Photolithography Machine§r from a bismuth wafer, which takes 3 layers, the §6Bismuth Laser Crystal§r and §bNitric Acid§r for etching.\n\nIt is used in more advanced machines such as the §3Vacuum Refinery§r and is one of the main components of §6Versatile Circuit Boards§r.",
+          "desc:8": "The §6Versatile Integrated Circuit§r is the first circuit to use §6Bismuth/Arsenic§r. It is made in the §3Photolithography Machine§r from a bismuth wafer, which takes 3 layers, the §6Bismuth Laser Crystal§r and §bNitric Acid§r with §bSolvent§r for etching.\n\nThe wafer has to be annealed before the second layer. Any furnace can do that.\n\nIt is used in more advanced machines such as the §3Vacuum Refinery§r and is one of the main components of §6Versatile Circuit Boards§r.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -47429,6 +47429,10 @@
         "0:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 30
+        },
+        "1:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 211
         }
       },
       "properties:10": {
@@ -47443,7 +47447,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§6Microchips§r are one of the most important components of future circuits and will be used in bulk throughout progression. They are made from §6silicon wafers§r pressed with a circuit stamp.",
+          "desc:8": "§6Microchips§r are one of the most important components of future circuits and will be used in bulk throughout progression. To make one, coat a §6Silicon Wafer§r with §bPhotoresist§r in an §3Assembly Machine§r, then print it in a §3Press§r with a §6Circuit Stamp§r.\n\nThe photoresist is mixed from §bEthanol§r and §bCoal Tar Creosote§r in an §3Industrial Mixer§r. A §3Combination Oven§r makes both: ethanol from sugar cane and creosote from coal.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -56049,6 +56053,10 @@
         "1:10": {
           "questIDHigh:4": -3903588120910609153,
           "questIDLow:4": -9169919337348666071
+        },
+        "2:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 317
         }
       },
       "properties:10": {
@@ -56063,7 +56071,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "Made in the §3Photolithography Machine§r like a Logic Chip, but from a §6Printed GaAs Wafer§r. It takes 3 layers, needs X-rays from the §6Iron-Arsenide Laser Crystal§r and is etched with §bHydrogen Peroxide§r.\n\nOne gallium arsenide crystal can become three different chips. Packaged as is, it is a §6GaAs Microchip§r. Add a hafnium nugget for a §6Hafnium Microchip§r, or molysite powder for a §6Molysite-Etched Microchip§r.\n\nThe tier 2 drive processor needs 16 of them, so make a few wafers in a row.",
+          "desc:8": "Made in the §3Photolithography Machine§r like a Logic Chip, but from a §6Printed GaAs Wafer§r. It takes 3 layers, needs X-rays from the §6Iron-Arsenide Laser Crystal§r and is etched with §bHydrogen Peroxide§r and §bHigh-Performance Solvent§r. Before the second layer, passivate the wafer with §bSour Gas§r and §bAmmonia§r in a §3Chemical Plant§r.\n\nOne gallium arsenide crystal can become three different chips. Packaged as is, it is a §6GaAs Microchip§r. Add a hafnium nugget for a §6Hafnium Microchip§r, or molysite powder for a §6Molysite-Etched Microchip§r.\n\nThe tier 2 drive processor needs 16 of them, so make a few wafers in a row.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -79204,7 +79212,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The AE2 §3Inscriber§r is disabled in this pack. Printed circuits are made in a §3Press§r with a §6Circuit Stamp§r:\n- Pure Certus Quartz - §6Printed Calculation Circuit§r\n- Diamond - §6Printed Engineering Circuit§r\n- Gold Ingot - §6Printed Logic Circuit§r\n- Silicon Wafer - §6Printed Silicon§r",
+          "desc:8": "The AE2 §3Inscriber§r is disabled in this pack. Printed circuits are made in a §3Press§r with a §6Circuit Stamp§r:\n- Pure Certus Quartz - §6Printed Calculation Circuit§r\n- Diamond - §6Printed Engineering Circuit§r\n- Gold Ingot - §6Printed Logic Circuit§r\n- Printed Silicon Wafer - §6Printed Silicon§r, but with a §6Flat Stamp§r",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -92076,7 +92084,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "A damaged wafer can\u0027t become a chip any more, but it is not trash yet:\n- Strip it with §bSolvent§r in a §3Chemical Plant§r. You have a 75% chance to get the bare wafer back. This also works for wafers ruined by a lost beam.\n- Downgrade it with §bPhotoresist§r in an §3Assembly Machine§r. It becomes an imprecise finished wafer of a simpler kind, for example bismuth into logic. Logic wafers have nothing below them.\n- Shred it for silicon or gallium arsenide nuggets.\n\nOnly want perfect chips? You can strip and shred imprecise wafers too. Stripping is the better deal, because you don\u0027t lose the bismuth or osmiridium inside.\n\nIf you already cut the wafer, the §3Shredder§r takes damaged and imprecise crystals. Finished chips go into a §3Centrifuge§r, which gives back a nugget of the material, a gold nugget and the insulator.\n\n§2The centrifuge takes perfect chips as well, so don\u0027t mix them in.",
+          "desc:8": "A damaged wafer can\u0027t become a chip any more, but it is not trash yet:\n- Strip it with §bSolvent§r in a §3Chemical Plant§r. You have a 75% chance to get the bare wafer back. This also works for wafers ruined by a lost beam.\n- Downgrade it with §bPhotoresist§r in an §3Assembly Machine§r. It becomes an imprecise finished wafer of a simpler kind, for example bismuth into logic. Logic wafers have nothing below them.\n- Shred it for silicon or gallium arsenide nuggets.\n\nOnly want perfect chips? You can strip and shred imprecise wafers too. Stripping is the better deal, because you don\u0027t lose the bismuth or osmiridium inside.\n\nIf you already cut the wafer, the §3Shredder§r also takes damaged crystals, for one nugget each. Imprecise crystals and finished chips can\u0027t be recycled.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -98988,7 +98996,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The hardest chip to make. The wafer needs an §6Osmiridium§r nugget, 5 layers and gamma rays from the §6Spark Laser Crystal§r, and it is etched with §bHydrogen Peroxide§r. Only 2 in 100 wafers come out perfect.\n\nIt is used in the 4096k and 16384k §dAE2§r storage components. The 16384k one takes only §bperfect§r chips, 4 at a time. Good luck.",
+          "desc:8": "The hardest chip to make. The wafer needs an §6Osmiridium§r nugget, 5 layers and gamma rays from the §6Spark Laser Crystal§r, and it is etched with §bHydrogen Peroxide§r and §bSchrabidic Acid§r. Only 2 in 100 wafers come out perfect.\n\nEvery layer after the first needs an extra step:\n- 2nd layer - polish it with quartz powder and water in an §3Assembly Machine§r\n- 3rd layer - implant it in a §3Cyclotron§r with a §6Box of Carbon Dust§r\n- 4th layer - anneal it in a furnace\n- 5th layer - passivate it with §bLiquid Nitrogen§r and §bLiquid Hydrogen§r in a §3Chemical Plant§r\n\nIt is used in the 4096k and 16384k §dAE2§r storage components. The 16384k one takes only §bperfect§r chips, 4 at a time. Good luck.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
