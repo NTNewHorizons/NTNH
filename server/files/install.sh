@@ -10,7 +10,7 @@ main() {
     fi
 
     local default_url="https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/pack.toml"
-    local bootstrap_url="https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar"
+    local installer_url="https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar"
     local url="${PACKWIZ_URL:-$(cat .ntnh-pack-url 2>/dev/null || echo "$default_url")}"
 
     for cmd in curl java; do
@@ -25,9 +25,10 @@ main() {
     fi
 
     echo "Installing NTNH Server from $url"
-    [ -f packwiz-installer-bootstrap.jar ] ||
-        curl -fL --retry 3 -o packwiz-installer-bootstrap.jar "$bootstrap_url"
-    java -jar packwiz-installer-bootstrap.jar -g -s server "$url"
+    # Run directly: the usual bootstrapper needs the rate-limited GitHub API.
+    [ -f packwiz-installer.jar ] ||
+        { curl -fL --retry 3 -o packwiz-installer.jar.part "$installer_url" && mv packwiz-installer.jar.part packwiz-installer.jar; }
+    java -cp packwiz-installer.jar link.infra.packwiz.installer.Main -g -s server "$url"
 
     echo "$url" > .ntnh-pack-url
     [ -f server-args.txt ] ||

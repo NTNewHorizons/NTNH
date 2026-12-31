@@ -6,7 +6,7 @@ cd /d "%~dp0"
 
 if not defined PACKWIZ_URL if exist .ntnh-pack-url set /p PACKWIZ_URL=<.ntnh-pack-url
 if not defined PACKWIZ_URL set "PACKWIZ_URL=https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/pack.toml"
-set "BOOTSTRAP_URL=https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar"
+set "INSTALLER_URL=https://github.com/packwiz/packwiz-installer/releases/latest/download/packwiz-installer.jar"
 
 where java >nul 2>&1
 if errorlevel 1 (
@@ -23,11 +23,12 @@ if not exist packwiz.json if exist mods if not exist mods.old (
 )
 
 echo Installing NTNH Server from %PACKWIZ_URL%
-if not exist packwiz-installer-bootstrap.jar powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; $ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -UseBasicParsing $env:BOOTSTRAP_URL -OutFile packwiz-installer-bootstrap.jar"
+rem Run directly: the usual bootstrapper needs the rate-limited GitHub API.
+if not exist packwiz-installer.jar powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol = 'Tls12'; $ProgressPreference = 'SilentlyContinue'; Invoke-WebRequest -UseBasicParsing $env:INSTALLER_URL -OutFile packwiz-installer.jar"
 
 rem One block: cmd reads it whole, so the update may replace this file.
 (
-    java -jar packwiz-installer-bootstrap.jar -g -s server "%PACKWIZ_URL%"
+    java -cp packwiz-installer.jar link.infra.packwiz.installer.Main -g -s server "%PACKWIZ_URL%"
     if errorlevel 1 (
         echo ERROR: the install failed. Run it again to continue.
         pause
