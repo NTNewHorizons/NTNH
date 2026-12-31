@@ -75,6 +75,30 @@ jobs:
           PACKWIZ_URL=/tmp/server-pack/pack.toml bash /tmp/server/install.sh
           rm /tmp/server/.ntnh-pack-url
 
+      # Boots that install through docker-compose.yml on both kinds of Java.
+      - name: Test the server on Java 8 and 21
+        run: |
+          for java in 8 21; do
+            echo "::group::Java $java"
+            mkdir "/tmp/boot-$java"
+            cd "/tmp/boot-$java"
+            cp /tmp/server-pack/docker-compose.yml .
+            cp -r /tmp/server data
+            cp -r /tmp/server-pack data/.pack
+            export JAVA_VERSION=$java PACKWIZ_URL=/data/.pack/pack.toml
+            docker compose up -d --quiet-pull
+            for _ in $(seq 60); do
+              sleep 5
+              if docker compose logs | grep -F 'Done (' > /dev/null; then break; fi
+            done
+            docker compose stop
+            docker compose logs --no-log-prefix > server.log
+            tail -n 40 server.log
+            echo "::endgroup::"
+            grep -F 'Done (' server.log || { echo "The server did not start on Java $java" >&2; exit 1; }
+            docker compose down
+          done
+
       - name: Push to NTNH-Server
         run: git -C /tmp/server-repo push origin "HEAD:$CHANNEL"
 

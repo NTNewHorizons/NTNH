@@ -1,18 +1,20 @@
+# Java version: 8, 17 or 21. To change it, edit the 8 below or put JAVA_VERSION=21 in a .env file.
 services:
   ntnh-server:
-    image: itzg/minecraft-server:java8
+    image: eclipse-temurin:${JAVA_VERSION:-8}-jre
     container_name: ntnh-server
     restart: unless-stopped
+    stop_grace_period: 2m
     ports:
       - "25565:25565"
     environment:
-      EULA: "TRUE"
-      TYPE: FORGE
-      VERSION: "1.7.10"
-      FORGE_VERSION: "10.13.4.1614"
-      MEMORY: "8G"
       PACKWIZ_URL: "${PACKWIZ_URL:-https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/pack.toml}"
     volumes:
       - ./data:/data
+    working_dir: /data
+    # Installs or updates the pack on every start, then runs the server.
+    command: >
+      bash -c "[ -f install.sh ] || curl -fsSLO https://raw.githubusercontent.com/NTNewHorizons/NTNH-Server/main/install.sh;
+      bash install.sh && exec ./start.sh"
     stdin_open: true
     tty: true
