@@ -1,0 +1,154 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": -3854725587186281600,
+      "questIDLow:4": 2656446494409306468
+    },
+    "1:10": {
+      "questIDHigh:4": 0,
+      "questIDLow:4": 139
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Craft a §bperfect§r processor, APU, graphics card or memory stick together with two §6Tantalum Capacitors§r to overclock it. It goes from 125% to 150% performance.\n\nEach overclocked part adds 50% to the energy use of the computer, and a part can be overclocked only once.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 2,
+        "OreDict:8": "",
+        "id:8": "hbm:item.circuit"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "is_final:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "Overclocking",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+      "poem_music:8": "",
+      "poem_text:8": "betterquesting:texts/end_poem",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": -4485423033463491436,
+  "questIDLow:4": 158642549899831509,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 0,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 42,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 43,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 9,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 10,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 2,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 38,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 101,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        },
+        "7:10": {
+          "Count:3": 1,
+          "Damage:2": 102,
+          "OreDict:8": "",
+          "id:8": "OpenComputers:item",
+          "tag:10": {
+            "ntnhOverclock:1": 1
+          }
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

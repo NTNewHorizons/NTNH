@@ -1,7 +1,26 @@
 # 2.17.0 Release
-
 ## What's changed?
 **Added**
+* Photolithography
+	* Advanced chips are now made from wafers in the new Photolithography Machine
+	* The machine needs a FEL beam, and each wafer type needs a different laser crystal
+	* If the beam cuts out mid-exposure, the wafer is scrapped. Yes, the whole wafer
+	* Wafers come out perfect, imprecise or damaged
+	* Sticking to one wafer type lowers the chance of damaged ones, switching types halves that bonus
+	* Damaged wafers can be stripped and reused, shredded or, for most types, downgraded to a simpler one
+	* 528 mode adds more layers and ion implantation in the Cyclotron
+* Logic Chip and High-Density Chip
+* Photolithography Overview in NEI
+* Chip quality for OpenComputers
+	* CPUs, APUs, graphics cards, memory and hard drives take the quality of the worst chip used to make them
+	* Perfect parts perform 25% better
+	* Perfect CPUs, APUs, graphics cards and memory can be overclocked with 2 tantalum capacitors for another 25%, but each one adds 50% to the computer's energy use
+* ME Data Bridge
+	* Stores AE2 items as data on OpenComputers drives. By default, 1 KB holds 64 items of one type
+	* Needs an archiver program running on the computer. The MEArchiver floppy has a simple one, and its README explains how to write a better one
+	* If the data gets lost, the items are frozen, not deleted
+* Auto switching can now be locked in the recipe selector, so the machine only runs the recipe you picked
+* Config options to turn off the electronics features separately or all at once
 * Tinkers' Construct and NTM integration
 	* Make tools out of desh, schrabidium, starmetal and other NTM metals
 	* Tools inherit their materials' traits, including heat and radiation. Yes, your pickaxe can be radioactive.
@@ -16,7 +35,9 @@
 * ProjectRed Exploration
 	* Look for rubies in Extreme Hills and Ice Mountains, peridot in savannas and sapphires in swamps and rivers
 	* Tin generates in Plains, Sunflower Plains and Ice Plains
-* New quests for the Tool Workshop, Smeltery, Tool Forge and firebricks
+* New Tinkers' Construct questline
+	* Covers the Tool Workshop, Smeltery, Tool Forge, firebricks, modifiers, NTM materials and more
+* New quests for photolithography, chip quality, laser crystals, the ME Data Bridge, overclocking and the modular jetpack
 * Java 17+ builds using LWJGL3ify alongside the usual Java 8 builds
 	* Prism Launcher, MultiMC and CurseForge can launch directly on Java 17+
 	* The native and Modrinth builds start on Java 8 and prompt you to pick a Java 17+ runtime
@@ -35,6 +56,8 @@
 	* Parts are craftable now and are survival-usable
 	* Parts can be installed by equipping the jetpack and right clicking with the part
 	* The jetpack's general toggle keybind is still C, and now there's a keybind for switching the jetpack's mode, being F
+	* Wings can carry an LMG, HMG, laser, rockets or bombs
+	* The jetpack HUD can be moved and scaled in the config
 * Updated the Immersive Vehicles to include latest changes
 	* Not even entirely sure what was new there
 	* Lightning and then something else
@@ -54,10 +77,54 @@
 	* Allows machines to push products into nearby inventories, like chests
 * Added lightning shadows with shader packs
 * Added modern Nether
+* Pet ducks
+	* The duck you get from the O button is now an actual pet
+	* Wild ducks can be tamed with seeds, and tamed ones can be bred
+	* Right-click your duck to make it sit or follow you
+	* Crouch right next to it and it hops on your head. Sneak-right-click a block with an empty hand to put it down
+	* Dress it up in a crown, cape, top hat, hazmat suit or steel, desh and schrabidium armor. Shears take the outfit off
+	* If your duck dies, it leaves a feather. Use it in a pedestal ritual to get the same duck back
+	* Quackos keeps the duck's name, owner and outfit, and you can steer it now
+	* Peas turn it back into your duck
+	* The O button has a 1 in 100 chance to give you a goose instead
+* Bedrock Ore Processing diagram in NEI
+* Most turrets can now be placed upside down on ceilings
+* Conveyors now move players and mobs
+	* Sneak to stay in place
+* Recipe options panel in NEI
+* A lot of new building blocks in Chisel
+* Dev Fluid Barrel and Infinite Fluid Barrel Placer for creative mode
+* Electric Thresher and Buzzsaw
+	* New electric machines, with recipes and textures
+* Redstone-over-Radio torches now support AE2 facades
+	* Right-click or shift-right-click with a facade to cover any of the torch's six faces
+	* Shift-right-click with a wrench or empty hand (or use an NTM wrench, screwdriver, or hand drill) to pop the facade off the aimed face
+	* Covered faces count as solid sides and seal space station atmospheres
+* Fuel jettison button in the PWR controller GUI
+	* Clears loaded fuel rods so you can swap fuel types without breaking the controller and losing the coolant
+	* Shift-left-click destroys all loaded fuel, shift-right-click destroys one rod
+	* Requires core heat at or below 10% capacity, so it can't be used to panic-stop a meltdown
+	* The ROR jettison function stays unrestricted for automated SCRAM setups
 
 
 
 **Changed**
+* Changed the default day length from 20 to 40 minutes
+* Reworked overworld ore generation
+	* Coal and tin pockets and iron and copper veins now generate in every biome. They are rare, but big
+	* Diamonds now generate in dense vertical pipes in mountains, taigas and savannas
+	* Cinnabar no longer generates everywhere. Look for it in mountains, deserts, mesas and mushroom islands, or on Minmus, Duna and Tekto
+	* Birch forests now have copper, zinc and redstone, beaches have titanium, rivers have gold, swamps have iron, and mushroom islands have sulfur and peridot
+	* Random coltan veins in 528 mode are now 3 times rarer
+* Bismuth, quantum, gallium arsenide, hafnium and molybdenum chips now need photolithography
+	* Their old Assembly Machine and Precision Assembler recipes are gone, unless photolithography is turned off in the config
+* AE2 and AE2 Fluid Crafting storage components now need photolithography chips
+	* The 16384k ones only take perfect High-Density Chips
+* Tier 2 and 3 OpenComputers microchips now need Logic and Bismuth Chips
+* Crystal circuits now only take perfect Quantum Chips
+* The CMB laser crystal now uses an antimatter cell instead of an anti-schrabidium one
+	* Quantum Chips need this crystal, and the particle accelerator needs Quantum Chips
+* The Soldering Station now shows what it's making, its quality and if another quality is blocking the output
 * You'll need a Smeltery to make your first Blast Furnace
 	* Melt fireclay in the Smeltery and cast it into firebricks. A regular furnace won't do the trick anymore.
 	* Once you've built a Blast Furnace, you can still use it to make more firebricks
@@ -73,6 +140,16 @@
 * Optimized fluid rendering and grouped large piles of mob drops into clusters
 * Server chunk pregeneration now adjusts to server tick times and resumes automatically after a restart
 * Updated quest translations and loading screen tips
+* Changed some quest rewards, and removed or merged a few old quests
+* Placing lines of cables and pipes now finds a way around obstacles
+* Lowered some default settings for better performance
+	* Render distance is now 8 instead of 12
+	* Cooling tower particles are off and rebar uses simple rendering
+	* Immersive Vehicles dynamic lights no longer cast shadows, and only 16 can be active at once instead of 48
+* Loot bags in structures are now about 3 times rarer
+* XP now drops as a single orb
+* Nuclear explosions now take up less time per tick, so there should be less lag, but big craters can take longer to finish
+* ServerUtilities backups now freeze the server for much less time
 * The RoR calculation relay now has a concatenate mode
 	* The concatenate mode only does variable substitution, meaning text can be composed from RoR signals
 * The satellite QMAW page now mentions the `getpositiondata` command
@@ -97,10 +174,26 @@
 	* Jungle dungeons still drop mainly gold ingots and crystals, but also vending machine tokens, cracked keys, alexandrite and certain red room items
 	* Starmetal ammo crate drop chances have been changed
 * Power armor passive power drain can now be toggled via the `ARMOR_PASSIVE_DRAIN` server config
+* The Plasma Forge and FEL can now be controlled via an RoR controller
+	* `setrecipe!name` sets the Plasma Forge recipe, matching the Fusion Torus
+	* `setstate!state` turns the FEL on or off remotely, no external power switch needed
+	* The FEL also provides its state, power, wavelength and crystal as RoR values
+	* RoR torches now also work on the FEL's rear port
 
 
 
 **Fixed**
+* Fixed HELLA OUTDATED loot tables in dungeons
+	* Adding lootbags via a config instead of NTM code was a horrible idea
+* Fixed meteorite swords and ability tools turning invisible in NEI
+	* The glint renderers zeroed out the framebuffer alpha on the item quad, vanishing items in NEI's cached panels and bookmarks
+* Fixed the PWR reactor sound continuing to play after a reactor block is broken
+* Fixed atmospheric vents leaking their atmosphere blob on chunk unload
+	* Unloading and reloading chunks left stale pump entries, stacking phantom pressure in rooms
+* Fixed atmosphere blob threading bugs
+	* Blobs could permanently lock up when the worker queue filled, and blocks, plants and depressurization entities were being mutated off the server thread
+* Fixed shift-clicking chips into the wrong Soldering Station slots
+* Fixed the FEL not showing an error again after its target is removed
 * Fixed several memory and GPU resource leaks
 * Fixed vertex pulling on AMD graphics cards under Windows
 * Fixed a bunch of Armored Arms issues
@@ -126,6 +219,10 @@
 * Fixed stutter the first time terrain is drawn with shaders
 * Fixed mobs sinking into the floor when stepping under a low ceiling
 * Fixed missing infernal coal in the nether
+* Fixed spent custom fuel sometimes having more fissile material than it started with
+* Fixed the Moxer sometimes voiding the wrong isotope
+* Fixed fluids being duplicated or lost when using NTM fluid containers on tanks from other mods
+* Fixed a crash when using tab completion in chat
 
 
 
@@ -136,4 +233,4 @@
 [CurseForge](https://www.curseforge.com/minecraft/modpacks/ntnewhorizons)
 [Website](https://ntnewhorizons.com/download)
 [Technic](https://www.technicpack.net/modpack/nuclear-tech-new-horizons)
-[67minecraft 🥀](https://67minecraft.com/modpack/ntnh/)
+[67minecraft 🥀](https://67minecraft.com/modpack/ntnh)

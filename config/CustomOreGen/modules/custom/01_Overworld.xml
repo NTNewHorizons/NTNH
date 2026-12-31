@@ -1,6 +1,7 @@
 <!-- =================================================================
      NTNH Custom Ore Generation: Overworld Module
-     Balanced, performant geological biome distribution.
+     Every biome has its own ores. Coal, iron, copper and tin also turn up
+     everywhere in rare medium pockets and veins, so no start leaves a player without them.
      ================================================================= -->
 <ConfigSection>
 
@@ -13,6 +14,26 @@
         <Replaces block="hbm:tile.stone_gneiss:0" />
         <Replaces block="hbm:tile.stone_gneiss_var:0" />
     </StandardGen>
+
+    <!-- === EVERYWHERE: rare medium pockets and veins of the basics === -->
+    <IfCondition condition=':= dimension.id = 0'>
+        <Cloud name="CoalPockets" block="minecraft:coal_ore:0" inherits="PresetCommonPocket">
+            <Biome name=".*" />
+        </Cloud>
+
+        <Veins name="IronVeins" block="minecraft:iron_ore:0" inherits="PresetCommonVeins">
+            <Biome name=".*" />
+        </Veins>
+
+        <Veins name="CopperVeins" block="hbm:tile.ore_copper:0" inherits="PresetCommonVeins">
+            <Biome name=".*" />
+        </Veins>
+
+        <Cloud name="TinPockets" block="ProjRed|Exploration:projectred.exploration.ore:4" inherits="PresetCommonPocket">
+            <Setting name="DistributionFrequency" avg=":= 0.01 * oreFreq" />
+            <Biome name=".*" />
+        </Cloud>
+    </IfCondition>
 
     <!-- === HILLS / MOUNTAINS: coal, hard-rock ores === -->
     <Cloud name="CoalSeamExtremeHills"
@@ -41,15 +62,24 @@
         <Biome name="Ice Mountains" />
     </Cloud>
 
-    <StandardGen name="DiamondHills"
-                 block="minecraft:diamond_ore:0">
-        <Setting name="Size" avg=":= 6 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.08 * oreFreq" />
-        <Setting name="Height" avg="11" range="5" type="uniform" />
+    <!-- Diamonds sit in upright pipes: mountains, taiga and the old rock under the savanna -->
+    <Cloud name="DiamondPipes"
+           block="minecraft:diamond_ore:0" inherits="PresetDiamondPipe">
         <Biome name="Extreme Hills.*" />
         <Biome name="Ice Mountains" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
+        <Biome name=".*Taiga.*" />
+        <Biome name="Savanna.*" />
+    </Cloud>
+
+    <!-- Cinnabar follows old volcanoes and hot springs -->
+    <Veins name="CinnabarVeins"
+           block="hbm:tile.ore_cinnebar:0" inherits="PresetCinnabarVeins">
+        <Biome name="Extreme Hills.*" />
+        <Biome name="Ice Mountains" />
+        <Biome name="Desert.*" />
+        <Biome name="Mesa.*" />
+        <Biome name="MushroomIsland.*" />
+    </Veins>
 
     <!-- === DESERT: evaporites & heavy sands === -->
     <Cloud name="NiterDesert"
@@ -116,23 +146,23 @@
     </Cloud>
 
     <!-- === SWAMPLAND: biogenic deposits === -->
-    <StandardGen name="LigniteSwampland"
-                 block="hbm:tile.ore_lignite:0">
-        <Setting name="Size" avg=":= 30 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.05 * oreFreq" />
-        <Setting name="Height" avg="40" range="14" type="uniform" />
+    <Cloud name="LigniteSwampland"
+           block="hbm:tile.ore_lignite:0" inherits="PresetCoalSeamCloud">
+        <Setting name="CloudHeight" avg="42" range="14" type="uniform" />
         <Biome name="Swampland.*" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
+    </Cloud>
 
-    <StandardGen name="SulfurSwampland"
-                 block="hbm:tile.ore_sulfur:0">
-        <Setting name="Size" avg=":= 20 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.06 * oreFreq" />
-        <Setting name="Height" avg="30" range="20" type="uniform" />
+    <Cloud name="SulfurSwampland"
+           block="hbm:tile.ore_sulfur:0" inherits="PresetBiomeCloudSmall">
         <Biome name="Swampland.*" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
+    </Cloud>
+
+    <!-- Bog iron, close to the surface -->
+    <Cloud name="IronSwampland"
+           block="minecraft:iron_ore:0" inherits="PresetBiomeCloudSmall">
+        <Setting name="CloudHeight" avg="44" range="12" type="uniform" />
+        <Biome name="Swampland.*" />
+    </Cloud>
 
     <!-- Project Red sapphire: alluvial gems under swamps and rivers -->
     <Cloud name="SapphireSwampRiver"
@@ -168,24 +198,28 @@
     <Cloud name="ZincCloudForest"
            block="hbm:tile.ore_zinc:0" inherits="PresetBiomeCloudVerySmall">
         <Biome name="Forest.*" />
+        <Biome name="Flower Forest.*" />
         <Biome name="Roofed Forest.*" />
     </Cloud>
 
     <Cloud name="LeadCloudForest"
            block="hbm:tile.ore_lead:0" inherits="PresetBiomeCloudSmall">
         <Biome name="Forest.*" />
+        <Biome name="Flower Forest.*" />
         <Biome name="Roofed Forest.*" />
     </Cloud>
 
     <Cloud name="RedstoneCloudForest"
            block="minecraft:redstone_ore:0" inherits="PresetBiomeCloudMedium">
         <Biome name="Forest.*" />
+        <Biome name="Flower Forest.*" />
         <Biome name="Roofed Forest.*" />
     </Cloud>
 
     <Cloud name="LapisForest"
            block="minecraft:lapis_ore:0" inherits="PresetBiomeCloudVerySmall">
         <Biome name="Forest.*" />
+        <Biome name="Flower Forest.*" />
         <Biome name="Roofed Forest.*" />
     </Cloud>
 
@@ -194,20 +228,27 @@
         <Biome name="Roofed Forest.*" />
     </Cloud>
 
+    <!-- === BIRCH FOREST: copper, zinc & redstone === -->
+    <Cloud name="CopperBirch"
+           block="hbm:tile.ore_copper:0" inherits="PresetBiomeCloudMedium">
+        <Biome name="Birch Forest.*" />
+    </Cloud>
+
+    <Cloud name="ZincBirch"
+           block="hbm:tile.ore_zinc:0" inherits="PresetBiomeCloudSmall">
+        <Biome name="Birch Forest.*" />
+    </Cloud>
+
+    <Cloud name="RedstoneBirch"
+           block="minecraft:redstone_ore:0" inherits="PresetBiomeCloudSmall">
+        <Biome name="Birch Forest.*" />
+    </Cloud>
+
     <!-- === TAIGA: radiogenic & asbestos deposits === -->
     <Cloud name="CloudVerySmallUraniumColdTaiga"
            block="hbm:tile.ore_uranium:0" inherits="PresetBiomeCloudVerySmall">
         <Biome name=".*Taiga.*" />
     </Cloud>
-
-    <StandardGen name="DiamondTaiga"
-                 block="minecraft:diamond_ore:0">
-        <Setting name="Size" avg=":= 6 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.06 * oreFreq" />
-        <Setting name="Height" avg="11" range="5" type="uniform" />
-        <Biome name=".*Taiga.*" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
 
     <Cloud name="CloudVerySmallAsbestosTaiga"
            block="hbm:tile.ore_asbestos:0" inherits="PresetBiomeCloudSmall">
@@ -219,37 +260,55 @@
         <Biome name=".*Taiga.*" />
     </Cloud>
 
-    <!-- === JUNGLE: bauxite & rare coltan === -->
-    <StandardGen name="AluminiumJungle"
-                 block="hbm:tile.ore_aluminium:0">
-        <Setting name="Size" avg=":= 25 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.06 * oreFreq" />
-        <Setting name="Height" avg="33" range="26" type="uniform" />
+    <!-- === JUNGLE: shallow bauxite, gold & rare coltan === -->
+    <Cloud name="AluminiumJungle"
+           block="hbm:tile.ore_aluminium:0" inherits="PresetBiomeCloudMedium">
+        <Setting name="CloudHeight" avg="42" range="16" type="uniform" />
         <Biome name="Jungle.*" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
+    </Cloud>
 
     <StandardGen name="ColtanJungle"
                  block="hbm:tile.ore_coltan:0">
         <Setting name="Size" avg=":= 16 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.04 * oreFreq" />
+        <Setting name="Frequency" avg=":= 0.15 * oreFreq" />
         <Setting name="Height" avg="20" range="10" type="uniform" />
         <Biome name="Jungle.*" />
         <ReplacesOre block="stone" />
     </StandardGen>
 
-    <StandardGen name="GoldJungle"
-                 block="minecraft:gold_ore:0">
-        <Setting name="Size" avg=":= 14 * oreSize" />
-        <Setting name="Frequency" avg=":= 0.06 * oreFreq" />
-        <Setting name="Height" avg="26" range="12" type="uniform" />
+    <Cloud name="GoldJungle"
+           block="minecraft:gold_ore:0" inherits="PresetBiomeCloudVerySmall">
         <Biome name="Jungle.*" />
-        <ReplacesOre block="stone" />
-    </StandardGen>
+    </Cloud>
 
     <Cloud name="TitaniumJungle"
            block="hbm:tile.ore_titanium:0" inherits="PresetBiomeCloudVerySmall">
         <Biome name="Jungle.*" />
+    </Cloud>
+
+    <!-- === BEACH, RIVER: heavy sands and gold washed down from the hills === -->
+    <Cloud name="TitaniumBeach"
+           block="hbm:tile.ore_titanium:0" inherits="PresetBiomeCloudSmall">
+        <Setting name="CloudHeight" avg="42" range="14" type="uniform" />
+        <Biome name="Beach" />
+        <Biome name="Cold Beach" />
+    </Cloud>
+
+    <Cloud name="GoldRiver"
+           block="minecraft:gold_ore:0" inherits="PresetBiomeCloudVerySmall">
+        <Setting name="CloudHeight" avg="38" range="14" type="uniform" />
+        <Biome name=".*River" />
+    </Cloud>
+
+    <!-- === MUSHROOM ISLAND: a dead volcano === -->
+    <Cloud name="SulfurMushroom"
+           block="hbm:tile.ore_sulfur:0" inherits="PresetBiomeCloudMedium">
+        <Biome name="MushroomIsland.*" />
+    </Cloud>
+
+    <Cloud name="PeridotMushroom"
+           block="ProjRed|Exploration:projectred.exploration.ore:2" inherits="PresetBiomeCloudSmall">
+        <Biome name="MushroomIsland.*" />
     </Cloud>
 
     <!-- === OCEAN: pegmatitic quartz & fluorite veins === -->

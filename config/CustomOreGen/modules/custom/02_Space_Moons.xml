@@ -67,6 +67,10 @@
     <Cloud name="Minmus_Niter" block="hbm:tile.ore_niter:3" inherits="PresetMinmus">
         <Setting name="CloudHeight" avg="25" range="10" type="uniform" />
     </Cloud>
+    <Cloud name="Minmus_Cinnabar" block="hbm:tile.ore_cinnebar:3" inherits="PresetMinmus">
+        <Setting name="DistributionFrequency" avg=":= 0.01 * oreFreq" />
+        <Setting name="CloudHeight" avg="35" range="15" type="uniform" />
+    </Cloud>
     <Cloud name="Minmus_quartz" block="hbm:tile.ore_quartz:3" inherits="PresetMinmus">
         <Setting name="CloudHeight" avg="25" range="10" type="uniform" />
     </Cloud>
