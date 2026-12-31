@@ -15,26 +15,22 @@
 /packwiz-sources.json
 /server/
 
-# Manual and Docker distribution files
+# Docker and per-server files
 /docker-compose.yml
-/install.sh
-/install.bat
-/update.sh
-/update.bat
 /server-args.txt
 
-# Mod JARs use Packwiz metadata URLs instead of GitHub/LFS copies.
+# Mod JARs use Packwiz metadata URLs instead of copies in git.
 /mods/*.jar
 /mods/*/*.jar
 # Raw JARs with no Packwiz metadata; distribute them from the server pack.
 !/mods/immersivevehicleslegacy-*.jar
-!/mods/primordium-*.jar
 
 # Runtime state
-/.ntnh-*/
-/.ntnh-version
-/.packwiz-installer/
-/packwiz-installer-bootstrap.jar
+/.ntnh-*
+/packwiz.json
+/packwiz-installer*.jar
+/mods.old/
+/mods/lwjgl3ify-*.jar
 /world/
 /world_nether/
 /world_the_end/

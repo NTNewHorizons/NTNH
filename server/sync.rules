@@ -1,0 +1,35 @@
+# rsync filter rules for server/sync.sh (NTNH -> NTNH-Server).
+# "H" = not copied, and removed from NTNH-Server. "-" = left alone there.
+# Client-only mods are not listed: Packwiz skips them by their side = "client".
+
+# Client-only files
+H /config/txloader/forceload/custommainmenu/
+H /config/txloader/forceload/mainmenu/
+H /config/txloader/forceload/minecraft/sounds/music/menu/
+H /resourcepacks/
+H /shaderpacks/
+
+# NTNH repository and release tooling
+H /.gitattributes
+H /.gitignore
+H /.packwizignore
+H /CHANGELOG.md
+H /LICENSE
+H /META.md
+H /MOD_UPDATE_CHANGELOG.md
+H /README.md
+H /build-packwiz.sh
+H /dev/
+H /dist/
+H /packwiz
+H /packwiz.exe
+H /packwiz-sources.json
+H /server/
+
+# Only in NTNH-Server
+- /.git/
+- /.github/
+- /index.toml
+- /libraries/
+- /forge-*.jar
+- /minecraft_server.1.7.10.jar

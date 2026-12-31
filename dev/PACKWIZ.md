@@ -27,7 +27,7 @@ Run these from the repository root. NTNH is already initialized, so do not run `
 - Run `packwiz refresh` after every add, removal, or metadata edit.
 - Refresh from a clean checkout. A launched dev instance rewrites `config/` files (for example `fastcraft.ini`, `guidenh.cfg`, `splash.properties`), so refreshing the live instance records hashes for files that are not in the pack.
 - Source priority: NTNH GitHub -> GTNH GitHub -> other GitHub -> Modrinth/CurseForge.
-- Client-only mods need `side = "client"` and an entry in [`server/client-only.txt`](../server/client-only.txt).
+- Client-only mods need `side = "client"`.
 
 ## Add a mod (interactive)
 
@@ -35,7 +35,7 @@ Run these from the repository root. NTNH is already initialized, so do not run `
 python dev/add-mod.py
 ```
 
-Paste a GitHub, Modrinth or CurseForge link (a link to a specific release, version or file selects it), or the path to a local `.jar`. The script lists the Forge 1.7.10 versions to pick from, downloads and verifies the JAR, writes the pinned `mods/<slug>.pw.toml`, adds the `packwiz-sources.json` entry, adds client-only mods to `server/client-only.txt`, adds rows to [`docs/mod-credits.md`](../docs/mod-credits.md) and [`docs/pack-audit.md`](../docs/pack-audit.md) (name, author and license come from the provider, and you can edit each one before it is written), and runs `packwiz refresh`. It warns about mods already in the pack and about required dependencies it cannot find.
+Paste a GitHub, Modrinth or CurseForge link (a link to a specific release, version or file selects it), or the path to a local `.jar`. The script lists the Forge 1.7.10 versions to pick from, downloads and verifies the JAR, writes the pinned `mods/<slug>.pw.toml`, adds the `packwiz-sources.json` entry, adds rows to [`docs/mod-credits.md`](../docs/mod-credits.md) and [`docs/pack-audit.md`](../docs/pack-audit.md) (name, author and license come from the provider, and you can edit each one before it is written), and runs `packwiz refresh`. It warns about mods already in the pack and about required dependencies it cannot find.
 
 A local `.jar` is looked up on Modrinth and CurseForge by its hash first. If neither has it, it becomes a raw mod (`RAW_MODS` and the server ignore exception are filled in) or a direct download from a URL you give.
 
@@ -96,7 +96,7 @@ Use raw mode when Packwiz cannot distribute a mod, such as a mod that is not ope
 - Do not create a `.pw.toml` file.
 - Do not add the mod to `packwiz-sources.json`.
 - Add the JAR path to `RAW_MODS` in [`package-release.py`](package-release.py).
-- Unless the mod is client-only, add a `!/mods/<name>-*.jar` exception to [`server/packwiz-server.ignore`](../server/packwiz-server.ignore), or the server pack will not include it.
+- Unless the mod is client-only, add a `!/mods/<name>-*.jar` exception to [`server/files/.packwizignore`](../server/files/.packwizignore), or the server pack will not include it.
 
 Release packaging copies raw JARs into `overrides/mods/` for CurseForge and Modrinth, and into `mods/` for Native and MMC/Prism. The Native archive is also the Technic Platform package: it carries the Forge universal JAR as `bin/modpack.jar` (left out of MMC/Prism), so the Technic pack page should point to `.../releases/download/<tag>/NTNH-<tag>-Native.zip`.
 
@@ -109,7 +109,7 @@ Every release also gets a Java 17+ build of each package, made from the Java 8 o
 | `NTNH-<version>-MMC_Prism-Java17.zip` | LWJGL3ify's instance components (`mmc-pack.json`, `patches/`, `libraries/`) replace LWJGL2, so the game starts directly on modern Java and Prism picks the runtime. |
 | `NTNH-<version>-CurseForge-Java17.zip` | `minecraft.patches` and `javaVersion` in `manifest.json`, with the patches in `overrides/`. The CurseForge app applies them the same way. |
 | `NTNH-<version>-Native-Java17.zip`, `NTNH-<version>-Modrinth-Java17.mrpack` | The mod JAR only. The game starts on Java 8 and LWJGL3ify asks which Java 17+ runtime to relaunch with. |
-| Server (NTNH-Server repo, release ZIP and Packwiz pack) | One package for both: [`server/sync.sh`](../server/sync.sh) adds `lwjgl3ify-forgePatches.jar`, `java9args.txt` and `lwjgl3ify/<mod>.jar`, and the NTNH-Server `start.sh` / `start.bat` launch through them when they find Java 17+. |
+| Server (NTNH-Server repo, release ZIP and Packwiz pack) | One package for both: [`server/sync.sh`](../server/sync.sh) adds `lwjgl3ify-forgePatches.jar`, `java9args.txt` and `lwjgl3ify/<mod>.jar`, and `start.sh` / `start.bat` launch through them when they find Java 17+. |
 
 LWJGL3ify is never part of the Java 8 pack: do not add it with Packwiz or to `packwiz-sources.json` (the build fails if you do). Its version is pinned in [`lwjgl3ify.json`](lwjgl3ify.json). To update it, change `version` and the file names there, then run:
 
@@ -121,11 +121,15 @@ Review the new hashes in the diff before committing.
 
 ## Server sync
 
-[`server/sync.sh`](../server/sync.sh) copies the server side of the pack into an NTNH-Server checkout. `sync-server.yml` runs it for every release (into NTNH-Server `main`, then publishes the server release), and `sync-beta.yml` runs it nightly from `updates/upcoming` into the `beta` branch.
+NTNH-Server is a generated Packwiz pack. Do not edit it by hand: change the files here and run the sync. `main` is the latest release, `beta` is `updates/upcoming`.
 
-- [`server/client-only.txt`](../server/client-only.txt): client-only mods and files, never copied to the server.
-- [`server/sync-exclude.txt`](../server/sync-exclude.txt): NTNH-only files (repository tooling), plus files that NTNH-Server owns (its start, install and update scripts, README, `libraries/`, server jars). The sync neither copies nor deletes them; change those in NTNH-Server.
-- [`server/packwiz-server.ignore`](../server/packwiz-server.ignore): becomes the server repo's `.packwizignore`.
+`sync-server.yml` runs for every release and nightly for the beta. It runs [`server/sync.sh`](../server/sync.sh), installs the result with the real installer, and only pushes if that works. The server release ZIP is that same install.
+
+- [`server/files/`](../server/files): the server's own files (start, install and update scripts, README, Docker, `.packwizignore`).
+- [`server/sync.rules`](../server/sync.rules): files that are not copied to the server, and the few binaries that only live in NTNH-Server.
+- Client-only mods need nothing here: Packwiz skips them on servers by `side = "client"`.
+
+To publish a script fix without a new release, run the workflow by hand with the current release tag as `version` and `main` as `ref`.
 
 ## Update `packwiz-sources.json`
 

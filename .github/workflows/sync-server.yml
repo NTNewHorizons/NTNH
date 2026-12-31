@@ -1,17 +1,19 @@
 name: Sync to Server Repo
 
-# Started by release.yml after it publishes a release (workflow_dispatch is
-# exempt from GitHub's token recursion guard), or by hand to re-sync a tag.
-# Syncs the pack into NTNH-Server main and publishes a matching server release.
+# Generates the server Packwiz pack in NTNH-Server. Both channels go through
+# server/sync.sh and a real install test before anything is pushed:
+#   main - started by release.yml, or by hand with a release tag. Also publishes
+#          the server release ZIP, which is that tested install.
+#   beta - nightly from updates/upcoming, or by hand with no version.
 on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Release tag/version to sync'
-        required: true
+        description: 'Release tag to sync (leave empty to sync the beta)'
+        required: false
         type: string
       ref:
-        description: 'Git ref to sync (defaults to the version tag)'
+        description: 'Git ref to sync (defaults to the release tag)'
         required: false
         type: string
       prerelease:
@@ -19,13 +21,17 @@ on:
         required: false
         type: boolean
         default: false
+  schedule:
+    - cron: '0 0 * * *'
 
 concurrency:
-  group: sync-server-main
+  group: sync-server-${{ inputs.version && 'main' || 'beta' }}
   cancel-in-progress: false
 
 env:
   SERVER_REPO: NTNewHorizons/NTNH-Server
+  CHANNEL: ${{ inputs.version && 'main' || 'beta' }}
+  VERSION: ${{ inputs.version }}
 
 jobs:
   sync:
@@ -33,86 +39,69 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.ref || inputs.version }}
-          lfs: true
+          ref: ${{ inputs.ref || inputs.version || 'updates/upcoming' }}
 
       - name: Set up Packwiz
         uses: ./.github/actions/setup-packwiz
 
-      - name: Sync to NTNH-Server
+      - name: Generate the server pack
         env:
           TOKEN: ${{ secrets.UNIVERSAL_FINE }}
-          VERSION: ${{ inputs.version }}
         run: |
           git config --global user.name "github-actions"
           git config --global user.email "actions@github.com"
-          git lfs install
 
-          # Skip LFS downloads: the only LFS file (the HBM jar) is copied over
-          # from this checkout anyway.
           GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 --branch main \
             "https://x-access-token:${TOKEN}@github.com/${SERVER_REPO}.git" /tmp/server-repo
-          git -C /tmp/server-repo lfs install --local
-          bash server/sync.sh /tmp/server-repo
-
           cd /tmp/server-repo
+          if [ "$CHANNEL" = "beta" ]; then
+            # Beta is main's files plus the upcoming pack, committed on top of beta.
+            git fetch --depth 1 origin beta
+            git reset --soft FETCH_HEAD
+          fi
+
+          bash "$GITHUB_WORKSPACE/server/sync.sh" .
           git add -A
-          if git diff --cached --quiet; then
-            echo "No changes to sync."
-          else
-            git commit -m "sync: release $VERSION from NTNH $(git -C "$GITHUB_WORKSPACE" rev-parse --short HEAD)"
-            git push origin main
-          fi
+          git diff --cached --quiet || git commit -q \
+            -m "sync: ${VERSION:-beta} from NTNH $(git -C "$GITHUB_WORKSPACE" rev-parse --short HEAD)"
 
-      # Built from the synced checkout: the tracked files with real jar
-      # contents. Always published, so a re-run repairs a failed release.
-      - name: Build server archive
-        id: build
-        env:
-          VERSION: ${{ inputs.version }}
+      # Installs from a fresh clone, so a file that is in the index but not in
+      # git, a dead download link or a wrong hash stops the sync here.
+      - name: Test the install
         run: |
-          TAG="${VERSION#v}"
-          TAG="$(printf '%s' "$TAG" | tr '/ ' '--')"
-          ARCHIVE="/tmp/ntnh-server-$TAG.zip"
+          git clone -q /tmp/server-repo /tmp/server-pack
+          mkdir /tmp/server
+          cp /tmp/server-pack/install.sh /tmp/server/
+          PACKWIZ_URL=/tmp/server-pack/pack.toml bash /tmp/server/install.sh
+          rm /tmp/server/.ntnh-pack-url
 
-          cd /tmp/server-repo
-          # The >100MB HBM mod jar must be the real file, not an LFS pointer.
-          if git ls-files -z | xargs -0 grep -l -s "^version https://git-lfs.github.com/spec/v1"; then
-            echo "ERROR: LFS pointer files would end up in the server archive (listed above)." >&2
-            exit 1
-          fi
-          git ls-files -z | xargs -0 zip -q "$ARCHIVE"
-          (cd /tmp && sha256sum "$(basename "$ARCHIVE")" > "$ARCHIVE.sha256")
+      - name: Push to NTNH-Server
+        run: git -C /tmp/server-repo push origin "HEAD:$CHANNEL"
 
-          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
-          echo "archive=$ARCHIVE" >> "$GITHUB_OUTPUT"
-
-      - name: Publish GitHub Release
+      - name: Publish the server release
+        if: inputs.version
         env:
           GH_TOKEN: ${{ secrets.UNIVERSAL_FINE }}
-          TAG: ${{ steps.build.outputs.tag }}
-          ARCHIVE: ${{ steps.build.outputs.archive }}
           PRERELEASE: ${{ inputs.prerelease }}
         run: |
-          RAW="https://raw.githubusercontent.com/$SERVER_REPO/main"
+          ARCHIVE="ntnh-server-$VERSION.zip"
+          (cd /tmp/server && zip -qr "/tmp/$ARCHIVE" .)
+          cd /tmp
+          sha256sum "$ARCHIVE" > "$ARCHIVE.sha256"
+
           {
-            printf 'Auto-generated server distribution for NTNH release **%s**.\n\n' "$TAG"
-            printf '### Packwiz\n```bash\ncurl -fsSL %s/install-packwiz.sh | bash\n./start.sh\n```\n\n' "$RAW"
-            printf '### Manual ZIP\n```bash\ncurl -fsSL %s/install.sh | bash\n./start.sh\n```\nWindows: use `install-packwiz.bat` or `install.bat`.\n\n' "$RAW"
-            printf '### Docker\n```bash\ncurl -O %s/docker-compose.yml\ndocker compose up -d\n```\n\n' "$RAW"
-            printf '### Update\nPackwiz: rerun the Packwiz install command.\n\nManual: run `./update.sh`; Windows: run `update.bat`.\n\nDocker: run `docker compose pull && docker compose up -d`.\n\n'
-            printf '### Java version\nRuns on Java 8 or Java 17+ (21 recommended); `start.sh` / `start.bat` pick the launch mode from the Java version. Docker runs on Java 8.\n'
-            # Client release notes, fetched via the API (no shell interpolation).
-            if BODY="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' 2>/dev/null)" && [ -n "$BODY" ]; then
+            printf 'Server pack for NTNH **%s**. Runs on Java 8 or Java 17+ (21 recommended).\n\n' "$VERSION"
+            printf 'Install and update instructions: https://github.com/%s#readme\n' "$SERVER_REPO"
+            if BODY="$(gh release view "$VERSION" --repo "$GITHUB_REPOSITORY" --json body --jq '.body' 2>/dev/null)" && [ -n "$BODY" ]; then
               printf '\n---\n\n%s\n' "$BODY"
             fi
-          } > /tmp/release-notes.md
+          } > release-notes.md
 
           # Replace any previous release with the same tag.
-          gh release delete "$TAG" --repo "$SERVER_REPO" --yes --cleanup-tag 2>/dev/null || true
+          gh release delete "$VERSION" --repo "$SERVER_REPO" --yes --cleanup-tag 2>/dev/null || true
 
-          ARGS=(--repo "$SERVER_REPO" --title "NTNH Server $TAG" --notes-file /tmp/release-notes.md)
+          ARGS=(--repo "$SERVER_REPO" --title "NTNH Server $VERSION" --notes-file release-notes.md)
           if [ "$PRERELEASE" = "true" ]; then
             ARGS+=(--prerelease)
           fi
-          gh release create "$TAG" "$ARCHIVE" "$ARCHIVE.sha256" "${ARGS[@]}"
+          gh release create "$VERSION" "$ARCHIVE" "$ARCHIVE.sha256" "${ARGS[@]}"

@@ -207,5 +207,4 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --ref "$TARGET" \
             -f version="$TAG" \
-            -f ref="$TAG" \
             -f prerelease="$PRERELEASE"

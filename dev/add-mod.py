@@ -29,8 +29,7 @@ _spec.loader.exec_module(updater)
 ROOT = updater.ROOT
 SOURCES_FILE = updater.SOURCES_FILE
 MODS = ROOT / "mods"
-CLIENT_ONLY = ROOT / "server" / "client-only.txt"
-SERVER_IGNORE = ROOT / "server" / "packwiz-server.ignore"
+SERVER_IGNORE = ROOT / "server" / "files" / ".packwizignore"
 PACKAGE_RELEASE = ROOT / "dev" / "package-release.py"
 MOD_CREDITS = ROOT / "docs" / "mod-credits.md"
 PACK_AUDIT = ROOT / "docs" / "pack-audit.md"
@@ -661,9 +660,6 @@ def main():
         0 if candidate["side"] == "both" else 1,
     )
     brand = updater.file_brand(Path(candidate["filename"]).stem)
-    pattern = f"mods/{brand}*.jar" if brand else f"mods/{candidate['filename']}"
-    if candidate["side"] == "client":
-        pattern = ask("Pattern for server/client-only.txt", pattern)
 
     credit = ask_credit(candidate["credit"])
 
@@ -675,11 +671,9 @@ def main():
     print(f"  Side:     {candidate['side']}")
     if raw:
         print("  Raw mod:  added to RAW_MODS in dev/package-release.py"
-              + ("" if candidate["side"] == "client" else " and server/packwiz-server.ignore"))
+              + ("" if candidate["side"] == "client" else " and server/files/.packwizignore"))
     else:
         print(f"  Metadata: mods/{slug}.pw.toml (pinned) + packwiz-sources.json")
-    if candidate["side"] == "client":
-        print(f"  Server:   {pattern} added to server/client-only.txt")
     print(f"  Credits:  {credit['name']} | {credit['author']} | {credit['license']}"
           " -> docs/mod-credits.md, docs/pack-audit.md")
     if not confirm("\nAdd it?"):
@@ -696,8 +690,6 @@ def main():
         write_lf(ROOT / metafile, render_metafile(candidate, sha256))
         sources.append(source_entry(candidate, relative, sha256, metafile))
         write_lf(SOURCES_FILE, json.dumps(sources, indent=2) + "\n")
-    if candidate["side"] == "client":
-        add_line(CLIENT_ONLY, pattern, after=r"mods/")
     write_credit(credit, relative)
     print(f"Added {relative}.")
 
