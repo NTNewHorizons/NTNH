@@ -235,6 +235,7 @@
 * Fixed the Moxer sometimes voiding the wrong isotope
 * Fixed fluids being duplicated or lost when using NTM fluid containers on tanks from other mods
 * Fixed a crash when using tab completion in chat
+* Fixed nothing
 
 
 
