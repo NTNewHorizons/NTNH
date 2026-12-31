@@ -40,4 +40,22 @@ if [ -z "${JVM_OPTS+set}" ] && [ -f server-args.txt ]; then
 fi
 
 echo "Starting NTNH Server on Java $VERSION"
-exec java $JVM_OPTS "${ARGS[@]}" -jar "$JAR" nogui
+
+# Killing Java (docker stop, systemd, Ctrl+C) does not save the world, so turn
+# those signals into the "stop" command. The console still works through cat.
+PIPE="$(mktemp -u)"
+mkfifo "$PIPE"
+exec 3<> "$PIPE"
+rm "$PIPE"
+cat <&0 >&3 &
+CONSOLE=$!
+(trap '' TERM INT; exec java $JVM_OPTS "${ARGS[@]}" -jar "$JAR" nogui) <&3 &
+SERVER=$!
+trap 'echo stop >&3' TERM INT
+
+CODE=0
+while kill -0 "$SERVER" 2>/dev/null; do
+    wait "$SERVER" && CODE=0 || CODE=$?
+done
+kill "$CONSOLE" 2>/dev/null || true
+exit "$CODE"
