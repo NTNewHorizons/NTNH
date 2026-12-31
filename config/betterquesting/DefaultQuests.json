@@ -9807,7 +9807,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§cWelcome to Nuclear Tech: New Horizons!§r\n\nThis modpack is §cHARD§r and constantly gets updates, so be ready to get your ass beaten. Please read the following information before starting out.\n\n§b1) Read the quests - they answer most questions. Check the questbook before asking. Non-English translations are community-made and may be incomplete or inaccurate. Check out this website if you want to contribute - [url]https://translate.ntnewhorizons.com[/url]\n\n2) While questbook tries to have as much info as possible, there is also a guidebook developing! A wiki that is always with you, can be opened by a keybind (G by default).\n\n3) Remember to Claim your base and Chunkload your reactors using Server Utilities (from the inventory).\n\n4) If shaders are glitching out try to use fancy textures.\n\n5) If you are encountering any rendering problems, try to scroll around in NEI.\n\n6) If you are playing with friends, make sure to invite them in your BetterQuesting Party as to share progression and rewards.\n7) The entire game can be completed in §6Martian mode§r! If you notice any gaps in the progression or logic, please post in the #help channel on the NTNH Discord server.\n",
+          "desc:8": "§cWelcome to Nuclear Tech: New Horizons!§r\n\nThis modpack is §cHARD§r and constantly gets updates, so be ready to get your ass beaten. Please read the following information before starting out.\n\n§b1) Read the quests - they answer most questions. Check the questbook before asking. Non-English translations are community-made and may be incomplete or inaccurate. Check out this website if you want to contribute - [url]https://translate.ntnewhorizons.com[/url]\n\n2) While questbook tries to have as much info as possible, there is also a guidebook developing! A wiki that is always with you, can be opened by a keybind (G by default).\n\n3) Remember to Claim your base and Chunkload your reactors using Server Utilities (from the inventory).\n\n4) If shaders are glitching out try to use fancy textures.\n\n5) If you are encountering any rendering problems, try to scroll around in NEI.\n\n6) If you are playing with friends, make sure to invite them in your BetterQuesting Party as to share progression and rewards.\n7) The entire game can be completed in §6Martian mode§r§b! If you notice any gaps in the progression or logic, please post in the #help channel on the NTNH Discord server.\n",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -10516,13 +10516,13 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "Welcome to the Stone Age. This stage covers the essential survival mechanics you will need to progress, as well as several changes made to vanilla Minecraft that affect how you play from the very beginning.\n\nWork through the quests in this chapter to get up to speed before moving on.\n\n§2Complete these quests before progressing - later stages assume you know this material.§r",
+          "desc:8": "Welcome to the Stone Age. Vanilla shortcuts don\u0027t work here: you can\u0027t punch a tree, craft a wooden pickaxe or put 8 cobblestone together into a furnace.\n\nYou will go through stone, clay, copper and bronze, and get out of here with your first iron ingot. The side quests explain what can kill you on the way.\n\n§2If you don\u0027t know how something is made, look it up in NEI. The \"In the World\" page shows what is done without any crafting grid.§r",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 0,
             "OreDict:8": "",
-            "id:8": "minecraft:cobblestone"
+            "id:8": "primordium:rock"
           },
           "isMain:1": 1,
           "isSilent:1": 0,
@@ -11408,8 +11408,8 @@
     "116:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 6107657297413227965,
-          "questIDLow:4": -5024519252989972104
+          "questIDHigh:4": 576884900218224660,
+          "questIDLow:4": -5968809463241953077
         }
       },
       "properties:10": {
@@ -18229,8 +18229,8 @@
     "183:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -7018651477296855465,
-          "questIDLow:4": -8725395520225007410
+          "questIDHigh:4": 8210029682397105281,
+          "questIDLow:4": -7292245397308826679
         }
       },
       "properties:10": {
@@ -18245,7 +18245,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§3Anvils§r are a tiered crafting station that allows for the creation of various machines, structures, and items in some cases. There are multiple tiers of anvils with greater anvil tier primarily corresponding to a greater quantity of recipes being available. The top slots are for smithing, the bottom section for construction.",
+          "desc:8": "§3Anvils§r are a tiered crafting station that allows for the creation of various machines, structures, and items in some cases. There are multiple tiers of anvils with greater anvil tier primarily corresponding to a greater quantity of recipes being available. The top slots are for smithing, the bottom section for construction.\n\nThis is NTM\u0027s own anvil, for machines and not for hot metal. The first one costs 15 iron or lead ingots.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -18345,8 +18345,8 @@
     "184:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 0,
-          "questIDLow:4": 3
+          "questIDHigh:4": -7018651477296855465,
+          "questIDLow:4": -8725395520225007410
         }
       },
       "properties:10": {
@@ -18361,7 +18361,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §3Presses§r are machines that can be used to make §6Plates§r, §6Wires§r, §6Circuits§r, §6Bullet Casings§r as well as §6Compressing§r non-smeltable powders back into their normal form. The burner press burns solid fuel like coal to run.\n\nEvery press operation needs a §6Stamp§r in the top slot. Stamps start out as §6Flat Stamps§r, which are turned into §6Plate§r, §6Wire§r or §6Circuit Stamps§r of the same material on an §3Anvil§r. Stone and iron stamps can be converted on the basic anvil, steel, titanium and obsidian stamps need the steel anvil.\n\nStamps lose durability with every use. Stone stamps break very quickly and are only worth it for your first few plates, iron stamps are the sensible starting point, and steel or obsidian stamps last much longer. Keep a spare stamp next to the press: a broken stamp silently stops an automated line.\n\n§2A preheater can be placed next to the Burner Press to increase its speed.",
+          "desc:8": "The §3Presses§r are machines that can be used to make §6Plates§r, §6Wires§r, §6Circuits§r, §6Bullet Casings§r as well as §6Compressing§r non-smeltable powders back into their normal form. The burner press burns solid fuel like coal to run.\n\nIt takes 3 §6Iron Sheets§r. For each one, weld 2 hot iron ingots into a §6Double Ingot§r and hammer it on your §3Bronze Anvil§r. Once the press is running, a §6Flat Stamp§r turns one bloom into 2 iron ingots. A §6Plate Stamp§r turns a welded double ingot of copper, bronze, iron or steel into one sheet. Feed it a single ingot to make a regular NTM plate.\n\nEvery press operation needs a §6Stamp§r in the top slot. Stamps start out as §6Flat Stamps§r, which are turned into §6Plate§r, §6Wire§r or §6Circuit Stamps§r of the same material on an §3Anvil§r. Stone and iron stamps can be converted on the basic anvil, steel, titanium and obsidian stamps need the steel anvil.\n\nStamps lose durability with every use. Stone stamps break very quickly and are only worth it for your first few plates, iron stamps are the sensible starting point, and steel or obsidian stamps last much longer. Keep a spare stamp next to the press: a broken stamp silently stops an automated line.\n\n§2A preheater can be placed next to the Burner Press to increase its speed.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -34505,8 +34505,8 @@
     "340:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
         }
       },
       "properties:10": {
@@ -34784,8 +34784,8 @@
     "342:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
         }
       },
       "properties:10": {
@@ -38987,8 +38987,8 @@
     "385:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -1480799430013988952,
-          "questIDLow:4": -7026261729308851187
+          "questIDHigh:4": -4832590744995078304,
+          "questIDLow:4": 1114628228284457731
         }
       },
       "properties:10": {
@@ -39003,19 +39003,19 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§6Flint Tools§r are required to obtain first wood and stone. Break some tree leaves and get saplings, to recraft them into sticks.\n\nAxes automatically break tree blocks from top to bottom to prevent floating trees. Hold Shift to disable this and break blocks normally.",
+          "desc:8": "No fire of yours can melt iron ore, but a §3Bloomery§r turns it into a §6Bloom§r.\n\n1. Place the bloomery and build a stone chimney right behind it: one block of air inside, stone on the other sides and below. It can be up to 3 blocks high.\n2. Throw iron ore and charcoal in from the top, one charcoal per ore. Each level takes 8 of both.\n3. Right-click the bloomery with a lit torch and wait 5 minutes.\n\nThe blooms fall out in front of it. Each bloom makes 2 iron ingots. Work it on a §3Bronze Anvil§r now, or use a flat stamp in the §3Burner Press§r once you have one.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 0,
             "OreDict:8": "",
-            "id:8": "imc:item_flint_pick"
+            "id:8": "primordium:bloomery"
           },
           "isMain:1": 1,
           "isSilent:1": 0,
           "is_final:1": 0,
           "lockedProgress:1": 0,
-          "name:8": "Flint Tools",
+          "name:8": "Bloomery",
           "notification_duration:5": -1.0,
           "notification_effect:3": -1,
           "notification_fade_in:5": -1.0,
@@ -39044,23 +39044,9 @@
           "visibility:8": "NORMAL"
         }
       },
-      "questIDHigh:4": 1700094336438977605,
-      "questIDLow:4": -6991072747442481306,
-      "rewards:9": {
-        "0:10": {
-          "ignoreDisabled:1": 0,
-          "index:3": 0,
-          "rewardID:8": "bq_standard:item",
-          "rewards:9": {
-            "0:10": {
-              "Count:3": 1,
-              "Damage:2": 10,
-              "OreDict:8": "",
-              "id:8": "enhancedlootbags:lootbag"
-            }
-          }
-        }
-      },
+      "questIDHigh:4": -9057858770117904985,
+      "questIDLow:4": -2945993287660433687,
+      "rewards:9": {},
       "tasks:9": {
         "0:10": {
           "autoConsume:1": 0,
@@ -39075,34 +39061,16 @@
               "Count:3": 1,
               "Damage:2": 0,
               "OreDict:8": "",
-              "id:8": "imc:item_flint_pick"
+              "id:8": "primordium:bloomery"
             },
             "1:10": {
               "Count:3": 1,
               "Damage:2": 0,
               "OreDict:8": "",
-              "id:8": "imc:item_flint_hatchet"
+              "id:8": "primordium:bloom"
             }
           },
           "taskID:8": "bq_standard:retrieval"
-        },
-        "1:10": {
-          "autoConsume:1": 0,
-          "consume:1": 0,
-          "groupDetect:1": 0,
-          "ignoreNBT:1": 1,
-          "index:3": 1,
-          "partialMatch:1": 1,
-          "requireOnlyOneItem:1": 0,
-          "requiredItems:9": {
-            "0:10": {
-              "Count:3": 1,
-              "Damage:2": 0,
-              "OreDict:8": "",
-              "id:8": "imc:item_flint_spade"
-            }
-          },
-          "taskID:8": "bq_standard:optional_retrieval"
         }
       }
     },
@@ -39239,7 +39207,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "Your first steel should go into tools. NTM tools are more than a durability upgrade: they carry §6abilities§r. The steel pickaxe comes with §6Vein Miner§r, which breaks a whole connected ore vein at once.\n\nLater tools have several abilities at the same time - see §6Tool Abilities§r for how to switch and combine them.\n\nSteel armor is a simple but solid upgrade over iron for the early game.",
+          "desc:8": "Your first steel should go into tools. NTM tools are more than a durability upgrade: they carry §6abilities§r. The steel pickaxe comes with §6Vein Miner§r, which breaks a whole connected ore vein at once.\n\nLater tools have several abilities at the same time - see §6Tool Abilities§r for how to switch and combine them.\n\nThis is the easy way: a few ingots, some sticks and you\u0027re done. Tinkers tools take longer to build, but they can be repaired and modified, and NTM\u0027s metals and machine upgrades work in them too.\n\nSteel armor is a simple but solid upgrade over iron for the early game.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -39825,7 +39793,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§dHunger Overhaul§r makes hunger a genuine threat rather than a mild inconvenience.\n\nHunger now drains passively over time, even while idle. Reaching zero kills you instantly. Low hunger inflicts slowness, weakness, and reduced mining speed before that point. Eating grants a §6Well Fed§r effect that boosts health regeneration - the larger the meal, the longer it lasts.\n\nFood values are re-balanced by meal size. Raw ingredients restore very little; prepared meals restore substantially more. Larger meals take longer to eat and stack less in your inventory.\n\nCrops only grow during daytime and take much longer to mature. Wood and stone hoes are removed - you need at least an iron hoe to till soil. Farmland must be placed adjacent to water or it will not function.\n\n§dSpice of Life: Carrot Edition§r rewards dietary variety. Each unique food eaten for the first time permanently increases your maximum health. Eating the same food repeatedly provides no bonus.\n\n§2The more diverse your diet, the more hearts you have - build a varied farm as early as possible.§r",
+          "desc:8": "§dHunger Overhaul§r makes hunger a genuine threat rather than a mild inconvenience.\n\nHunger now drains passively over time, even while idle. Reaching zero kills you instantly. Low hunger inflicts slowness, weakness, and reduced mining speed before that point. Eating grants a §6Well Fed§r effect that boosts health regeneration - the larger the meal, the longer it lasts.\n\nFood values are re-balanced by meal size. Raw ingredients restore very little; prepared meals restore substantially more. Larger meals take longer to eat and stack less in your inventory.\n\nCrops only grow during daytime and take much longer to mature. Vanilla wood and stone hoes are removed - knap a stone hoe instead, it tills just fine but breaks quickly. Farmland must be placed adjacent to water or it will not function.\n\n§dSpice of Life: Carrot Edition§r rewards dietary variety. Each unique food eaten for the first time permanently increases your maximum health. Eating the same food repeatedly provides no bonus.\n\n§2The more diverse your diet, the more hearts you have - build a varied farm as early as possible.§r",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -41437,8 +41405,8 @@
     "409:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -7018651477296855465,
-          "questIDLow:4": -8725395520225007410
+          "questIDHigh:4": 0,
+          "questIDLow:4": 4
         }
       },
       "properties:10": {
@@ -41511,7 +41479,7 @@
               "Count:3": 1,
               "Damage:2": 0,
               "OreDict:8": "",
-              "id:8": "hbm:tile.crate_steel"
+              "id:8": "hbm:tile.crate_iron"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -41529,7 +41497,7 @@
               "Count:3": 1,
               "Damage:2": 0,
               "OreDict:8": "",
-              "id:8": "hbm:tile.crate_iron"
+              "id:8": "hbm:tile.crate_steel"
             }
           },
           "taskID:8": "bq_standard:optional_retrieval"
@@ -52297,7 +52265,8 @@
         },
         "1:10": {
           "questIDHigh:4": -6589747009032694572,
-          "questIDLow:4": 5569648398643347953
+          "questIDLow:4": 5569648398643347953,
+          "type:1": 1
         }
       },
       "properties:10": {
@@ -57596,8 +57565,8 @@
     "571:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 6107657297413227965,
-          "questIDLow:4": -5024519252989972104
+          "questIDHigh:4": 0,
+          "questIDLow:4": 133
         }
       },
       "properties:10": {
@@ -60702,8 +60671,8 @@
     "600:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 8210029682397105281,
-          "questIDLow:4": -7292245397308826679
+          "questIDHigh:4": 8074853537679558018,
+          "questIDLow:4": -7963164589498473551
         }
       },
       "properties:10": {
@@ -60718,7 +60687,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "In §6NTNH§r, ore generation is §ocompletely§r overhauled. Most NTM ores spawn in large veins placed by the Custom Ore Generation mod. The Guide Book table lists their heights, along with §6Tin§r, §6Ruby§r, §6Sapphire§r and §6Peridot§r from §3Project Red§r. If you don\u0027t like it, disable the Custom Ore Generation mod and configure ore generation in hbm.cfg.\n\nBesides the veins, the ground hides:\n\n- §6Resource layers§r - big patches of §6Hematite§r, §6Malachite§r and §6Bauxite§r (iron, copper and aluminium in bulk), plus §6Limestone§r veins.\n- §6Sulfur caves§r with pools of sulfuric acid, and §6asbestos caves§r full of Chrysotile. Wear a mask there.\n- §6Gas pockets§r between Y 30 and 40. §cFlammable gas§r ignites from torches, §cexplosive gas§r blows up.\n- §6Tar Sand§r fields and radioactive §6Sellafite§r craters in deserts.",
+          "desc:8": "In §6NTNH§r, ore generation is §ocompletely§r overhauled. Most NTM ores spawn in large veins placed by the Custom Ore Generation mod. The Guide Book table lists their heights, along with §6Tin§r, §6Ruby§r, §6Sapphire§r and §6Peridot§r from §3Project Red§r. If you don\u0027t like it, disable the Custom Ore Generation mod and configure ore generation in hbm.cfg.\n\nFound a §6Small Ore§r pebble on the surface? Mark the spot. A rich deposit of that ore lies directly under it. A regular vein of the same ore can be in the way.\n\nBesides the veins, the ground hides:\n\n- §6Resource layers§r - big patches of §6Hematite§r, §6Malachite§r and §6Bauxite§r (iron, copper and aluminium in bulk), plus §6Limestone§r veins.\n- §6Sulfur caves§r with pools of sulfuric acid, and §6asbestos caves§r full of Chrysotile. Wear a mask there.\n- §6Gas pockets§r between Y 30 and 40. §cFlammable gas§r ignites from torches, §cexplosive gas§r blows up.\n- §6Tar Sand§r fields and radioactive §6Sellafite§r craters in deserts.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -67342,8 +67311,8 @@
     "667:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -1480799430013988952,
-          "questIDLow:4": -7026261729308851187
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228
         }
       },
       "properties:10": {
@@ -67426,8 +67395,8 @@
     "668:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -7018651477296855465,
-          "questIDLow:4": -8725395520225007410
+          "questIDHigh:4": 8210029682397105281,
+          "questIDLow:4": -7292245397308826679
         }
       },
       "properties:10": {
@@ -67442,7 +67411,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §3Smeltery§r is your first real metalworks, long before NTM\u0027s own crucible.\n\n1. Craft §6Grout§r from clay, sand and gravel and fire it in a furnace into §6Seared Bricks§r.\n2. Lay a 3x3 floor of §6Seared Bricks§r blocks and build a ring of them around the space above it. The ring holds the §3Smeltery Controller§r, at least one §3Seared Tank§r and §3Smeltery Drains§r. More rings make it taller.\n3. Fill the tank with §bLava§r. An Ex Nihilo §3Crucible§r makes it from cobblestone.\n4. Put a §3Seared Faucet§r on a drain and a §3Casting Table§r or §3Casting Basin§r under it.\n\nIn this pack every ore melts into §eone§r ingot, from any mod: multiplying ores is the job of NTM\u0027s ore processing. Tinkers\u0027 copper, aluminium, steel and cobalt are replaced by NTM\u0027s, so the smeltery casts NTM ingots.\n\nThere is more Tinker\u0027s Construct content! See \"Tinker\u0027s Construct\" questline for more! (spoiler - that thing is super-useful)",
+          "desc:8": "The §3Smeltery§r is your first real metalworks, long before NTM\u0027s own crucible. It also melts iron ore, which a normal furnace can\u0027t.\n\n1. Craft §6Grout§r from clay, sand and gravel and fire it in a furnace into §6Seared Bricks§r.\n2. Lay a 3x3 floor of §6Seared Bricks§r blocks and build a ring of them around the space above it. The ring holds the §3Smeltery Controller§r, at least one §3Seared Tank§r and §3Smeltery Drains§r. More rings make it taller.\n3. Fill the tank with §bLava§r. An Ex Nihilo §3Crucible§r makes it from cobblestone.\n4. Put a §3Seared Faucet§r on a drain and a §3Casting Table§r or §3Casting Basin§r under it.\n\nIn this pack every ore melts into §eone§r ingot, from any mod: multiplying ores is the job of NTM\u0027s ore processing. Tinkers\u0027 copper, aluminium, steel and cobalt are replaced by NTM\u0027s, so the smeltery casts NTM ingots.\n\nThere is more Tinker\u0027s Construct content! See \"Tinker\u0027s Construct\" questline for more! (spoiler - that thing is super-useful)",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -72214,8 +72183,8 @@
     "713:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306
+          "questIDHigh:4": -7124390086227678128,
+          "questIDLow:4": -3441594591993856838
         }
       },
       "properties:10": {
@@ -72230,7 +72199,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "Flint only gets you so far. Every base starts with two blocks: a §3Crafting Table§r and a §3Furnace§r.\n\nThe furnace is your workhorse for now:\n- smelts ores and sieve finds into ingots\n- cooks food, which fills you up far more than raw ingredients\n- turns logs into §6Charcoal§r, a fuel when coal is scarce\n- fires §6Grout§r into §6Seared Bricks§r for the Tinkers\u0027 smeltery\n\nWhere to go next:\n- §3Better Furnaces§r - faster furnaces from NTM and Et Futurum\n- §3Tool Workshop§r - modular Tinkers\u0027 tools, a big step up from flint\n- §3Ore Generation System§r - where the metals are\n\n§2Keep a stack of charcoal handy - you will burn a lot of it before you get to proper power.§r",
+          "desc:8": "8 cobblestone and one of those iron ingots you worked so hard for. The §3Furnace§r is not hot enough for iron ore though, so keep the bloomery for now. For faster smelting later, see §3Better Furnaces§r. A §3Smeltery§r also handles iron and can cast tools and blocks.\n\nWhat your furnace can do:\n- cooks food, which fills you up far more than raw ingredients\n- turns logs into §6Charcoal§r without any digging\n- fires §6Grout§r into §6Seared Bricks§r for the Tinkers\u0027 smeltery\n\n§2Keep a stack of charcoal handy - you will burn a lot of it before you get to proper power.§r",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -72242,7 +72211,7 @@
           "isSilent:1": 0,
           "is_final:1": 0,
           "lockedProgress:1": 0,
-          "name:8": "Basic Needs",
+          "name:8": "Finally, a Furnace",
           "notification_duration:5": -1.0,
           "notification_effect:3": -1,
           "notification_fade_in:5": -1.0,
@@ -72289,12 +72258,6 @@
               "Damage:2": 0,
               "OreDict:8": "",
               "id:8": "minecraft:furnace"
-            },
-            "1:10": {
-              "Count:3": 1,
-              "Damage:2": 0,
-              "OreDict:8": "",
-              "id:8": "minecraft:crafting_table"
             }
           },
           "taskID:8": "bq_standard:retrieval"
@@ -76844,7 +76807,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §3Bricked Furnace§r is almost the same as the vanilla furnace, but it can smelt construction materials faster, such as §6Sand§r and §6Cobblestone§r being smelted at double the speed. §6Clay§r can be smelted at §equadruple§r the speed, which means that making a full brick block can be done within a vanilla furnace operation. It can also make §6Charcoal§r at double the speed. It can also collect Ashes from burnt fuel.\n\nThe §3Iron Furnace§r has the base smelting speed §e20%§r faster than the vanilla furnace, which means it can complete an operation within 8 seconds instead of 10 seconds. Besides being able to smelt faster, it consumes fuel only during operation, so the fuel is never wasted. It also has burn time bonuses for various kinds of fuel, ranging from §e+25%§r for lignite to §e+100%§r for solid fuel.\n\n§dEt Futurum Requiem§r also backports modern furnaces, such as the §3Smoker§r, which cooks food faster, and the §3Blast Furnace§r, which smelts ores faster. Note: this is not the NTM §3Blast Furnace§r alloy furnace.",
+          "desc:8": "The §3Bricked Furnace§r is almost the same as the vanilla furnace, but it can smelt construction materials faster, such as §6Sand§r and §6Cobblestone§r being smelted at double the speed. §6Clay§r can be smelted at §equadruple§r the speed, which means that making a full brick block can be done within a vanilla furnace operation. It can also make §6Charcoal§r at double the speed. It can also collect Ashes from burnt fuel. Iron ore is still too much for it.\n\nThe §3Iron Furnace§r is hot enough for iron ore, and smelts it one ingot at a time. It has the base smelting speed §e20%§r faster than the vanilla furnace, which means it can complete an operation within 8 seconds instead of 10 seconds. Besides being able to smelt faster, it consumes fuel only during operation, so the fuel is never wasted. It also has burn time bonuses for various kinds of fuel, ranging from §e+25%§r for lignite to §e+100%§r for solid fuel.\n\n§dEt Futurum Requiem§r also backports modern furnaces, such as the §3Smoker§r, which cooks food faster, and the §3Blast Furnace§r, which smelts ores faster, iron too. NTM\u0027s §3Blast Furnace§r is a separate machine for alloys.\n\nBoth ore furnaces take a regular furnace and 5 §6Iron Sheets§r. Smelt clay or cook food while your next batch of blooms is going. A bloom still gives 2 ingots per ore.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -79135,8 +79098,8 @@
     "778:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 6107657297413227965,
-          "questIDLow:4": -5024519252989972104
+          "questIDHigh:4": -7018651477296855465,
+          "questIDLow:4": -8725395520225007410
         }
       },
       "properties:10": {
@@ -82404,8 +82367,8 @@
     "807:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -1480799430013988952,
-          "questIDLow:4": -7026261729308851187
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228
         }
       },
       "properties:10": {
@@ -87641,8 +87604,8 @@
     "860:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 6107657297413227965,
-          "questIDLow:4": -5024519252989972104
+          "questIDHigh:4": 0,
+          "questIDLow:4": 3
         }
       },
       "properties:10": {
@@ -87657,7 +87620,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "The §6Stone Age§r is behind you - welcome to the Metal Age!\n\nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.\n\nYour next goal is the §6Anvil§r - many NTM machines and parts are made on it. Build a Tinkers\u0027 §3Smeltery§r as well: NTM\u0027s firebricks come from it.",
+          "desc:8": "The §6Stone Age§r is behind you - welcome to the Metal Age!\n\nOther chapters now have quests for you as well: §3Kill All the Things§r, §3Building and Decorating§r, §3Arsenal§r, §3Applied Energistics 2§r and §3Tips and Tricks§r. Check the chapter list.\n\nThis chapter is done. Your next goal is the §3Burner Press§r in the §3LV1 - Early Game§r chapter. If you skipped the Tinkers\u0027 §3Smeltery§r, build it soon: NTM\u0027s firebricks come from it.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -89858,7 +89821,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "A §6Pickaxe§r is a head, a rod and a binding. The head sets the mining level and speed, the rod changes the durability, and each part adds its material\u0027s properties. Hover over a tool to see its stats.\n\nTinkers tools do not disappear when they break: a broken tool just stops working until you repair it in the §3Tool Station§r with the material of its head.\n\nMining levels go §7Stone§r, Iron, §4Redstone§r, §dObsidian§r, §9Cobalt§r and §5Manyullyn§r. NTM adds two more on top: §bSchrabidium§r and §3Dineutronium§r.",
+          "desc:8": "A §6Pickaxe§r is a head, a rod and a binding. The head sets the mining level and speed, the rod changes the durability, and each part adds its material\u0027s properties. Hover over a tool to see its stats.\n\nTinkers tools do not disappear when they break: a broken tool just stops working until you repair it in the §3Tool Station§r with the material of its head. They take more work than NTM\u0027s tools, but you can keep improving them with modifiers, and later build them from NTM\u0027s own metals.\n\nMining levels go §7Stone§r, Iron, §4Redstone§r, §dObsidian§r, §9Cobalt§r and §5Manyullyn§r. NTM adds two more on top: §bSchrabidium§r and §3Dineutronium§r.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -100560,8 +100523,8 @@
     "987:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306
+          "questIDHigh:4": 8210029682397105281,
+          "questIDLow:4": -7292245397308826679
         }
       },
       "properties:10": {
@@ -103537,8 +103500,8 @@
     "1018:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228
         }
       },
       "properties:10": {
@@ -106519,8 +106482,8 @@
     "1031:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": 8210029682397105281,
-          "questIDLow:4": -7292245397308826679
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
         }
       },
       "properties:10": {
@@ -106535,7 +106498,7 @@
             "id:8": "minecraft:stick"
           },
           "countAsQuest:1": 1,
-          "desc:8": "§3Tinkers\u0027 Construct§r builds tools from parts, and every part can be made of a different material. Three tables make up the workshop:\n- §3Stencil Table§r - cuts a §6Blank Pattern§r into the shape of a part.\n- §3Part Builder§r - turns a pattern and a material (wood, stone, flint, bone, cactus...) into a part.\n- §3Tool Station§r - puts the parts together into a tool.\n\nThe §3Pattern Chest§r keeps all your patterns in one place. The §6Materials and You§r book you spawned with explains the basics.\n\nIn this pack metal parts cannot be made in the Part Builder: they are cast in the §3Smeltery§r.",
+          "desc:8": "§3Tinkers\u0027 Construct§r builds tools from parts, and every part can be made of a different material. Three tables make up the workshop:\n- §3Stencil Table§r - cuts a §6Blank Pattern§r into the shape of a part.\n- §3Part Builder§r - turns a pattern and a material (wood, stone, flint, bone, cactus...) into a part.\n- §3Tool Station§r - puts the parts together into a tool.\n\nThe Part Builder costs a §6Copper Ingot§r here, so there are no Tinkers tools before your first copper.\n\nThe §3Pattern Chest§r keeps all your patterns in one place. The §6Materials and You§r book you spawned with explains the basics.\n\nIn this pack metal parts cannot be made in the Part Builder: they are cast in the §3Smeltery§r. Until you have one, use your own heads: copper and iron ones for pickaxes, axes, shovels and swords fit the Tool Station as they are.",
           "globalShare:1": 0,
           "icon:10": {
             "Count:3": 1,
@@ -106997,8 +106960,8 @@
     "1036:10": {
       "preRequisites:9": {
         "0:10": {
-          "questIDHigh:4": -1480799430013988952,
-          "questIDLow:4": -7026261729308851187
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228
         }
       },
       "properties:10": {
@@ -107267,11 +107230,1827 @@
           "taskID:8": "bq_standard:checkbox"
         }
       }
+    },
+    "1039:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 1217466456824941868,
+          "questIDLow:4": -4317337903458237583
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Firestarter taking too many tries? Craft a §6Bow Drill§r from a stick, 2 cordage and a stone knife. It catches more often and lasts five times longer. Three straw make 2 cordage.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:bow_drill"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Bow Drill",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 6122510852290600871,
+      "questIDLow:4": -5557454166445902922,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:bow_drill"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1040:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Copper is too soft for iron. Mix it with tin right in the §6Small Vessel§r: 9 parts copper to 1 part tin. For example, 36 small copper ores and 4 small tin ores give 10 ingots. Heat the vessel in the forge. If the mix is wrong, it won\u0027t melt.\n\nYou need 22 ingots for the next steps, so go to that copper vein with your new pickaxe. An §6Ingot Mold§r makes ingots.\n\nA §6Bronze Pickaxe§r is also worth it, because it mines redstone.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:pickaxe_bronze"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Bronze Age",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -6228436931326501001,
+      "questIDLow:4": 2437868306667018738,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 14,
+              "OreDict:8": "ingotBronze",
+              "id:8": "TConstruct:materials"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        },
+        "1:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 1,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:pickaxe_bronze"
+            }
+          },
+          "taskID:8": "bq_standard:optional_retrieval"
+        }
+      }
+    },
+    "1041:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -13678292057017264,
+          "questIDLow:4": 7920579975592221560
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Stone can\u0027t take the hits that iron needs. A §3Bronze Anvil§r can, and it costs 7 §6Double Bronze Ingots§r.\n\nIt is also where you hammer hot bronze into armor and other parts that can\u0027t be cast.\n\nHow to forge:\n1. Heat the metal, put it on the anvil together with a hammer and pick what to make.\n2. Every button moves the pointer left or right. Bring it exactly to the target.\n3. Your last two moves have to be the ones shown at the top.\n\nTool heads can be forged too, and they come out better than cast ones. The fewer moves you make, the higher the quality: a §6Perfectly Forged§r tool lasts 50% longer and digs 20% faster.\n\n§2The target for each item never changes in your world, so remember the moves that worked.§r",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:anvil_bronze"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Bronze Anvil",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -4832590744995078304,
+      "questIDLow:4": 1114628228284457731,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:anvil_bronze"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1042:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Drop 3 sticks and a log on the ground and hold right-click on that spot with a §6Firestarter§r. It doesn\u0027t always work on the first try. Five pieces of straw in the pile make sure that it does.\n\nThe §3Campfire§r burns up to 4 logs. Food cooks in it, and a stick turns into 2 §6Primitive Torches§r.\n\nRight-click an unlit campfire with a lit torch to get it going again. The same trick works on a charcoal forge, a bloomery or a burnt-out torch.\n\n§2Primitive torches burn out after 3 days, so don\u0027t light your whole base with them.§r",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:campfire"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Campfire",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 1217466456824941868,
+      "questIDLow:4": -4317337903458237583,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:firestarter"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:torch"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1043:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 280117383498890613,
+          "questIDLow:4": -2142429184262059123
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Pam\u0027s kitchen tools need iron, but you want to eat now. Hang a §6Cooking Pot§r over the §3Campfire§r: it cooks the pot, saucepan and skillet recipes that have up to 5 ingredients.\n\nMany of them need water. Fill a §6Jug§r at any water and pour it into the pot. A jug also gives §6Fresh Water§r in the crafting grid, and any of the knapped or cast knives works as a cutting board.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:pot"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Campfire Cooking",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -2196807152391506935,
+      "questIDLow:4": 8874305160448388086,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:pot"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:jug"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1044:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -6740309365351262214,
+          "questIDLow:4": -8967198299155624729
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "You don\u0027t need the pit kiln for metal anymore. The §3Charcoal Forge§r melts copper, tin and bronze, and later it will heat metal for the anvil. It gets to 1350 C, a campfire only gets to 730 C.\n\nDig a hole one block deep and line it with stone or cobblestone, the floor too. Dirt can\u0027t take the heat. Pile up at least 7 charcoal in it and right-click with a lit torch to light it. The forge does not disappear like the pits do: when the fuel runs out, add more and light it again.\n\nRight-click it to open:\n- the slots with a coal icon are for charcoal\n- the 5 slots above them are for what you want to heat\n- the 4 slots on the right are for empty molds. Small ores, ores and ingots melt right into them, but only when one slot has enough metal for the whole mold\n\nA §6Small Vessel§r melts in the forge too. Take it out and pour it yourself, the same way as before.\n\n§3Bellows§r next to the forge add another 400 C, but burn the fuel faster. They need leather, so come back for them later.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:bellows"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Charcoal Forge",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 4607922834847872677,
+      "questIDLow:4": 4681319528110773109,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "taskID:8": "bq_standard:checkbox"
+        },
+        "1:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 1,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:bellows"
+            }
+          },
+          "taskID:8": "bq_standard:optional_retrieval"
+        }
+      }
+    },
+    "1045:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 8074853537679558018,
+          "questIDLow:4": -7963164589498473551
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "You don\u0027t have a furnace yet, so charcoal is made the old way. Sneak-right-click the ground with logs to make a §6Log Pile§r, one pile holds 16.\n\nCover it with dirt or stone on every side but one, light it there and close the gap within 20 seconds. If air gets in for longer, the logs just burn away. After 5 minutes dig out the charcoal: you get 4 to 8 from a full pile.\n\nCharcoal and a stick make normal §6Torches§r, and those don\u0027t burn out.\n\n§2Several piles next to each other light up together.§r",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 1,
+            "OreDict:8": "",
+            "id:8": "minecraft:coal"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Charcoal Pit",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -6740309365351262214,
+      "questIDLow:4": -8967198299155624729,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 16,
+              "Damage:2": 1,
+              "OreDict:8": "",
+              "id:8": "minecraft:coal"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1046:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -6332929714028997918,
+          "questIDLow:4": 1209143861202290660
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Time to cast your first metal:\n\n1. Right-click the §6Small Vessel§r and put the copper ore in.\n2. Fire the vessel in a pit kiln, the same way as clay.\n3. Right-click the vessel again and put a §6Pickaxe Mold§r inside, the copper pours in.\n4. Let the mold cool down, then right-click to take the head out and craft it with a stick.\n\nStay close to the kiln! Copper is liquid for only about half a minute after it burns out. If it sets, just fire the vessel again. You can right-click it and add more ore first, so leftovers don\u0027t go to waste.\n\nThe §6Copper Pickaxe§r mines copper and iron ore, but not redstone. It\u0027s weak and won\u0027t last long. Once you have planks, the same head also fits a Tinkers\u0027 §3Tool Station§r and makes a better one.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:pickaxe_copper"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Copper Age",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 8074853537679558018,
+      "questIDLow:4": -7963164589498473551,
+      "rewards:9": {
+        "0:10": {
+          "ignoreDisabled:1": 0,
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 220,
+              "OreDict:8": "",
+              "id:8": "enhancedlootbags:lootbag"
+            }
+          }
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:pickaxe_copper"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1047:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 7393826177143426704,
+          "questIDLow:4": -5800711279727378144
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Cows, sheep, pigs, chickens and horses are either male or female, and they don\u0027t trust you from the start. Sneak-right-click with an empty hand to look at an animal.\n\nFeed it once a day and its familiarity grows. At 10% you can shear a sheep, at 15% you can milk a cow. At 30% a male and a female that stand close to each other will have young ones. The mother carries them for a few days first.\n\nAnimals born at your farm get much tamer than the wild ones.\n\nHorses give meat too, as much as a cow. And cows sometimes drop a §6Cow Horn§r: craft it with a knife and you get a §6Signal Horn§r.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:wheat"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Farm Animals",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 3780750655122056350,
+      "questIDLow:4": -3798275328996553740,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "taskID:8": "bq_standard:checkbox"
+        }
+      }
+    },
+    "1048:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -1480799430013988952,
+          "questIDLow:4": -7026261729308851187
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Punching trees does nothing here, so start with what lies on the ground: §6Loose Rocks§r and §6Sticks§r. Right-click to pick them up.\n\nHold at least 2 rocks and right-click. Chip away pieces until the shape of a tool head is left, it takes one rock. The §6Knapping§r page in NEI shows every shape.\n\nCraft the head together with a stick, and you have a tool. Start with a §6Stone Knife§r: tall grass cut with it gives §6Straw§r, and you will need a lot of that.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:rock"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Knapping",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 3165463396850457802,
+      "questIDLow:4": 5973151828547707836,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 2,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:rock"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:knife_stone"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1049:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Animals drop raw hides instead of leather, and tanning them takes a §3Barrel§r of water (not the Ex Nihilo one) and some patience:\n\n1. Put §6Lime Flux§r in the water to get §bLimewater§r, then soak the §6Raw Hide§r in it.\n2. Craft the soaked hide with a knife to scrape it.\n3. Soak it in clean water.\n4. Soak it in §bTannin§r, which is water with §6Tannin Bark§r. The bark is cut off a log with a knife.\n\nSeal the barrel every time, each soak takes about 7 minutes. A large hide gives 3 leather.\n\nYou don\u0027t have to tan all of them: medium and large hides also make a §6Drum§r. NEI has more instruments. Look up while you play and the notes get higher.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:leather"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Leather",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 3667193343155787177,
+      "questIDLow:4": -2225177854598681032,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:barrel"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:leather"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1050:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 280117383498890613,
+          "questIDLow:4": -2142429184262059123
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "No pickaxe, no ore? Rivers have you covered. Right-click gravel or sand with a §6Pan§r, then hold right-click on water. One load is good for 4 washes and gives small ores of copper, tin and a few other metals.\n\nIf you find a §6Small Ore§r pebble lying on the ground, mark the spot. There\u0027s a rich deposit of the same ore directly underneath, sometimes below a regular vein.\n\n4 §6Small Copper Ore§r make one ingot.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:pan"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Panning",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -6332929714028997918,
+      "questIDLow:4": 1209143861202290660,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:pan"
+            },
+            "1:10": {
+              "Count:3": 4,
+              "Damage:2": 1,
+              "OreDict:8": "",
+              "id:8": "primordium:small_ore"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1051:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 1217466456824941868,
+          "questIDLow:4": -4317337903458237583
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Clay is shaped the same way as rock, but you need 5 §6Clay§r in hand. Make a §6Small Vessel§r and a §6Pickaxe Mold§r, they are useless until fired.\n\n1. Dig a hole one block deep, with solid blocks on every side.\n2. Sneak-right-click the bottom with the clay pieces, up to 4 fit.\n3. Add 8 straw, then 8 logs.\n4. Light it with the firestarter and keep the block above free.\n\nIt burns for 2 minutes. The kiln takes 4 pieces for the same fuel, so fill it.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:vessel"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Pit Kiln",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 280117383498890613,
+      "questIDLow:4": -2142429184262059123,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:vessel"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 1,
+              "OreDict:8": "",
+              "id:8": "primordium:mold"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        },
+        "1:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 1,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:mold"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 8,
+              "OreDict:8": "",
+              "id:8": "primordium:mold"
+            },
+            "2:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:jug"
+            }
+          },
+          "taskID:8": "bq_standard:optional_retrieval"
+        }
+      }
+    },
+    "1052:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 6107657297413227965,
+          "questIDLow:4": -5024519252989972104
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Right-click the ground or a cave wall with the §6Prospector\u0027s Pick§r, and it tells you which ore is within 12 blocks and how much of it. It reports only one ore at a time, so try a few different blocks. The big layers of §6Hematite§r, §6Malachite§r, §6Bauxite§r and §6Limestone§r don\u0027t show up.\n\nSometimes it finds nothing even when there is something. Picks from better metals are wrong less often.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:propick_copper"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Prospector\u0027s Pick",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -2067414638507535006,
+      "questIDLow:4": 2466305465735212114,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:propick_copper"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1053:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 4607922834847872677,
+          "questIDLow:4": 4681319528110773109
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Logs don\u0027t turn into planks by hand, you need a saw. Cast a §6Copper Saw§r in a §6Saw Mold§r and craft it together with a log.\n\nWith planks you finally get a §3Crafting Table§r, chests, and everything else made of wood.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:saw_copper"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Saw and Planks",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": 5871977961404836297,
+      "questIDLow:4": -9138800926654110501,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:saw_copper"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:crafting_table"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1054:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Tired of panning? The §3Sluice§r does it for you. Place it next to water and fill it with gravel or sand. It finds the same small ores as the pan, only with 3 washes per block instead of 4.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:sluice"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Sluice",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -4911709104599685840,
+      "questIDLow:4": 5222320273685127500,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:sluice"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1055:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -6228436931326501001,
+          "questIDLow:4": 2437868306667018738
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Right-click the top of a stone block with a hammer and it becomes a §3Stone Anvil§r. It must be natural stone, not cobblestone.\n\nHere you weld. Heat two §6Bronze Ingots§r until they glow bright red, then put both on the anvil with a hammer and §6Lime Flux§r, and press the weld button. You get a §6Double Ingot§r.\n\nLime Flux is made from 2 rocks and a hammer. NTM\u0027s §6Flux§r works too.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:anvil_stone"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Stone Anvil",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -13678292057017264,
+      "questIDLow:4": 7920579975592221560,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:flux"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 3,
+              "OreDict:8": "",
+              "id:8": "primordium:double_ingot"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
+    },
+    "1056:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 3165463396850457802,
+          "questIDLow:4": 5973151828547707836
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Logs only break with an axe, so the §6Stone Axe§r is your way to wood. It fells the tree from top to bottom. Hold Shift to break single blocks.\n\nThe §6Stone Hammer§r splits logs into sticks for now, but later it does all of your smithing.\n\nThere is no stone pickaxe. Your first pickaxe will be a copper one.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:axe_stone"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Stone Tools",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -680092926773773418,
+      "questIDLow:4": 4913548641228270228,
+      "rewards:9": {
+        "0:10": {
+          "ignoreDisabled:1": 0,
+          "index:3": 0,
+          "rewardID:8": "bq_standard:item",
+          "rewards:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 10,
+              "OreDict:8": "",
+              "id:8": "enhancedlootbags:lootbag"
+            }
+          }
+        }
+      },
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:axe_stone"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:hammer_stone"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        },
+        "1:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 1,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:shovel_stone"
+            },
+            "1:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:hoe_stone"
+            },
+            "2:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "primordium:javelin_stone"
+            }
+          },
+          "taskID:8": "bq_standard:optional_retrieval"
+        }
+      }
+    },
+    "1057:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": 1217466456824941868,
+          "questIDLow:4": -4317337903458237583
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "Put 2 §6Thatch§r blocks side by side (4 straw per block). Right-click one with a §6Large Raw Hide§r from a cow or horse to make a §3Straw Bed§r. Right-click the bed to set your spawn. You\u0027ll still have to wait out the night.\n\nTick the box once you\u0027ve set your spawn.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:thatch"
+          },
+          "isMain:1": 0,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Straw Bed",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -7409231300710935317,
+      "questIDLow:4": -7209792997179107972,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "index:3": 0,
+          "taskID:8": "bq_standard:checkbox"
+        }
+      }
+    },
+    "1058:10": {
+      "preRequisites:9": {
+        "0:10": {
+          "questIDHigh:4": -9057858770117904985,
+          "questIDLow:4": -2945993287660433687
+        }
+      },
+      "properties:10": {
+        "betterquesting:10": {
+          "autoClaim:1": 0,
+          "completion_animation:8": "default",
+          "completion_particle:8": "default",
+          "confetti_icon:10": {
+            "Count:3": 0,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:stick"
+          },
+          "countAsQuest:1": 1,
+          "desc:8": "A §6Bloom§r is iron full of dirt, and you have to beat it out. Put the hot bloom and a hammer on the §3Bronze Anvil§r. If it got cold, heat it in the forge first.\n\nForge it the same way as bronze. The last two moves for a bloom are both hits.\n\nDone? Every bloom gives you 2 §6Iron Ingots§r. The hardest ones in the whole modpack... until steel.\n\nHammer a few more blooms while you\u0027re at it, you will need about 6 ingots before iron gets easier.",
+          "globalShare:1": 0,
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "minecraft:iron_ingot"
+          },
+          "isMain:1": 1,
+          "isSilent:1": 0,
+          "is_final:1": 0,
+          "lockedProgress:1": 0,
+          "name:8": "Wrought Iron",
+          "notification_duration:5": -1.0,
+          "notification_effect:3": -1,
+          "notification_fade_in:5": -1.0,
+          "notification_fade_out:5": -1.0,
+          "notification_icon_offset_y:3": -2147483648,
+          "notification_icon_scale:5": -1.0,
+          "notification_pos_x:3": -2147483648,
+          "notification_pos_y:3": -2147483648,
+          "notification_show_icon:8": "default",
+          "notification_style:8": "default",
+          "notification_subtitle:8": "",
+          "notification_subtitle_scale:5": -1.0,
+          "notification_title:8": "",
+          "notification_title_scale:5": -1.0,
+          "particle_count:3": -1,
+          "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+          "poem_music:8": "",
+          "poem_text:8": "betterquesting:texts/end_poem",
+          "questLogic:8": "AND",
+          "repeatTime:3": -1,
+          "repeat_relative:1": 1,
+          "simultaneous:1": 0,
+          "snd_complete:8": "random.levelup",
+          "snd_update:8": "random.levelup",
+          "taskLogic:8": "AND",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questIDHigh:4": -7124390086227678128,
+      "questIDLow:4": -3441594591993856838,
+      "rewards:9": {},
+      "tasks:9": {
+        "0:10": {
+          "autoConsume:1": 0,
+          "consume:1": 0,
+          "groupDetect:1": 0,
+          "ignoreNBT:1": 1,
+          "index:3": 0,
+          "partialMatch:1": 1,
+          "requireOnlyOneItem:1": 0,
+          "requiredItems:9": {
+            "0:10": {
+              "Count:3": 1,
+              "Damage:2": 0,
+              "OreDict:8": "",
+              "id:8": "minecraft:iron_ingot"
+            }
+          },
+          "taskID:8": "bq_standard:retrieval"
+        }
+      }
     }
   },
   "questLines:9": {
     "0:10": {
-      "order:3": 12,
+      "order:3": 13,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -107493,7 +109272,7 @@
       }
     },
     "1:10": {
-      "order:3": 11,
+      "order:3": 12,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -110111,12 +111890,12 @@
       }
     },
     "2:10": {
-      "order:3": 0,
+      "order:3": 1,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
           "bg_size:3": 256,
-          "desc:8": "This is the beginning of HBM\u0027s Nuclear Tech mod. In this chapter you will learn about the basic mechanics of the mod, aswell as tips and tricks to help you progress.",
+          "desc:8": "HBM\u0027s Nuclear Tech starts here. Build the Burner Press, make your first steel, get electricity running and reach the Assembly Machine.",
           "icon:10": {
             "Count:3": 1,
             "Damage:2": 0,
@@ -110139,14 +111918,6 @@
           "y:3": 96
         },
         "1:10": {
-          "questIDHigh:4": -551893706836064048,
-          "questIDLow:4": -6735245494284305925,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 72,
-          "y:3": -204
-        },
-        "2:10": {
           "questIDHigh:4": -509918286629352806,
           "questIDLow:4": -6425874344998316636,
           "sizeX:3": 24,
@@ -110154,7 +111925,7 @@
           "x:3": 60,
           "y:3": 408
         },
-        "3:10": {
+        "2:10": {
           "questIDHigh:4": -3177943925202138649,
           "questIDLow:4": -8830676937478059467,
           "sizeX:3": 24,
@@ -110162,7 +111933,7 @@
           "x:3": -204,
           "y:3": 744
         },
-        "4:10": {
+        "3:10": {
           "questIDHigh:4": -3069375608230492990,
           "questIDLow:4": -6865874965143909140,
           "sizeX:3": 24,
@@ -110170,7 +111941,7 @@
           "x:3": 72,
           "y:3": 432
         },
-        "5:10": {
+        "4:10": {
           "questIDHigh:4": -3006213837289642490,
           "questIDLow:4": 3896675646865355371,
           "sizeX:3": 24,
@@ -110178,7 +111949,7 @@
           "x:3": 132,
           "y:3": 348
         },
-        "6:10": {
+        "5:10": {
           "questIDHigh:4": -2549337488949951986,
           "questIDLow:4": -8633188481776331784,
           "sizeX:3": 24,
@@ -110186,7 +111957,7 @@
           "x:3": 60,
           "y:3": 252
         },
-        "7:10": {
+        "6:10": {
           "questIDHigh:4": -2409829238062300378,
           "questIDLow:4": -7442288114722769379,
           "sizeX:3": 24,
@@ -110194,23 +111965,7 @@
           "x:3": 36,
           "y:3": 612
         },
-        "8:10": {
-          "questIDHigh:4": -2046269294520939250,
-          "questIDLow:4": -8782766154957464139,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -372
-        },
-        "9:10": {
-          "questIDHigh:4": -2171037489483201764,
-          "questIDLow:4": -8584556695724556814,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -312
-        },
-        "10:10": {
+        "7:10": {
           "questIDHigh:4": -2148381224889267712,
           "questIDLow:4": -5453561004869565470,
           "sizeX:3": 24,
@@ -110218,7 +111973,7 @@
           "x:3": 132,
           "y:3": 396
         },
-        "11:10": {
+        "8:10": {
           "questIDHigh:4": -2111247186027657830,
           "questIDLow:4": -5264716049968678736,
           "sizeX:3": 24,
@@ -110226,7 +111981,7 @@
           "x:3": -48,
           "y:3": 528
         },
-        "12:10": {
+        "9:10": {
           "questIDHigh:4": -2005054634318282625,
           "questIDLow:4": -8747034781638913905,
           "sizeX:3": 24,
@@ -110234,31 +111989,7 @@
           "x:3": 24,
           "y:3": 528
         },
-        "13:10": {
-          "questIDHigh:4": -1922987534854173511,
-          "questIDLow:4": -8847684645341758176,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -24,
-          "y:3": -396
-        },
-        "14:10": {
-          "questIDHigh:4": -1480799430013988952,
-          "questIDLow:4": -7026261729308851187,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -24,
-          "y:3": -300
-        },
-        "15:10": {
-          "questIDHigh:4": -1558389905596596134,
-          "questIDLow:4": -8558622725563866064,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -96
-        },
-        "16:10": {
+        "10:10": {
           "questIDHigh:4": -1536825359510713790,
           "questIDLow:4": -5597874094377432595,
           "sizeX:3": 24,
@@ -110266,7 +111997,7 @@
           "x:3": 96,
           "y:3": 216
         },
-        "17:10": {
+        "11:10": {
           "questIDHigh:4": -1159436809681416789,
           "questIDLow:4": -6016562116944242733,
           "sizeX:3": 24,
@@ -110274,7 +112005,7 @@
           "x:3": 108,
           "y:3": 840
         },
-        "18:10": {
+        "12:10": {
           "questIDHigh:4": -1177126603571575366,
           "questIDLow:4": -5184221110848385580,
           "sizeX:3": 24,
@@ -110282,7 +112013,7 @@
           "x:3": 204,
           "y:3": 708
         },
-        "19:10": {
+        "13:10": {
           "questIDHigh:4": -841066733448771463,
           "questIDLow:4": -8098966707932735161,
           "sizeX:3": 24,
@@ -110290,7 +112021,7 @@
           "x:3": -24,
           "y:3": 528
         },
-        "20:10": {
+        "14:10": {
           "questIDHigh:4": -647276987096282447,
           "questIDLow:4": -7632083285719069050,
           "sizeX:3": 24,
@@ -110298,7 +112029,7 @@
           "x:3": -60,
           "y:3": 180
         },
-        "21:10": {
+        "15:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 208,
           "sizeX:3": 24,
@@ -110306,7 +112037,7 @@
           "x:3": 36,
           "y:3": 564
         },
-        "22:10": {
+        "16:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 211,
           "sizeX:3": 24,
@@ -110314,15 +112045,7 @@
           "x:3": -204,
           "y:3": 528
         },
-        "23:10": {
-          "questIDHigh:4": 0,
-          "questIDLow:4": 3,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -24,
-          "y:3": 24
-        },
-        "24:10": {
+        "17:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 4,
           "sizeX:3": 48,
@@ -110330,15 +112053,7 @@
           "x:3": -24,
           "y:3": 96
         },
-        "25:10": {
-          "questIDHigh:4": 0,
-          "questIDLow:4": 5,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -96,
-          "y:3": -300
-        },
-        "26:10": {
+        "18:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 8,
           "sizeX:3": 24,
@@ -110346,7 +112061,7 @@
           "x:3": 60,
           "y:3": 228
         },
-        "27:10": {
+        "19:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 9,
           "sizeX:3": 48,
@@ -110354,15 +112069,7 @@
           "x:3": -24,
           "y:3": 240
         },
-        "28:10": {
-          "questIDHigh:4": 0,
-          "questIDLow:4": 12,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -96,
-          "y:3": -324
-        },
-        "29:10": {
+        "20:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 15,
           "sizeX:3": 24,
@@ -110370,7 +112077,7 @@
           "x:3": 96,
           "y:3": 804
         },
-        "30:10": {
+        "21:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 17,
           "sizeX:3": 24,
@@ -110378,7 +112085,7 @@
           "x:3": 0,
           "y:3": 492
         },
-        "31:10": {
+        "22:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 18,
           "sizeX:3": 24,
@@ -110386,7 +112093,7 @@
           "x:3": 168,
           "y:3": 804
         },
-        "32:10": {
+        "23:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 19,
           "sizeX:3": 48,
@@ -110394,7 +112101,7 @@
           "x:3": -24,
           "y:3": 432
         },
-        "33:10": {
+        "24:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 20,
           "sizeX:3": 24,
@@ -110402,7 +112109,7 @@
           "x:3": -156,
           "y:3": 684
         },
-        "34:10": {
+        "25:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 25,
           "sizeX:3": 48,
@@ -110410,7 +112117,7 @@
           "x:3": 120,
           "y:3": 432
         },
-        "35:10": {
+        "26:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 26,
           "sizeX:3": 48,
@@ -110418,7 +112125,7 @@
           "x:3": 120,
           "y:3": 744
         },
-        "36:10": {
+        "27:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 28,
           "sizeX:3": 48,
@@ -110426,7 +112133,7 @@
           "x:3": -168,
           "y:3": 576
         },
-        "37:10": {
+        "28:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 29,
           "sizeX:3": 48,
@@ -110434,7 +112141,7 @@
           "x:3": -168,
           "y:3": 432
         },
-        "38:10": {
+        "29:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 31,
           "sizeX:3": 48,
@@ -110442,7 +112149,7 @@
           "x:3": -24,
           "y:3": 672
         },
-        "39:10": {
+        "30:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 33,
           "sizeX:3": 48,
@@ -110450,7 +112157,7 @@
           "x:3": -24,
           "y:3": 576
         },
-        "40:10": {
+        "31:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 34,
           "sizeX:3": 48,
@@ -110458,7 +112165,7 @@
           "x:3": -168,
           "y:3": 744
         },
-        "41:10": {
+        "32:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 36,
           "sizeX:3": 48,
@@ -110466,7 +112173,7 @@
           "x:3": -24,
           "y:3": 744
         },
-        "42:10": {
+        "33:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 37,
           "sizeX:3": 48,
@@ -110474,7 +112181,7 @@
           "x:3": -168,
           "y:3": 504
         },
-        "43:10": {
+        "34:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 42,
           "sizeX:3": 24,
@@ -110482,7 +112189,7 @@
           "x:3": 36,
           "y:3": 120
         },
-        "44:10": {
+        "35:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 49,
           "sizeX:3": 24,
@@ -110490,15 +112197,7 @@
           "x:3": -204,
           "y:3": 672
         },
-        "45:10": {
-          "questIDHigh:4": 0,
-          "questIDLow:4": 57,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -60
-        },
-        "46:10": {
+        "36:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 61,
           "sizeX:3": 24,
@@ -110506,7 +112205,7 @@
           "x:3": -240,
           "y:3": 432
         },
-        "47:10": {
+        "37:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 85,
           "sizeX:3": 24,
@@ -110514,7 +112213,7 @@
           "x:3": -204,
           "y:3": 444
         },
-        "48:10": {
+        "38:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 98,
           "sizeX:3": 24,
@@ -110522,7 +112221,7 @@
           "x:3": 48,
           "y:3": 432
         },
-        "49:10": {
+        "39:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 104,
           "sizeX:3": 24,
@@ -110530,7 +112229,7 @@
           "x:3": -108,
           "y:3": 420
         },
-        "50:10": {
+        "40:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 133,
           "sizeX:3": 24,
@@ -110538,7 +112237,7 @@
           "x:3": -204,
           "y:3": 768
         },
-        "51:10": {
+        "41:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 187,
           "sizeX:3": 48,
@@ -110546,7 +112245,7 @@
           "x:3": -24,
           "y:3": 336
         },
-        "52:10": {
+        "42:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 202,
           "sizeX:3": 24,
@@ -110554,7 +112253,7 @@
           "x:3": -204,
           "y:3": 420
         },
-        "53:10": {
+        "43:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 267,
           "sizeX:3": 24,
@@ -110562,7 +112261,7 @@
           "x:3": 144,
           "y:3": 804
         },
-        "54:10": {
+        "44:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 328,
           "sizeX:3": 24,
@@ -110570,7 +112269,7 @@
           "x:3": -204,
           "y:3": 696
         },
-        "55:10": {
+        "45:10": {
           "questIDHigh:4": 0,
           "questIDLow:4": 374,
           "sizeX:3": 24,
@@ -110578,7 +112277,7 @@
           "x:3": -108,
           "y:3": 468
         },
-        "56:10": {
+        "46:10": {
           "questIDHigh:4": 75952816429024286,
           "questIDLow:4": -6869373425426084606,
           "sizeX:3": 24,
@@ -110586,31 +112285,7 @@
           "x:3": -276,
           "y:3": 708
         },
-        "57:10": {
-          "questIDHigh:4": 95927740935327395,
-          "questIDLow:4": -7091688003678578211,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 72,
-          "y:3": -324
-        },
-        "58:10": {
-          "questIDHigh:4": 409672666446187249,
-          "questIDLow:4": -6628125486467880895,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -204
-        },
-        "59:10": {
-          "questIDHigh:4": 576884900218224660,
-          "questIDLow:4": -5968809463241953077,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -228
-        },
-        "60:10": {
+        "47:10": {
           "questIDHigh:4": 637713132936577364,
           "questIDLow:4": -5000510247543999948,
           "sizeX:3": 24,
@@ -110618,7 +112293,7 @@
           "x:3": -240,
           "y:3": 456
         },
-        "61:10": {
+        "48:10": {
           "questIDHigh:4": 712257174094761341,
           "questIDLow:4": -4818262048951052308,
           "sizeX:3": 24,
@@ -110626,7 +112301,7 @@
           "x:3": 204,
           "y:3": 756
         },
-        "62:10": {
+        "49:10": {
           "questIDHigh:4": 1100830882678590018,
           "questIDLow:4": -5354062344744064371,
           "sizeX:3": 24,
@@ -110634,7 +112309,7 @@
           "x:3": 96,
           "y:3": 264
         },
-        "63:10": {
+        "50:10": {
           "questIDHigh:4": 1275270248148714733,
           "questIDLow:4": -8772403095720872940,
           "sizeX:3": 24,
@@ -110642,7 +112317,7 @@
           "x:3": 36,
           "y:3": 180
         },
-        "64:10": {
+        "51:10": {
           "questIDHigh:4": 1306029136933572136,
           "questIDLow:4": -7894191337086736848,
           "sizeX:3": 24,
@@ -110650,7 +112325,7 @@
           "x:3": 156,
           "y:3": 396
         },
-        "65:10": {
+        "52:10": {
           "questIDHigh:4": 1319228889462950511,
           "questIDLow:4": -7715767674686406072,
           "sizeX:3": 24,
@@ -110658,15 +112333,7 @@
           "x:3": 60,
           "y:3": 456
         },
-        "66:10": {
-          "questIDHigh:4": 1700094336438977605,
-          "questIDLow:4": -6991072747442481306,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -24,
-          "y:3": -228
-        },
-        "67:10": {
+        "53:10": {
           "questIDHigh:4": 1706132506897630200,
           "questIDLow:4": -7890000082831495237,
           "sizeX:3": 24,
@@ -110674,7 +112341,7 @@
           "x:3": 36,
           "y:3": 96
         },
-        "68:10": {
+        "54:10": {
           "questIDHigh:4": 1482510697200306394,
           "questIDLow:4": -8222061158976306150,
           "sizeX:3": 24,
@@ -110682,15 +112349,7 @@
           "x:3": 36,
           "y:3": 264
         },
-        "69:10": {
-          "questIDHigh:4": 1597156130510686175,
-          "questIDLow:4": -8148762555774367770,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -264
-        },
-        "70:10": {
+        "55:10": {
           "questIDHigh:4": 1792435246107674063,
           "questIDLow:4": -7912581669852607151,
           "sizeX:3": 24,
@@ -110698,15 +112357,15 @@
           "x:3": -204,
           "y:3": 336
         },
-        "71:10": {
+        "56:10": {
           "questIDHigh:4": 1920054663755483550,
           "questIDLow:4": -5226783188408445878,
           "sizeX:3": 24,
           "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -12
+          "x:3": -60,
+          "y:3": 120
         },
-        "72:10": {
+        "57:10": {
           "questIDHigh:4": 2081600360242234975,
           "questIDLow:4": -6669270567593592616,
           "sizeX:3": 24,
@@ -110714,7 +112373,7 @@
           "x:3": -108,
           "y:3": 444
         },
-        "73:10": {
+        "58:10": {
           "questIDHigh:4": 2105028282867793957,
           "questIDLow:4": -7479141439667949382,
           "sizeX:3": 24,
@@ -110722,15 +112381,7 @@
           "x:3": 108,
           "y:3": 108
         },
-        "74:10": {
-          "questIDHigh:4": 2306956816106802527,
-          "questIDLow:4": -7803400941985387744,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -36
-        },
-        "75:10": {
+        "59:10": {
           "questIDHigh:4": 2422285452448056951,
           "questIDLow:4": -7042285292644273313,
           "sizeX:3": 24,
@@ -110738,7 +112389,7 @@
           "x:3": 96,
           "y:3": 240
         },
-        "76:10": {
+        "60:10": {
           "questIDHigh:4": 2510193474925051947,
           "questIDLow:4": -8986065919182461264,
           "sizeX:3": 24,
@@ -110746,7 +112397,7 @@
           "x:3": 36,
           "y:3": 588
         },
-        "77:10": {
+        "61:10": {
           "questIDHigh:4": 2720273598898784049,
           "questIDLow:4": -8747775295999091665,
           "sizeX:3": 24,
@@ -110754,7 +112405,7 @@
           "x:3": -24,
           "y:3": 492
         },
-        "78:10": {
+        "62:10": {
           "questIDHigh:4": 3163659380794018993,
           "questIDLow:4": -7001378495623077346,
           "sizeX:3": 48,
@@ -110762,23 +112413,7 @@
           "x:3": -24,
           "y:3": 168
         },
-        "79:10": {
-          "questIDHigh:4": 3517868390546886320,
-          "questIDLow:4": -4961355786284448601,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 12,
-          "y:3": -432
-        },
-        "80:10": {
-          "questIDHigh:4": 3561269112830971302,
-          "questIDLow:4": -6416151809335983179,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -396
-        },
-        "81:10": {
+        "63:10": {
           "questIDHigh:4": 3764252587371078880,
           "questIDLow:4": 6610950394478239175,
           "sizeX:3": 24,
@@ -110786,7 +112421,7 @@
           "x:3": -84,
           "y:3": 252
         },
-        "82:10": {
+        "64:10": {
           "questIDHigh:4": 3923678375914455644,
           "questIDLow:4": -8146220193723663458,
           "sizeX:3": 24,
@@ -110794,7 +112429,7 @@
           "x:3": -204,
           "y:3": 828
         },
-        "83:10": {
+        "65:10": {
           "questIDHigh:4": 4291265929763997543,
           "questIDLow:4": -903201126565756035,
           "sizeX:3": 24,
@@ -110802,7 +112437,7 @@
           "x:3": -108,
           "y:3": 492
         },
-        "84:10": {
+        "66:10": {
           "questIDHigh:4": 4202730796246256446,
           "questIDLow:4": -7672103387334935999,
           "sizeX:3": 24,
@@ -110810,15 +112445,7 @@
           "x:3": 0,
           "y:3": 528
         },
-        "85:10": {
-          "questIDHigh:4": 4331294827606550002,
-          "questIDLow:4": -5977765599507916452,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -132,
-          "y:3": -36
-        },
-        "86:10": {
+        "67:10": {
           "questIDHigh:4": 4793592397562987658,
           "questIDLow:4": -4659690609907845201,
           "sizeX:3": 24,
@@ -110826,7 +112453,7 @@
           "x:3": -276,
           "y:3": 684
         },
-        "87:10": {
+        "68:10": {
           "questIDHigh:4": 4905074118757469850,
           "questIDLow:4": -4964857229954535239,
           "sizeX:3": 24,
@@ -110834,7 +112461,7 @@
           "x:3": 108,
           "y:3": 84
         },
-        "88:10": {
+        "69:10": {
           "questIDHigh:4": 5190929063019954311,
           "questIDLow:4": -4709014979306851606,
           "sizeX:3": 24,
@@ -110842,15 +112469,15 @@
           "x:3": 96,
           "y:3": 288
         },
-        "89:10": {
+        "70:10": {
           "questIDHigh:4": 5390298830758430627,
           "questIDLow:4": -6012581497053432484,
           "sizeX:3": 24,
           "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -96
+          "x:3": -240,
+          "y:3": 732
         },
-        "90:10": {
+        "71:10": {
           "questIDHigh:4": 5812208291127183429,
           "questIDLow:4": -8692877377273507058,
           "sizeX:3": 24,
@@ -110858,15 +112485,7 @@
           "x:3": 120,
           "y:3": 804
         },
-        "91:10": {
-          "questIDHigh:4": 6107657297413227965,
-          "questIDLow:4": -5024519252989972104,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -12,
-          "y:3": -108
-        },
-        "92:10": {
+        "72:10": {
           "questIDHigh:4": 6236478466157201943,
           "questIDLow:4": -8281936603636423550,
           "sizeX:3": 24,
@@ -110874,7 +112493,7 @@
           "x:3": 60,
           "y:3": 276
         },
-        "93:10": {
+        "73:10": {
           "questIDHigh:4": 6466463926402370883,
           "questIDLow:4": -8462880783481166258,
           "sizeX:3": 24,
@@ -110882,7 +112501,7 @@
           "x:3": -276,
           "y:3": 432
         },
-        "94:10": {
+        "74:10": {
           "questIDHigh:4": 6535369210298319406,
           "questIDLow:4": -8493741107110649767,
           "sizeX:3": 24,
@@ -110890,15 +112509,15 @@
           "x:3": 84,
           "y:3": 840
         },
-        "95:10": {
+        "75:10": {
           "questIDHigh:4": 6871381108352696606,
           "questIDLow:4": -8295334852746987844,
           "sizeX:3": 24,
           "sizeY:3": 24,
           "x:3": -60,
-          "y:3": 108
+          "y:3": 96
         },
-        "96:10": {
+        "76:10": {
           "questIDHigh:4": 6876079395018919245,
           "questIDLow:4": -6288216890648054046,
           "sizeX:3": 24,
@@ -110906,7 +112525,7 @@
           "x:3": -240,
           "y:3": 756
         },
-        "97:10": {
+        "77:10": {
           "questIDHigh:4": 6885049981093826301,
           "questIDLow:4": -4639662405320494083,
           "sizeX:3": 24,
@@ -110914,7 +112533,7 @@
           "x:3": -60,
           "y:3": 588
         },
-        "98:10": {
+        "78:10": {
           "questIDHigh:4": 6688386802871848693,
           "questIDLow:4": -4794614385188764650,
           "sizeX:3": 24,
@@ -110922,31 +112541,7 @@
           "x:3": 60,
           "y:3": 480
         },
-        "99:10": {
-          "questIDHigh:4": 7340101258682910999,
-          "questIDLow:4": -7010980744998178033,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -312
-        },
-        "100:10": {
-          "questIDHigh:4": 7393826177143426704,
-          "questIDLow:4": -5800711279727378144,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -264
-        },
-        "101:10": {
-          "questIDHigh:4": 7417650169475686076,
-          "questIDLow:4": -3601884100049873186,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -96,
-          "y:3": -48
-        },
-        "102:10": {
+        "79:10": {
           "questIDHigh:4": -186644287090702856,
           "questIDLow:4": -5682603591019848852,
           "sizeX:3": 24,
@@ -110954,7 +112549,7 @@
           "x:3": -240,
           "y:3": 696
         },
-        "103:10": {
+        "80:10": {
           "questIDHigh:4": -98395487086294723,
           "questIDLow:4": -6741385460466628086,
           "sizeX:3": 24,
@@ -110962,7 +112557,7 @@
           "x:3": -204,
           "y:3": 360
         },
-        "104:10": {
+        "81:10": {
           "questIDHigh:4": 7730121699339486823,
           "questIDLow:4": -4809506874056714600,
           "sizeX:3": 24,
@@ -110970,7 +112565,7 @@
           "x:3": 108,
           "y:3": 876
         },
-        "105:10": {
+        "82:10": {
           "questIDHigh:4": 7750249545579122375,
           "questIDLow:4": -9002175308732590758,
           "sizeX:3": 48,
@@ -110978,7 +112573,7 @@
           "x:3": 72,
           "y:3": 336
         },
-        "106:10": {
+        "83:10": {
           "questIDHigh:4": 7830852685465734165,
           "questIDLow:4": -8858773679965223078,
           "sizeX:3": 24,
@@ -110986,7 +112581,7 @@
           "x:3": -204,
           "y:3": 504
         },
-        "107:10": {
+        "84:10": {
           "questIDHigh:4": 7888072001642516270,
           "questIDLow:4": -9164881848491213321,
           "sizeX:3": 24,
@@ -110994,7 +112589,7 @@
           "x:3": -204,
           "y:3": 720
         },
-        "108:10": {
+        "85:10": {
           "questIDHigh:4": 8162125792545885492,
           "questIDLow:4": -7464496251550668189,
           "sizeX:3": 48,
@@ -111002,7 +112597,7 @@
           "x:3": -168,
           "y:3": 336
         },
-        "109:10": {
+        "86:10": {
           "questIDHigh:4": 8206961873231169341,
           "questIDLow:4": -5838824019666068817,
           "sizeX:3": 24,
@@ -111010,15 +112605,7 @@
           "x:3": 36,
           "y:3": 336
         },
-        "110:10": {
-          "questIDHigh:4": 8210029682397105281,
-          "questIDLow:4": -7292245397308826679,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -12,
-          "y:3": -156
-        },
-        "111:10": {
+        "87:10": {
           "questIDHigh:4": 8517481167805368287,
           "questIDLow:4": -6370651726130008573,
           "sizeX:3": 24,
@@ -111026,15 +112613,7 @@
           "x:3": -240,
           "y:3": 780
         },
-        "112:10": {
-          "questIDHigh:4": 8734571997805300442,
-          "questIDLow:4": -8718371644389677501,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -12,
-          "y:3": -432
-        },
-        "113:10": {
+        "88:10": {
           "questIDHigh:4": 9098570208866746782,
           "questIDLow:4": -6916701274949395603,
           "sizeX:3": 24,
@@ -111042,15 +112621,7 @@
           "x:3": 108,
           "y:3": 396
         },
-        "114:10": {
-          "questIDHigh:4": -9177172482455221374,
-          "questIDLow:4": -6300314152617983166,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -156
-        },
-        "115:10": {
+        "89:10": {
           "questIDHigh:4": -9120771574828023211,
           "questIDLow:4": -9206369807157931159,
           "sizeX:3": 24,
@@ -111058,23 +112629,7 @@
           "x:3": 36,
           "y:3": 360
         },
-        "116:10": {
-          "questIDHigh:4": -8916718248866987042,
-          "questIDLow:4": -5181963635192243083,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -120
-        },
-        "117:10": {
-          "questIDHigh:4": -8367973611508447554,
-          "questIDLow:4": -7809869369909249400,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -120
-        },
-        "118:10": {
+        "90:10": {
           "questIDHigh:4": -8230734542605238237,
           "questIDLow:4": -9014159122841897299,
           "sizeX:3": 24,
@@ -111082,15 +112637,7 @@
           "x:3": -120,
           "y:3": 684
         },
-        "119:10": {
-          "questIDHigh:4": -7938919840154957576,
-          "questIDLow:4": -7762979477273495086,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -288
-        },
-        "120:10": {
+        "91:10": {
           "questIDHigh:4": -7671530673057872632,
           "questIDLow:4": -7254039736848405470,
           "sizeX:3": 24,
@@ -111098,7 +112645,7 @@
           "x:3": -204,
           "y:3": 468
         },
-        "121:10": {
+        "92:10": {
           "questIDHigh:4": -7623698422531862605,
           "questIDLow:4": -5854221629152364784,
           "sizeX:3": 48,
@@ -111106,31 +112653,7 @@
           "x:3": 192,
           "y:3": 432
         },
-        "122:10": {
-          "questIDHigh:4": -7018857519747610537,
-          "questIDLow:4": -9105593870909274062,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -36,
-          "y:3": -432
-        },
-        "123:10": {
-          "questIDHigh:4": -7018651477296855465,
-          "questIDLow:4": -8725395520225007410,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -24,
-          "y:3": -48
-        },
-        "124:10": {
-          "questIDHigh:4": -6589747009032694572,
-          "questIDLow:4": 5569648398643347953,
-          "sizeX:3": 48,
-          "sizeY:3": 48,
-          "x:3": -192,
-          "y:3": -48
-        },
-        "125:10": {
+        "93:10": {
           "questIDHigh:4": -6587825540121869126,
           "questIDLow:4": -7663172667540444516,
           "sizeX:3": 24,
@@ -111138,7 +112661,7 @@
           "x:3": 252,
           "y:3": 444
         },
-        "126:10": {
+        "94:10": {
           "questIDHigh:4": -6542062107870935314,
           "questIDLow:4": -6500343898679542889,
           "sizeX:3": 24,
@@ -111146,7 +112669,7 @@
           "x:3": -84,
           "y:3": 684
         },
-        "127:10": {
+        "95:10": {
           "questIDHigh:4": -6504268382655527520,
           "questIDLow:4": -5691612610862427359,
           "sizeX:3": 24,
@@ -111154,15 +112677,7 @@
           "x:3": -12,
           "y:3": 636
         },
-        "128:10": {
-          "questIDHigh:4": -6489789683214170590,
-          "questIDLow:4": -9069698327776450710,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 72,
-          "y:3": -300
-        },
-        "129:10": {
+        "96:10": {
           "questIDHigh:4": -6306542984304769804,
           "questIDLow:4": -8472329852027665198,
           "sizeX:3": 24,
@@ -111170,7 +112685,7 @@
           "x:3": -60,
           "y:3": 636
         },
-        "130:10": {
+        "97:10": {
           "questIDHigh:4": -6157919519401424437,
           "questIDLow:4": -8434810360993122688,
           "sizeX:3": 24,
@@ -111178,7 +112693,7 @@
           "x:3": -276,
           "y:3": 768
         },
-        "131:10": {
+        "98:10": {
           "questIDHigh:4": -6005191642078558368,
           "questIDLow:4": -6890513112997641897,
           "sizeX:3": 48,
@@ -111186,7 +112701,7 @@
           "x:3": -24,
           "y:3": 816
         },
-        "132:10": {
+        "99:10": {
           "questIDHigh:4": -5491768019635254630,
           "questIDLow:4": -8438756366615056717,
           "sizeX:3": 24,
@@ -111194,7 +112709,7 @@
           "x:3": -204,
           "y:3": 792
         },
-        "133:10": {
+        "100:10": {
           "questIDHigh:4": -4663720813465219666,
           "questIDLow:4": -5090935748891013200,
           "sizeX:3": 24,
@@ -111202,7 +112717,7 @@
           "x:3": -240,
           "y:3": 828
         },
-        "134:10": {
+        "101:10": {
           "questIDHigh:4": -4744037457383831942,
           "questIDLow:4": -4917776850658119105,
           "sizeX:3": 24,
@@ -111210,58 +112725,18 @@
           "x:3": 252,
           "y:3": 708
         },
-        "135:10": {
-          "questIDHigh:4": -4528572839507964865,
-          "questIDLow:4": -4808784924194840949,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -228
-        },
-        "136:10": {
-          "questIDHigh:4": -4389292266247992938,
-          "questIDLow:4": -6205365420854146996,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -120,
-          "y:3": -312
-        },
-        "137:10": {
+        "102:10": {
           "questIDHigh:4": -4012655372573785034,
           "questIDLow:4": -8808127576427151803,
           "sizeX:3": 24,
           "sizeY:3": 24,
           "x:3": 36,
           "y:3": 240
-        },
-        "138:10": {
-          "questIDHigh:4": -3894422327576932604,
-          "questIDLow:4": -8870866079077399040,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": 36,
-          "y:3": -204
-        },
-        "139:10": {
-          "questIDHigh:4": -3710328466238127381,
-          "questIDLow:4": -3700397761169003861,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -156
-        },
-        "140:10": {
-          "questIDHigh:4": -3543687055803659602,
-          "questIDLow:4": -6798996681743515122,
-          "sizeX:3": 24,
-          "sizeY:3": 24,
-          "x:3": -60,
-          "y:3": -288
         }
       }
     },
     "3:10": {
-      "order:3": 1,
+      "order:3": 2,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -111947,7 +113422,7 @@
       }
     },
     "4:10": {
-      "order:3": 2,
+      "order:3": 3,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -112865,7 +114340,7 @@
       }
     },
     "5:10": {
-      "order:3": 4,
+      "order:3": 5,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -113351,7 +114826,7 @@
       }
     },
     "6:10": {
-      "order:3": 10,
+      "order:3": 11,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -114125,7 +115600,7 @@
       }
     },
     "7:10": {
-      "order:3": 15,
+      "order:3": 16,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -114387,7 +115862,7 @@
       }
     },
     "8:10": {
-      "order:3": 7,
+      "order:3": 8,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -114577,7 +116052,7 @@
       }
     },
     "9:10": {
-      "order:3": 5,
+      "order:3": 6,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -114751,7 +116226,7 @@
       }
     },
     "10:10": {
-      "order:3": 14,
+      "order:3": 15,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -116349,7 +117824,7 @@
       }
     },
     "11:10": {
-      "order:3": 6,
+      "order:3": 7,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -116475,7 +117950,7 @@
       }
     },
     "12:10": {
-      "order:3": 9,
+      "order:3": 10,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -117073,7 +118548,7 @@
       }
     },
     "13:10": {
-      "order:3": 3,
+      "order:3": 4,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -117719,7 +119194,7 @@
       }
     },
     "14:10": {
-      "order:3": 8,
+      "order:3": 9,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -118013,7 +119488,7 @@
       }
     },
     "15:10": {
-      "order:3": 13,
+      "order:3": 14,
       "properties:10": {
         "betterquesting:10": {
           "bg_image:8": "",
@@ -118391,6 +119866,492 @@
           "sizeY:3": 24,
           "x:3": -120,
           "y:3": 180
+        }
+      }
+    },
+    "16:10": {
+      "order:3": 0,
+      "properties:10": {
+        "betterquesting:10": {
+          "bg_image:8": "",
+          "bg_size:3": 256,
+          "desc:8": "You have nothing. Pick up a rock, make your first tools, and work your way from clay and copper to a real iron ingot.",
+          "icon:10": {
+            "Count:3": 1,
+            "Damage:2": 0,
+            "OreDict:8": "",
+            "id:8": "primordium:knife_stone"
+          },
+          "name:8": "LV0 - Stone Age",
+          "visibility:8": "NORMAL"
+        }
+      },
+      "questLineIDHigh:4": 5500637116954668399,
+      "questLineIDLow:4": 8242829170627080046,
+      "quests:9": {
+        "0:10": {
+          "questIDHigh:4": -2171037489483201764,
+          "questIDLow:4": -8584556695724556814,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 48
+        },
+        "1:10": {
+          "questIDHigh:4": 3561269112830971302,
+          "questIDLow:4": -6416151809335983179,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": -24
+        },
+        "2:10": {
+          "questIDHigh:4": 7393826177143426704,
+          "questIDLow:4": -5800711279727378144,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 192
+        },
+        "3:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 3,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 1200
+        },
+        "4:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 57,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 1272
+        },
+        "5:10": {
+          "questIDHigh:4": -9177172482455221374,
+          "questIDLow:4": -6300314152617983166,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 1152
+        },
+        "6:10": {
+          "questIDHigh:4": -7018857519747610537,
+          "questIDLow:4": -9105593870909274062,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -24,
+          "y:3": -60
+        },
+        "7:10": {
+          "questIDHigh:4": -9057858770117904985,
+          "questIDLow:4": -2945993287660433687,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 984
+        },
+        "8:10": {
+          "questIDHigh:4": 2306956816106802527,
+          "questIDLow:4": -7803400941985387744,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 1296
+        },
+        "9:10": {
+          "questIDHigh:4": 6122510852290600871,
+          "questIDLow:4": -5557454166445902922,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 276
+        },
+        "10:10": {
+          "questIDHigh:4": -6228436931326501001,
+          "questIDLow:4": 2437868306667018738,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 768
+        },
+        "11:10": {
+          "questIDHigh:4": -4832590744995078304,
+          "questIDLow:4": 1114628228284457731,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 912
+        },
+        "12:10": {
+          "questIDHigh:4": 1217466456824941868,
+          "questIDLow:4": -4317337903458237583,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 264
+        },
+        "13:10": {
+          "questIDHigh:4": -2196807152391506935,
+          "questIDLow:4": 8874305160448388086,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 348
+        },
+        "14:10": {
+          "questIDHigh:4": 4607922834847872677,
+          "questIDLow:4": 4681319528110773109,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 624
+        },
+        "15:10": {
+          "questIDHigh:4": -6740309365351262214,
+          "questIDLow:4": -8967198299155624729,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 552
+        },
+        "16:10": {
+          "questIDHigh:4": 8074853537679558018,
+          "questIDLow:4": -7963164589498473551,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 480
+        },
+        "17:10": {
+          "questIDHigh:4": 409672666446187249,
+          "questIDLow:4": -6628125486467880895,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 708
+        },
+        "18:10": {
+          "questIDHigh:4": 3780750655122056350,
+          "questIDLow:4": -3798275328996553740,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -96,
+          "y:3": 192
+        },
+        "19:10": {
+          "questIDHigh:4": 8210029682397105281,
+          "questIDLow:4": -7292245397308826679,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 1128
+        },
+        "20:10": {
+          "questIDHigh:4": -8367973611508447554,
+          "questIDLow:4": -7809869369909249400,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 1284
+        },
+        "21:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 5,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -96,
+          "y:3": 72
+        },
+        "22:10": {
+          "questIDHigh:4": -8916718248866987042,
+          "questIDLow:4": -5181963635192243083,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 108,
+          "y:3": 480
+        },
+        "23:10": {
+          "questIDHigh:4": -4389292266247992938,
+          "questIDLow:4": -6205365420854146996,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -120,
+          "y:3": 60
+        },
+        "24:10": {
+          "questIDHigh:4": 7340101258682910999,
+          "questIDLow:4": -7010980744998178033,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 60
+        },
+        "25:10": {
+          "questIDHigh:4": 1597156130510686175,
+          "questIDLow:4": -8148762555774367770,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 72
+        },
+        "26:10": {
+          "questIDHigh:4": -3543687055803659602,
+          "questIDLow:4": -6798996681743515122,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 216
+        },
+        "27:10": {
+          "questIDHigh:4": 3165463396850457802,
+          "questIDLow:4": 5973151828547707836,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 120
+        },
+        "28:10": {
+          "questIDHigh:4": 3517868390546886320,
+          "questIDLow:4": -4961355786284448601,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": -12
+        },
+        "29:10": {
+          "questIDHigh:4": 3667193343155787177,
+          "questIDLow:4": -2225177854598681032,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 60,
+          "y:3": 708
+        },
+        "30:10": {
+          "questIDHigh:4": -7018651477296855465,
+          "questIDLow:4": -8725395520225007410,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 1272
+        },
+        "31:10": {
+          "questIDHigh:4": -1922987534854173511,
+          "questIDLow:4": -8847684645341758176,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": -24
+        },
+        "32:10": {
+          "questIDHigh:4": -1558389905596596134,
+          "questIDLow:4": -8558622725563866064,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 84,
+          "y:3": 684
+        },
+        "33:10": {
+          "questIDHigh:4": 8734571997805300442,
+          "questIDLow:4": -8718371644389677501,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 0,
+          "y:3": -60
+        },
+        "34:10": {
+          "questIDHigh:4": -7938919840154957576,
+          "questIDLow:4": -7762979477273495086,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 216
+        },
+        "35:10": {
+          "questIDHigh:4": 6107657297413227965,
+          "questIDLow:4": -5024519252989972104,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": 48,
+          "y:3": 480
+        },
+        "36:10": {
+          "questIDHigh:4": -6332929714028997918,
+          "questIDLow:4": 1209143861202290660,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 408
+        },
+        "37:10": {
+          "questIDHigh:4": 280117383498890613,
+          "questIDLow:4": -2142429184262059123,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 336
+        },
+        "38:10": {
+          "questIDHigh:4": -4528572839507964865,
+          "questIDLow:4": -4808784924194840949,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 1128
+        },
+        "39:10": {
+          "questIDHigh:4": -2067414638507535006,
+          "questIDLow:4": 2466305465735212114,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 108,
+          "y:3": 504
+        },
+        "40:10": {
+          "questIDHigh:4": -2046269294520939250,
+          "questIDLow:4": -8782766154957464139,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -60,
+          "y:3": 0
+        },
+        "41:10": {
+          "questIDHigh:4": -6489789683214170590,
+          "questIDLow:4": -9069698327776450710,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 72,
+          "y:3": 60
+        },
+        "42:10": {
+          "questIDHigh:4": 5871977961404836297,
+          "questIDLow:4": -9138800926654110501,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 696
+        },
+        "43:10": {
+          "questIDHigh:4": 576884900218224660,
+          "questIDLow:4": -5968809463241953077,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 684
+        },
+        "44:10": {
+          "questIDHigh:4": -3894422327576932604,
+          "questIDLow:4": -8870866079077399040,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 192
+        },
+        "45:10": {
+          "questIDHigh:4": -4911709104599685840,
+          "questIDLow:4": 5222320273685127500,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 732
+        },
+        "46:10": {
+          "questIDHigh:4": 7417650169475686076,
+          "questIDLow:4": -3601884100049873186,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -96,
+          "y:3": 1128
+        },
+        "47:10": {
+          "questIDHigh:4": -1480799430013988952,
+          "questIDLow:4": -7026261729308851187,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 48
+        },
+        "48:10": {
+          "questIDHigh:4": -13678292057017264,
+          "questIDLow:4": 7920579975592221560,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 840
+        },
+        "49:10": {
+          "questIDHigh:4": -680092926773773418,
+          "questIDLow:4": 4913548641228270228,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 192
+        },
+        "50:10": {
+          "questIDHigh:4": -7409231300710935317,
+          "questIDLow:4": -7209792997179107972,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 36,
+          "y:3": 276
+        },
+        "51:10": {
+          "questIDHigh:4": -6589747009032694572,
+          "questIDLow:4": 5569648398643347953,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -144,
+          "y:3": 696
+        },
+        "52:10": {
+          "questIDHigh:4": 4331294827606550002,
+          "questIDLow:4": -5977765599507916452,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -132,
+          "y:3": 1140
+        },
+        "53:10": {
+          "questIDHigh:4": -3710328466238127381,
+          "questIDLow:4": -3700397761169003861,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -72,
+          "y:3": 708
+        },
+        "54:10": {
+          "questIDHigh:4": 0,
+          "questIDLow:4": 12,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": -96,
+          "y:3": 48
+        },
+        "55:10": {
+          "questIDHigh:4": 95927740935327395,
+          "questIDLow:4": -7091688003678578211,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 72,
+          "y:3": 36
+        },
+        "56:10": {
+          "questIDHigh:4": -7124390086227678128,
+          "questIDLow:4": -3441594591993856838,
+          "sizeX:3": 48,
+          "sizeY:3": 48,
+          "x:3": -24,
+          "y:3": 1056
+        },
+        "57:10": {
+          "questIDHigh:4": -551893706836064048,
+          "questIDLow:4": -6735245494284305925,
+          "sizeX:3": 24,
+          "sizeY:3": 24,
+          "x:3": 72,
+          "y:3": 192
         }
       }
     }
