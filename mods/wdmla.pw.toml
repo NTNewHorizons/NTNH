@@ -1,9 +1,14 @@
-name = "wdmla-2.8.2"
-filename = "wdmla-2.8.2.jar"
+name = "wdmla-2.8.3"
+filename = "wdmla-2.8.3.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "0b055c4e7239e85a5f126f6f1b6ba84a3d2300a8d12b31a9c59a6dc82b27c2b0"
-url = "https://github.com/GTNewHorizons/WDMla/releases/download/2.8.2/wdmla-2.8.2.jar"
+hash = "81fca42c944e829c6a8bba051c10339bfeaa86d82e2bffd0819cb9cabcef7278"
+url = "https://github.com/GTNewHorizons/WDMla/releases/download/2.8.3/wdmla-2.8.3.jar"
+
+[update.github]
+slug = "GTNewHorizons/WDMla"
+tag = "2.8.3"
+regex = "^wdmla\\-.+\\.jar$"

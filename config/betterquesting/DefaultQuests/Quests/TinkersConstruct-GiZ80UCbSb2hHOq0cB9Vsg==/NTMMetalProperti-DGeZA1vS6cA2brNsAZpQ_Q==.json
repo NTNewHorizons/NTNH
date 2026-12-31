@@ -1,0 +1,70 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": -4988314876238064968,
+      "questIDLow:4": 8783544533652830124
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "Many NTM metals give tools a special property. Every part made of the metal adds one more level:\n- §6Stainless Steel§r, §6High-Speed Steel§r, §6Technetium Steel§r - 25% chance per part to take no damage, up to 75%\n- §6Desh§r - a desh head makes the whole tool unbreakable, like NTM\u0027s own desh tools\n- §6Saturnite§r - the tool slowly repairs itself\n- §6Starmetal§r - mines faster under the open sky, twice as fast at night\n- §6Ferrouranium§r, §6CMB Steel§r - hits slow and weaken the target\n- §6Gunmetal§r, §6Weapon Steel§r - +2 damage per part\n- §6Magnetized Tungsten§r - mined drops go straight into your inventory\n- §6Tungsten§r, §6Osmiridium§r, §6Dineutronium§r - extra knockback\n- §6Schrabidium§r - hits irradiate the target",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 1705,
+        "OreDict:8": "",
+        "id:8": "TConstruct:pickaxeHead"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "is_final:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "NTM Metal Properties",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+      "poem_music:8": "",
+      "poem_text:8": "betterquesting:texts/end_poem",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": 893851290760833472,
+  "questIDLow:4": 3922269601951011069,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "index:3": 0,
+      "taskID:8": "bq_standard:checkbox"
+    }
+  }
+}

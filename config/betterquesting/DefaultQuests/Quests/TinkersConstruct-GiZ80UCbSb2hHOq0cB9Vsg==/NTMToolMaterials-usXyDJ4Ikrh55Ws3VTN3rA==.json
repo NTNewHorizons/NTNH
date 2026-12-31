@@ -1,0 +1,126 @@
+{
+  "preRequisites:9": {
+    "0:10": {
+      "questIDHigh:4": -349997764306918159,
+      "questIDLow:4": 5695878238452319871
+    }
+  },
+  "properties:10": {
+    "betterquesting:10": {
+      "autoClaim:1": 0,
+      "completion_animation:8": "default",
+      "completion_particle:8": "default",
+      "confetti_icon:10": {
+        "Count:3": 0,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "minecraft:stick"
+      },
+      "countAsQuest:1": 1,
+      "desc:8": "23 NTM metals are Tinkers materials. Their parts are cast in the smeltery like any other metal, and they follow NTM\u0027s progression:\n- Iron: §6Minecraft Grade Copper§r\n- §4Redstone§r: §6Gunmetal§r\n- §dObsidian§r: §6Bismuth Bronze§r, §6Arsenic Bronze§r, §6Zirconium§r\n- §9Cobalt§r: §6Titanium§r, §6Stainless Steel§r, §6Weapon Steel§r, §6High-Speed Steel§r, §6Bismuth§r, §6Tungsten§r, §6Tantalum§r, §6Cadmium Steel§r, §6Technetium Steel§r\n- §5Manyullyn§r: §6Desh§r, §6Ferrouranium§r, §6Saturnite§r, §6Magnetized Tungsten§r, §6Starmetal§r\n- §bSchrabidium§r: §6Osmiridium§r, §6Schrabidium§r, §6CMB Steel§r\n- §3Dineutronium§r: §6Dineutronium§r\n\nParts keep the hazards of their metal: schrabidium parts are as radioactive as the ingots they were cast from. Finished tools are safe to carry, like NTM\u0027s own.",
+      "globalShare:1": 0,
+      "icon:10": {
+        "Count:3": 1,
+        "Damage:2": 1700,
+        "OreDict:8": "",
+        "id:8": "TConstruct:pickaxeHead"
+      },
+      "isMain:1": 0,
+      "isSilent:1": 0,
+      "is_final:1": 0,
+      "lockedProgress:1": 0,
+      "name:8": "NTM Tool Materials",
+      "notification_duration:5": -1.0,
+      "notification_effect:3": -1,
+      "notification_fade_in:5": -1.0,
+      "notification_fade_out:5": -1.0,
+      "notification_icon_offset_y:3": -2147483648,
+      "notification_icon_scale:5": -1.0,
+      "notification_pos_x:3": -2147483648,
+      "notification_pos_y:3": -2147483648,
+      "notification_show_icon:8": "default",
+      "notification_style:8": "default",
+      "notification_subtitle:8": "",
+      "notification_subtitle_scale:5": -1.0,
+      "notification_title:8": "",
+      "notification_title_scale:5": -1.0,
+      "particle_count:3": -1,
+      "poem_logo:8": "betterquesting:textures/gui/end_poem_logo.png",
+      "poem_music:8": "",
+      "poem_text:8": "betterquesting:texts/end_poem",
+      "questLogic:8": "AND",
+      "repeatTime:3": -1,
+      "repeat_relative:1": 1,
+      "simultaneous:1": 0,
+      "snd_complete:8": "random.levelup",
+      "snd_update:8": "random.levelup",
+      "taskLogic:8": "AND",
+      "visibility:8": "NORMAL"
+    }
+  },
+  "questIDHigh:4": -4988314876238064968,
+  "questIDLow:4": 8783544533652830124,
+  "rewards:9": {},
+  "tasks:9": {
+    "0:10": {
+      "autoConsume:1": 0,
+      "consume:1": 0,
+      "groupDetect:1": 0,
+      "ignoreNBT:1": 1,
+      "index:3": 0,
+      "partialMatch:1": 1,
+      "requireOnlyOneItem:1": 1,
+      "requiredItems:9": {
+        "0:10": {
+          "Count:3": 1,
+          "Damage:2": 1720,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "1:10": {
+          "Count:3": 1,
+          "Damage:2": 1712,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "2:10": {
+          "Count:3": 1,
+          "Damage:2": 1713,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "3:10": {
+          "Count:3": 1,
+          "Damage:2": 1714,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "4:10": {
+          "Count:3": 1,
+          "Damage:2": 1717,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "5:10": {
+          "Count:3": 1,
+          "Damage:2": 1700,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "6:10": {
+          "Count:3": 1,
+          "Damage:2": 1719,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        },
+        "7:10": {
+          "Count:3": 1,
+          "Damage:2": 1710,
+          "OreDict:8": "",
+          "id:8": "TConstruct:pickaxeHead"
+        }
+      },
+      "taskID:8": "bq_standard:retrieval"
+    }
+  }
+}

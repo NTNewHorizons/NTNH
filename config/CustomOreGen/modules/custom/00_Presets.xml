@@ -1,31 +1,34 @@
 <!-- =================================================================
      NTNH Custom Ore Generation: Global Presets Module
-     Defines ultra-diffuse, anti-veinminer tier presets for Overworld.
-     OreDensity calibrated to 8-14% with low noise cutoff (0.25)
-     to disperse ore evenly as isolated 1-2 block inclusions throughout
-     the 3D rock volume, preventing VeinMiner chain reactions.
-     Frequencies calibrated to 0.014 - 0.019 to prevent ore carpets across all biomes.
+     Big patches, roughly one per 35-40 chunks for each ore, so most biomes
+     have a few of every ore they are known for.
+     OreDensity of 8-14% with a low noise cutoff (0.25) keeps the ore in isolated
+     1-2 block inclusions, so VeinMiner does not chain through a cloud.
+     Keep the radius at about 20 or less: huge clouds make chunk generation lag.
+     Coal seams, diamond pipes, veins and the everywhere pockets are dense on purpose.
+     ClankerTools cog/CogSim.java prints ore per chunk for every biome.
      ================================================================= -->
 <ConfigSection>
 
-    <!-- Master Coal Seam (Wide diffuse bi-convex lens cloud) -->
+    <!-- Seams: wide, thin and nearly flat, like real coal beds -->
     <CloudPreset name="PresetCoalSeamCloud">
-        <Setting name="DistributionFrequency" avg=":= 0.015 * oreFreq" />
-        <Setting name="CloudRadius" avg=":= 30 * oreSize" range=":= 6 * oreSize" />
-        <Setting name="CloudThickness" avg=":= 10 * oreSize" range=":= 3 * oreSize" />
-        <Setting name="CloudHeight" avg="40" range="20" type="uniform" />
-        <Setting name="CloudInclination" avg="0" range="0.35" />
-        <Setting name="OreDensity" avg="0.14" />
+        <Setting name="DistributionFrequency" avg=":= 0.024 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 20 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 5 * oreSize" range=":= 1 * oreSize" />
+        <Setting name="CloudSizeNoise" avg="0.25" />
+        <Setting name="CloudHeight" avg="40" range="18" type="uniform" />
+        <Setting name="CloudInclination" avg="0" range="0.12" />
+        <Setting name="OreRadiusMult" avg="1" range="0.1" />
+        <Setting name="OreDensity" avg="0.22" />
         <Setting name="OreVolumeNoiseCutoff" avg="0.25" />
         <ReplacesOre block="stone" />
     </CloudPreset>
 
-    <!-- Tier 2/3 Very Small Cloud (Ultra-diffuse rare metals: 8% density, calibrated frequency) -->
+    <!-- Rare metals and gems -->
     <CloudPreset name="PresetBiomeCloudVerySmall">
-        <Setting name="DistributionFrequency" avg=":= 0.016 * oreFreq" />
-        <Setting name="ParentRangeLimit" avg="32" range="32" type="normal" />
-        <Setting name="CloudRadius" avg=":= 16 * oreSize" range=":= 4 * oreSize" />
-        <Setting name="CloudThickness" avg=":= 8 * oreSize" range=":= 2 * oreSize" />
+        <Setting name="DistributionFrequency" avg=":= 0.026 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 14 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 7 * oreSize" range=":= 2 * oreSize" />
         <Setting name="CloudSizeNoise" avg="0.25" />
         <Setting name="CloudHeight" avg="24" range="16" type="uniform" />
         <Setting name="CloudInclination" avg="0" range="0.35" />
@@ -35,12 +38,11 @@
         <ReplacesOre block="stone" />
     </CloudPreset>
 
-    <!-- Tier 1/2 Small Cloud (Ultra-diffuse medium-small deposits: 9% density, calibrated frequency) -->
+    <!-- Medium-small deposits -->
     <CloudPreset name="PresetBiomeCloudSmall">
-        <Setting name="DistributionFrequency" avg=":= 0.018 * oreFreq" />
-        <Setting name="ParentRangeLimit" avg="32" range="32" type="normal" />
-        <Setting name="CloudRadius" avg=":= 20 * oreSize" range=":= 4 * oreSize" />
-        <Setting name="CloudThickness" avg=":= 10 * oreSize" range=":= 2 * oreSize" />
+        <Setting name="DistributionFrequency" avg=":= 0.026 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 18 * oreSize" range=":= 4 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 9 * oreSize" range=":= 2 * oreSize" />
         <Setting name="CloudSizeNoise" avg="0.25" />
         <Setting name="CloudHeight" avg="32" range="16" type="uniform" />
         <Setting name="CloudInclination" avg="0" range="0.35" />
@@ -50,27 +52,11 @@
         <ReplacesOre block="stone" />
     </CloudPreset>
 
-    <!-- Tier 1 Medium Cloud (Ultra-diffuse industrial deposits: 10% density, calibrated frequency 0.019) -->
+    <!-- Industrial deposits -->
     <CloudPreset name="PresetBiomeCloudMedium">
-        <Setting name="DistributionFrequency" avg=":= 0.019 * oreFreq" />
-        <Setting name="ParentRangeLimit" avg="32" range="32" type="normal" />
-        <Setting name="CloudRadius" avg=":= 26 * oreSize" range=":= 5 * oreSize" />
-        <Setting name="CloudThickness" avg=":= 12 * oreSize" range=":= 3 * oreSize" />
-        <Setting name="CloudSizeNoise" avg="0.25" />
-        <Setting name="CloudHeight" avg="36" range="20" type="uniform" />
-        <Setting name="CloudInclination" avg="0" range="0.35" />
-        <Setting name="OreRadiusMult" avg="1" range="0.1" />
-        <Setting name="OreDensity" avg="0.10" />
-        <Setting name="OreVolumeNoiseCutoff" avg="0.25" />
-        <ReplacesOre block="stone" />
-    </CloudPreset>
-
-    <!-- Tier 1 Large Cloud (Ultra-diffuse massive formations: 11% density, calibrated frequency 0.014) -->
-    <CloudPreset name="PresetBiomeCloudLarge">
-        <Setting name="DistributionFrequency" avg=":= 0.014 * oreFreq" />
-        <Setting name="ParentRangeLimit" avg="32" range="32" type="normal" />
-        <Setting name="CloudRadius" avg=":= 30 * oreSize" range=":= 6 * oreSize" />
-        <Setting name="CloudThickness" avg=":= 14 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="DistributionFrequency" avg=":= 0.03 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 18 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 10 * oreSize" range=":= 2 * oreSize" />
         <Setting name="CloudSizeNoise" avg="0.25" />
         <Setting name="CloudHeight" avg="36" range="20" type="uniform" />
         <Setting name="CloudInclination" avg="0" range="0.35" />
@@ -79,6 +65,76 @@
         <Setting name="OreVolumeNoiseCutoff" avg="0.25" />
         <ReplacesOre block="stone" />
     </CloudPreset>
+
+    <!-- Massive formations -->
+    <CloudPreset name="PresetBiomeCloudLarge">
+        <Setting name="DistributionFrequency" avg=":= 0.028 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 20 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 11 * oreSize" range=":= 2 * oreSize" />
+        <Setting name="CloudSizeNoise" avg="0.25" />
+        <Setting name="CloudHeight" avg="36" range="20" type="uniform" />
+        <Setting name="CloudInclination" avg="0" range="0.35" />
+        <Setting name="OreRadiusMult" avg="1" range="0.1" />
+        <Setting name="OreDensity" avg="0.12" />
+        <Setting name="OreVolumeNoiseCutoff" avg="0.25" />
+        <ReplacesOre block="stone" />
+    </CloudPreset>
+
+    <!-- Kimberlite pipe: a narrow upright column, wide around but dense inside -->
+    <CloudPreset name="PresetDiamondPipe">
+        <Setting name="DistributionFrequency" avg=":= 0.016 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 3 * oreSize" range=":= 0.5 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 8 * oreSize" range=":= 2 * oreSize" />
+        <Setting name="CloudSizeNoise" avg="0.15" />
+        <Setting name="CloudHeight" avg="14" range="4" type="uniform" />
+        <Setting name="CloudInclination" avg="0" range="0.2" />
+        <Setting name="OreRadiusMult" avg="1" range="0.1" />
+        <Setting name="OreDensity" avg="0.5" />
+        <Setting name="OreVolumeNoiseCutoff" avg="0" />
+        <ReplacesOre block="stone" />
+    </CloudPreset>
+
+    <!-- Hydrothermal cinnabar: a small core with a few short branches -->
+    <VeinsPreset name="PresetCinnabarVeins" branchType="Bezier">
+        <Setting name="MotherlodeFrequency" avg=":= 0.03 * oreFreq" />
+        <Setting name="MotherlodeSize" avg=":= 3 * oreSize" range=":= 0.5 * oreSize" />
+        <Setting name="MotherlodeHeight" avg="30" range="14" type="uniform" />
+        <Setting name="BranchFrequency" avg="3" range="1" />
+        <Setting name="BranchLength" avg=":= 30 * oreSize" range=":= 8 * oreSize" />
+        <Setting name="BranchHeightLimit" avg="12" />
+        <Setting name="SegmentLength" avg="8" range="3" />
+        <Setting name="SegmentRadius" avg=":= 1.1 * oreSize" range=":= 0.3 * oreSize" />
+        <Setting name="OreDensity" avg="0.6" />
+        <ReplacesOre block="stone" />
+    </VeinsPreset>
+
+    <!-- Everywhere deposits: a rare but proper pocket of coal or tin -->
+    <CloudPreset name="PresetCommonPocket">
+        <Setting name="DistributionFrequency" avg=":= 0.014 * oreFreq" />
+        <Setting name="CloudRadius" avg=":= 11 * oreSize" range=":= 3 * oreSize" />
+        <Setting name="CloudThickness" avg=":= 6 * oreSize" range=":= 1.5 * oreSize" />
+        <Setting name="CloudSizeNoise" avg="0.25" />
+        <Setting name="CloudHeight" avg="34" range="16" type="uniform" />
+        <Setting name="CloudInclination" avg="0" range="0.35" />
+        <Setting name="OreRadiusMult" avg="1" range="0.1" />
+        <Setting name="OreDensity" avg="0.25" />
+        <Setting name="OreVolumeNoiseCutoff" avg="0.25" />
+        <ReplacesOre block="stone" />
+    </CloudPreset>
+
+    <!-- Everywhere deposits: a rare branching vein of iron or copper -->
+    <VeinsPreset name="PresetCommonVeins" branchType="Bezier">
+        <Setting name="MotherlodeFrequency" avg=":= 0.014 * oreFreq" />
+        <Setting name="MotherlodeSize" avg=":= 4 * oreSize" range=":= 1 * oreSize" />
+        <Setting name="MotherlodeHeight" avg="34" range="14" type="uniform" />
+        <Setting name="BranchFrequency" avg="3" range="1" />
+        <Setting name="BranchLength" avg=":= 40 * oreSize" range=":= 10 * oreSize" />
+        <Setting name="BranchHeightLimit" avg="14" />
+        <Setting name="SegmentLength" avg="8" range="3" />
+        <Setting name="SegmentRadius" avg=":= 1.3 * oreSize" range=":= 0.3 * oreSize" />
+        <Setting name="OreDensity" avg="0.6" />
+        <ReplacesOre block="stone" />
+    </VeinsPreset>
 
     <!-- Tier 3 Strategic Rare Jackpot Cloud (12% density) -->
     <CloudPreset name="PresetStrategicOreCloud">

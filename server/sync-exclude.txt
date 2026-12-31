@@ -1,0 +1,37 @@
+# rsync exclude rules for server/sync.sh (NTNH -> NTNH-Server).
+# Excluded paths are neither copied nor deleted on the server side.
+# Client-only mods and files are listed in client-only.txt instead.
+
+# NTNH repository and release tooling (never copied to the server)
+/.git/
+/.github/
+/dev/
+/server/
+/.gitattributes
+/.gitignore
+/.packwizignore
+/index.toml
+/CHANGELOG.md
+/LICENSE
+/MOD_UPDATE_CHANGELOG.md
+/README.md
+/build-packwiz.sh
+/packwiz
+/packwiz.exe
+/packwiz-sources.json
+
+# Owned by NTNH-Server (launch and install scripts, docs, server jars)
+/docker-compose.yml
+/eula.txt
+/install.sh
+/install.bat
+/install-packwiz.sh
+/install-packwiz.bat
+/server-args.txt
+/start.sh
+/start.bat
+/update.sh
+/update.bat
+/libraries/
+/forge-*.jar
+/minecraft_server.1.7.10.jar

@@ -53,14 +53,14 @@ key_nei.options.keys.recipe.next_machine:208
 key_nei.options.keys.recipe.prev_recipe:203
 key_nei.options.keys.recipe.next_recipe:205
 key_nei.options.keys.bookmark.add:30
-key_nei.options.keys.bookmark.favorite:33
-key_nei.options.keys.bookmark.favorite_item:33
-key_nei.options.keys.bookmark.remove_recipe:30
+key_nei.options.keys.bookmark.favorite.combo:33
+key_nei.options.keys.bookmark.favorite_item.combo:33
+key_nei.options.keys.bookmark.remove_recipe.combo:30
 key_nei.options.keys.bookmark.pull_items:47
 key_nei.options.keys.bookmark.chat_link:38
 key_nei.options.keys.bookmark.open_crafting_tree:20
 key_nei.options.keys.bookmark.hide:48
-key_nei.options.keys.itemzoom.toggle:44
+key_nei.options.keys.itemzoom.switch:35
 key_nei.options.keys.itemzoom.hold:0
 key_nei.options.keys.itemzoom.zoom_in:0
 key_nei.options.keys.itemzoom.zoom_out:0
@@ -74,24 +74,25 @@ key_nei.options.keys.world.midnight:0
 key_nei.options.keys.world.rain:0
 key_nei.options.keys.world.heal:0
 key_nei.options.keys.world.creative:0
-key_nei.options.keys.copy.name:46
-key_nei.options.keys.copy.oredict:32
-key_nei.options.keys.copy.identifier:45
+key_nei.options.keys.copy.name.combo:46
+key_nei.options.keys.copy.oredict.combo:32
+key_nei.options.keys.copy.identifier.combo:45
 key_key.toggle_focus.desc:0
 key_key.search_connected_inventories.desc:0
 key_key.pick_block.desc:0
 key_key.locate_item_flow.desc:0
 key_key.cycle_controller_animation.desc:0
+key_key.openCompendium:23
 key_key.betterquesting.quests:41
-key_key.chromatictooltips.next_page:44
-key_key.chromatictooltips.previous_page:0
 key_effortless.key.uiKey:56
 key_Open sound muffler screen:0
-key_key.openCompendium:25
 key_nei.options.keys.gui.findit.find_block:21
 key_nei.options.keys.gui.findit.find_item:20
 key_hbm.key.calculator:49
 key_hbm.key.toggleBack:46
+key_hbm.key.cycleJetpack:34
+key_hbm.key.throttleUp:200
+key_hbm.key.throttleDown:208
 key_hbm.key.toggleMagnet:44
 key_hbm.key.toggleHUD:47
 key_hbm.key.dash:42
@@ -116,7 +117,6 @@ key_openblocks.keybind.vario_switch:0
 key_openblocks.keybind.vario_vol_up:0
 key_openblocks.keybind.vario_vol_down:0
 key_key.ping:33
-key_Rescan Key:0
 key_schematica.key.load:181
 key_schematica.key.save:55
 key_schematica.key.control:74
@@ -124,7 +124,17 @@ key_schematica.key.layerInc:0
 key_schematica.key.layerDec:0
 key_key.serverutilities.nbt:0
 key_key.serverutilities.trash:0
-key_keys.adventureBackpack.openInventory:0
+key_waila.keybind.wailaconfig:82
+key_waila.keybind.wailadisplay:79
+key_waila.keybind.liquid:80
+key_waila.keybind.recipe:81
+key_waila.keybind.usage:75
+key_waila.keybind.details:42
+key_key.tarmor:0
+key_key.tgoggles:0
+key_key.tbelt:0
+key_key.tzoom:0
+key_keys.adventureBackpack.openInventory:-96
 key_keys.adventureBackpack.toggleActions:-97
 key_nei.options.keys.gui.pattern_view:25
 key_ae2fc.key.OpenTerminal:0
@@ -145,16 +155,9 @@ key_Baubles Inventory:0
 key_key.betterHud.open:22
 key_bbw.key.mode:0
 key_bbw.key.fluidmode:0
-key_Options Gui:23
 key_key.toggleCleanView:0
 key_key.materialCosts:0
 key_key.clipboardPaste:0
-key_waila.keybind.wailaconfig:82
-key_waila.keybind.wailadisplay:79
-key_waila.keybind.liquid:80
-key_waila.keybind.recipe:81
-key_waila.keybind.usage:75
-key_waila.keybind.details:42
 key_key.freecam.toggle:62
 key_key.freecam.resetTripods:0
 key_key.freecam.playerControl:0
@@ -163,6 +166,7 @@ key_key.guidenh.open_guide:34
 key_key.guidenh.guide_page_back:14
 key_key.guidenh.guide_page_forward:28
 key_key.guidenh.open_scene_editor:0
+key_key.guidenh.open_gui_capture:0
 key_key.guidenh.cycle_region_wand_mode:0
 key_key.immersivevehicleslegacy.config:25
 key_ingameinfoxml.key.toggle:0
@@ -185,7 +189,7 @@ key_gui.xaero_toggle_waypoints:0
 key_gui.xaero_toggle_map_waypoints:0
 key_gui.xaero_toggle_map:0
 key_gui.xaero_enlarge_map:44
-key_gui.xaero_waypoints_key:22
+key_gui.xaero_waypoints_key:105
 key_gui.xaero_zoom_in:0
 key_gui.xaero_zoom_out:0
 key_gui.xaero_new_waypoint:48
@@ -197,9 +201,9 @@ key_gui.xaero_open_settings:27
 key_gui.xaero_map_zoom_in:0
 key_gui.xaero_map_zoom_out:0
 key_gui.xaero_quick_confirm:54
-key_key.fastBlockPlacing.desc:0
 key_key.cofh.empower:0
 key_key.cofh.multimode:0
+key_key.fastBlockPlacing.desc:0
 key_key.sort_config:0
 key_key.sort_nogui:0
 key_key.sort_gui:-98
@@ -215,3 +219,4 @@ key_nei.options.keys.nee.count:29
 key_nei.options.keys.nee.ingredient:42
 key_nei.options.keys.nee.preview:29
 key_nei.options.keys.nee.nopreview:56
+key_nei.options.keys.gui.tinkers_belt:0

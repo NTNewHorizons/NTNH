@@ -26,6 +26,12 @@ CURSEFORGE="$OUTPUT_DIR/NTNH-$VERSION-CurseForge.zip"
 MODRINTH="$OUTPUT_DIR/NTNH-$VERSION-Modrinth.mrpack"
 NATIVE="$OUTPUT_DIR/NTNH-$VERSION-Native.zip"
 MMC_PRISM="$OUTPUT_DIR/NTNH-$VERSION-MMC_Prism.zip"
+# Java 17+ (LWJGL3ify) variants, derived from the archives above. The pinned
+# LWJGL3ify version lives in dev/lwjgl3ify.json.
+CURSEFORGE_JAVA17="$OUTPUT_DIR/NTNH-$VERSION-CurseForge-Java17.zip"
+MODRINTH_JAVA17="$OUTPUT_DIR/NTNH-$VERSION-Modrinth-Java17.mrpack"
+NATIVE_JAVA17="$OUTPUT_DIR/NTNH-$VERSION-Native-Java17.zip"
+MMC_PRISM_JAVA17="$OUTPUT_DIR/NTNH-$VERSION-MMC_Prism-Java17.zip"
 
 # The Native archive is also the Technic Platform package, which wants the
 # Forge universal JAR as bin/modpack.jar (1.7.10).
@@ -53,4 +59,8 @@ python3 dev/package-release.py \
   --modrinth "$MODRINTH" \
   --native "$NATIVE" \
   --mmc-prism "$MMC_PRISM" \
-  --forge-jar "$FORGE_JAR"
+  --forge-jar "$FORGE_JAR" \
+  --curseforge-java17 "$CURSEFORGE_JAVA17" \
+  --modrinth-java17 "$MODRINTH_JAVA17" \
+  --native-java17 "$NATIVE_JAVA17" \
+  --mmc-prism-java17 "$MMC_PRISM_JAVA17"

@@ -1,0 +1,48 @@
+name: Set up Packwiz
+description: >
+  Puts a prebuilt Packwiz binary on PATH, as recommended at
+  https://packwiz.infra.link/installation/ (nightly.link mirror of the
+  latest main build). Packwiz has no tagged releases and its CI artifacts
+  expire after 90 days without a new commit, so if the download fails this
+  falls back to compiling the pinned fallback commit with Go.
+
+inputs:
+  fallback-version:
+    description: Packwiz commit to compile if the prebuilt download is unavailable
+    required: false
+    default: 170b22d785959dda5876b54b7f16e1b807a57fb6
+
+runs:
+  using: composite
+  steps:
+    - name: Download prebuilt Packwiz
+      id: download
+      shell: bash
+      continue-on-error: true
+      run: |
+        set -euo pipefail
+        BIN_DIR="$RUNNER_TEMP/packwiz-bin"
+        mkdir -p "$BIN_DIR"
+        curl -fsSL --retry 3 --retry-all-errors -o "$RUNNER_TEMP/packwiz.zip" \
+          "https://nightly.link/packwiz/packwiz/workflows/go/main/Linux%2064-bit%20x86.zip"
+        unzip -o -q "$RUNNER_TEMP/packwiz.zip" packwiz -d "$BIN_DIR"
+        chmod +x "$BIN_DIR/packwiz"
+        "$BIN_DIR/packwiz" --help >/dev/null
+        echo "$BIN_DIR" >> "$GITHUB_PATH"
+
+    - name: Set up Go (fallback)
+      if: steps.download.outcome != 'success'
+      uses: actions/setup-go@v5
+      with:
+        go-version: stable
+        cache: false
+
+    - name: Compile Packwiz (fallback)
+      if: steps.download.outcome != 'success'
+      shell: bash
+      env:
+        PACKWIZ_VERSION: ${{ inputs.fallback-version }}
+      run: |
+        echo "::warning::Prebuilt Packwiz download failed; compiling packwiz@$PACKWIZ_VERSION instead."
+        go install "github.com/packwiz/packwiz@$PACKWIZ_VERSION"
+        echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"

@@ -1,9 +1,14 @@
-name = "effortless-0.10.0"
-filename = "effortless-0.10.0.jar"
+name = "effortless-0.10.1"
+filename = "effortless-0.10.1.jar"
 side = "both"
 pin = true
 
 [download]
 hash-format = "sha256"
-hash = "310a23365d7552e954c613f4950c7c3ced03b1b5f33a82a6ed54074ed4870267"
-url = "https://raw.githubusercontent.com/NTNewHorizons/NTNH/2.14.0/mods/effortless-0.10.0.jar"
+hash = "897354aa36ec577593e9806fc9cb4a441a321c30652f0e38d05953ee0d910c3c"
+url = "https://github.com/MellowArpeggiation/Effortless-Building-Gadgets/releases/download/0.10.1/effortless-0.10.1.jar"
+
+[update.github]
+slug = "MellowArpeggiation/Effortless-Building-Gadgets"
+tag = "0.10.1"
+regex = "^effortless\\-.+\\.jar$"

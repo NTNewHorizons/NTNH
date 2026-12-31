@@ -1,98 +1,51 @@
 name: Sync Beta to Server Repo
 
+# Nightly: syncs updates/upcoming into the NTNH-Server beta branch (the
+# beta Packwiz pack). Same sync as releases; see server/sync.sh.
 on:
   workflow_dispatch:
   schedule:
     - cron: '0 0 * * *'
 
+concurrency:
+  group: sync-server-beta
+  cancel-in-progress: false
+
+env:
+  SERVER_REPO: NTNewHorizons/NTNH-Server
+
 jobs:
   sync-beta:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
           ref: updates/upcoming
-          fetch-depth: 0
           lfs: true
 
-      - name: Sync Beta to NTNH-Server
+      - name: Set up Packwiz
+        uses: ./.github/actions/setup-packwiz
+
+      - name: Sync to NTNH-Server beta
+        env:
+          TOKEN: ${{ secrets.UNIVERSAL_FINE }}
         run: |
           git config --global user.name "github-actions"
           git config --global user.email "actions@github.com"
-
-          cd /tmp
           git lfs install
-          git clone --branch beta "https://x-access-token:${{ secrets.UNIVERSAL_FINE }}@github.com/NTNewHorizons/NTNH-Server.git" server-repo
+
+          # Skip LFS downloads: the only LFS file (the HBM jar) is copied over
+          # from this checkout anyway.
+          GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 --branch beta \
+            "https://x-access-token:${TOKEN}@github.com/${SERVER_REPO}.git" /tmp/server-repo
+          git -C /tmp/server-repo lfs install --local
+          bash server/sync.sh /tmp/server-repo
 
           cd /tmp/server-repo
-          git lfs install
-          git rm -r --ignore-unmatch mods config scripts serverutilities falsepattern hbmComputerUpload knownkeys.txt oauthprofiles.json 2>/dev/null || true
-
-          rsync -av --delete \
-            --exclude='.git/' \
-            --exclude='server/' \
-            --exclude='install/' \
-            --exclude='README.md' \
-            --exclude='Dockerfile' \
-            --exclude='install.sh' \
-            --exclude='install.bat' \
-            --exclude='install-packwiz.sh' \
-            --exclude='install-packwiz.bat' \
-            --exclude='update.sh' \
-            --exclude='update.bat' \
-            --exclude='docker-compose.yml' \
-            --exclude='eula.txt' \
-            --exclude='start.sh' \
-            --exclude='start.bat' \
-            --exclude='install.sh' \
-            --exclude='install.bat' \
-            --exclude='install-packwiz.sh' \
-            --exclude='install-packwiz.bat' \
-            --exclude='update.sh' \
-            --exclude='update.bat' \
-            --exclude='docker-compose.yml' \
-            --exclude='server-args.txt' \
-            --exclude='server.jar' \
-            --exclude='minecraft_server.1.7.10.jar' \
-            --exclude='forge-1.7.10-10.13.4.1614-1.7.10-universal.jar' \
-            --exclude='docker/' \
-            --exclude='libraries/' \
-            --exclude='.github/' \
-            --exclude='CHANGELOG.md' \
-            --exclude='LICENSE' \
-            --exclude='SECURITY.md' \
-            --exclude='.gitattributes' \
-            --exclude='.gitignore' \
-            --exclude='.packwizignore' \
-            --exclude='index.toml' \
-            --exclude='packwiz-sources.json' \
-            --exclude='MOD_UPDATE_CHANGELOG.md' \
-            --exclude='build-packwiz.sh' \
-            --exclude='dev/' \
-            --exclude='index.toml' \
-            --exclude='.packwizignore' \
-            --exclude='packwiz-sources.json' \
-            --exclude='knownkeys.txt' \
-            --exclude='localconfig.cfg' \
-            --exclude='oauthprofiles.json' \
-            --exclude='Mary-TTS.zip' \
-            --exclude-from="${{ github.workspace }}/server/client-only.txt" \
-            "${{ github.workspace }}/" /tmp/server-repo/
-
-          cd /tmp/server-repo
-          if [ -f pack.toml ]; then
-            cp "${{ github.workspace }}/server/packwiz-server.ignore" .packwizignore
-            go install github.com/packwiz/packwiz@ef87d964f8cbd52b3b13ea42453ef322290e2b9e
-            "$(go env GOPATH)/bin/packwiz" refresh
-          else
-            rm -f index.toml
-          fi
           git add -A
-
           if git diff --cached --quiet; then
             echo "No changes to sync."
             exit 0
           fi
-
-          git commit -m "sync-beta: update from NTNH updates/upcoming (${{ github.sha }})"
+          git commit -m "sync-beta: update from NTNH updates/upcoming ($(git -C "$GITHUB_WORKSPACE" rev-parse HEAD))"
           git push origin beta
