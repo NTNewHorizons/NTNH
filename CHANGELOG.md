@@ -112,6 +112,9 @@
 	* Shift-left-click destroys all loaded fuel, shift-right-click destroys one rod
 	* Requires core heat at or below 10% capacity, so it can't be used to panic-stop a meltdown
 	* The ROR jettison function stays unrestricted for automated SCRAM setups
+* Search bar in the language selection menu
+	* Ported from Minecraft 1.21.11+\
+* Dripstone from modern minecraft
 
 
 
@@ -188,6 +191,7 @@
 	* `setstate!state` turns the FEL on or off remotely, no external power switch needed
 	* The FEL also provides its state, power, wavelength and crystal as RoR values
 	* RoR torches now also work on the FEL's rear port
+* *In theory* improved chunk generation performance
 
 
 
