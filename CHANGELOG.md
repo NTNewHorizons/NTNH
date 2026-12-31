@@ -1,6 +1,13 @@
 # 2.17.0 Release
 ## What's changed?
 **Added**
+* Primordium, a TerraFirmaCraft-inspired Stone Age before NTM
+	* Knap stone tools and fire clay in a pit kiln
+	* Pan for ore or follow surface pebbles to rich deposits
+	* Cast copper and bronze, then work iron blooms on an anvil
+	* Use your first iron to reach Tinkers' Smeltery and NTM's Burner Press
+	* Cook over campfires, make straw beds, tan hides and play instruments
+	* Follow the new Stone Age quest chapter to get started
 * Photolithography
 	* Advanced chips are now made from wafers in the new Photolithography Machine
 	* The machine needs a FEL beam, and each wafer type needs a different laser crystal
@@ -109,6 +116,8 @@
 
 
 **Changed**
+* Removed Improving Minecraft. Primordium adds horse meat
+* Removed Campfire Backport. Use Primordium's campfire for early cooking
 * Changed the default day length from 20 to 40 minutes
 * Reworked overworld ore generation
 	* Coal and tin pockets and iron and copper veins now generate in every biome. They are rare, but big
