@@ -83,7 +83,6 @@
 * Export upgrade
 	* Allows machines to push products into nearby inventories, like chests
 * Added lightning shadows with shader packs
-* Added modern Nether
 * Pet ducks
 	* The duck you get from the O button is now an actual pet
 	* Wild ducks can be tamed with seeds, and tamed ones can be bred
