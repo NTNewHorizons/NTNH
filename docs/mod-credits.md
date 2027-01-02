@@ -126,59 +126,62 @@
 | 121 | NetherPortalFix | BlayTheNinth | https://github.com/GTNewHorizons/NetherPortalFix | All Rights Reserved (custom permissions) | https://github.com/GTNewHorizons/NetherPortalFix/blob/master/LICENSE |
 | 122 | Netty-Patcher | draknyte1 | https://github.com/draknyte1/Netty-Patcher | GNU General Public License v3.0 | https://github.com/draknyte1/Netty-Patcher/blob/master/LICENSE |
 | 123 | Not Enough Resources | Way2muchnoise / hillburn | https://www.curseforge.com/minecraft/mc-mods/notenoughresources | Don't Be a Jerk License | https://www.curseforge.com/minecraft/mc-mods/notenoughresources/license |
-| 124 | NotEnoughEnergistics | MRSander | https://github.com/GTNewHorizons/NotEnoughEnergistics | MIT License | https://github.com/GTNewHorizons/NotEnoughEnergistics/blob/master/LICENSE |
-| 125 | NotEnoughItems | ChickenBones | https://github.com/GTNewHorizons/NotEnoughItems | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/NotEnoughItems/blob/master/LICENSE |
-| 126 | NTM: Space | HBMTheBobcat / JamesH_2 / NTNH Team | https://github.com/NTNewHorizons/Hbm-s-Nuclear-Tech-GIT | GNU Lesser General Public License v3.0 | https://github.com/NTNewHorizons/Hbm-s-Nuclear-Tech-GIT/blob/master/LICENSE |
-| 127 | NTM: Vehicles | TechTastic | https://github.com/NTNewHorizons/NTM-Vehicles-Legacy | MIT License | https://github.com/NTNewHorizons/NTM-Vehicles-Legacy/blob/master/LICENSE |
-| 128 | NTNHCore | Bufka2011 | https://github.com/NTNewHorizons/NTNHCore | GNU General Public License v3.0 | https://github.com/NTNewHorizons/NTNHCore/blob/main/LICENSE |
-| 129 | OAuth | GTNH Team | https://github.com/GTNewHorizons/oauth | GNU General Public License v3.0 | https://github.com/GTNewHorizons/oauth/blob/master/LICENSE |
-| 130 | OpenBlocks | OpenMods Team | https://github.com/GTNewHorizons/OpenBlocks | MIT License | https://github.com/GTNewHorizons/OpenBlocks/blob/master/LICENSE |
-| 131 | OpenComputers | Sangar | https://github.com/GTNewHorizons/OpenComputers | MIT License | https://github.com/GTNewHorizons/OpenComputers/blob/master/LICENSE |
-| 132 | OpenFM | MichiyoRavencroft | https://www.curseforge.com/minecraft/mc-mods/openfm | MIT License | https://www.curseforge.com/minecraft/mc-mods/openfm/license |
-| 133 | OpenMods | OpenMods Team | https://github.com/GTNewHorizons/OpenModsLib | MIT License | https://github.com/GTNewHorizons/OpenModsLib/blob/master/LICENSE |
-| 134 | OpenSecurity | PC-Logix | https://github.com/GTNewHorizons/OpenSecurity | MIT License | https://github.com/GTNewHorizons/OpenSecurity/blob/master/LICENSE |
-| 135 | Opis | ProfMobius / RoyCurtis | https://github.com/GTNewHorizons/Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International | https://github.com/GTNewHorizons/Opis/blob/master/LICENSE.txt |
-| 136 | Pam's Harvest the Nether | Pamela Collins (MatrexsVigil) / Rhodox of the Painterly Pack | https://www.curseforge.com/minecraft/mc-mods/pams-harvest-the-nether | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pams-harvest-the-nether/license |
-| 137 | Pam's HarvestCraft | Pamela Collins (MatrexsVigil) / Rhodox of the Painterly Pack | https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft/license |
-| 138 | PanicleCraft | ee_man | https://github.com/vanym/paniclecraft | Mozilla Public License 2.0 | https://github.com/vanym/paniclecraft/blob/1.16.5/LICENSE |
-| 139 | Passthrough Signs | Girafi | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs/license |
-| 140 | PatPat NH | HFstudio / ABKQPO | https://github.com/ABKQPO/PatPatNH | GNU Lesser General Public License v3.0 | https://github.com/ABKQPO/PatPatNH/blob/master/LICENSE.txt |
-| 141 | Ping | dmillerw / Girafi | https://www.curseforge.com/minecraft/mc-mods/ping | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ping/license |
-| 142 | Primordium | NTNH Team | https://github.com/NTNewHorizons/Primordium | MIT License | https://github.com/NTNewHorizons/Primordium/blob/master/LICENSE-template |
-| 143 | Project Blue | gcewing / GTNH Team | https://github.com/GTNewHorizons/ProjectBlue | Custom permissive license | https://github.com/GTNewHorizons/ProjectBlue/blob/master/LICENSE |
-| 144 | ProjectRed | MrTJP | https://github.com/GTNewHorizons/ProjectRed | Redpower Source License 1.3.1 | https://github.com/GTNewHorizons/ProjectRed/blob/master/LICENSE |
-| 145 | ProspectingCraft-NTNH | NTNH Team | https://github.com/NTNewHorizons/ProspectingCraft-NTNH | MIT License | https://github.com/NTNewHorizons/ProspectingCraft-NTNH/blob/main/LICENSE |
-| 146 | Random Things | Lumien231 | https://github.com/GTNewHorizons/Random-Things | MIT License | https://github.com/GTNewHorizons/Random-Things/blob/master/LICENSE |
-| 147 | Re: Chests | Khikki | https://www.curseforge.com/minecraft/mc-mods/rechests | MIT License | https://www.curseforge.com/minecraft/mc-mods/rechests/license |
-| 148 | Realistic Terrain Generation | Team RTG / GTNH Team | https://github.com/GTNewHorizons/Realistic-Terrain-Generation | GNU General Public License v3.0 | https://github.com/GTNewHorizons/Realistic-Terrain-Generation/blob/master/LICENSE |
-| 149 | Resource Pack Organizer | chylex | https://github.com/chylex/Minecraft-Resource-Pack-Organizer | Mozilla Public License 2.0 | https://github.com/chylex/Minecraft-Resource-Pack-Organizer/blob/master/LICENSE |
-| 150 | Schematica | Lunatrius | https://github.com/GTNewHorizons/Schematica | MIT License | https://github.com/GTNewHorizons/Schematica/blob/master/LICENSE |
-| 151 | ServerUtilities | LatvianModder / mitchej123 / GTNH Team | https://github.com/GTNewHorizons/ServerUtilities | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/ServerUtilities/blob/master/LICENSE |
-| 152 | Sign Picture | Team-Fruit | https://github.com/Team-Fruit/SignPicture | GNU Lesser General Public License v3.0; textures and models: CC BY-NC-SA 4.0 | https://github.com/Team-Fruit/SignPicture#license |
-| 153 | Slimevoid Library | Slimevoid Dev Team / Tarig | https://www.curseforge.com/minecraft/mc-mods/slimevoid-library | GNU Lesser General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/slimevoid-library/license |
-| 154 | Smart Tree Felling | thestapler26 | https://www.curseforge.com/minecraft/mc-mods/smart-tree-felling | MIT License | https://www.curseforge.com/minecraft/mc-mods/smart-tree-felling/license |
-| 155 | Sound Filters | Tmtravlr | https://www.curseforge.com/minecraft/mc-mods/sound-filters | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sound-filters/license |
-| 156 | Special AI | FatherToast | https://www.curseforge.com/minecraft/mc-mods/special-ai | GNU General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/special-ai/license |
-| 157 | Special Mobs | FatherToast | https://www.curseforge.com/minecraft/mc-mods/special-mobs | GNU General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/special-mobs/license |
-| 158 | Squid No Glitch | SteveKunG | https://www.curseforge.com/minecraft/mc-mods/squid-no-glitch | MIT License | https://www.curseforge.com/minecraft/mc-mods/squid-no-glitch/license |
-| 159 | Stackie | Lunatrius | https://www.curseforge.com/minecraft/mc-mods/stackie | MIT License | https://www.curseforge.com/minecraft/mc-mods/stackie/license |
-| 160 | stimmedcow : NoMoreRecipeConflict | Forge_User_08823382 | https://www.curseforge.com/minecraft/mc-mods/stimmedcow-nomorerecipeconflict | Public Domain | https://www.curseforge.com/minecraft/mc-mods/stimmedcow-nomorerecipeconflict/license |
-| 161 | Storage Drawers | jaquadro | https://github.com/GTNewHorizons/StorageDrawers | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/StorageDrawers/blob/master/LICENSE |
-| 162 | StructureCompat | GTNH Team | https://github.com/GTNewHorizons/StructureCompat | GNU Affero General Public License v3.0 | https://github.com/GTNewHorizons/StructureCompat/blob/master/LICENSE |
-| 163 | StructureLib | bartimaeusnek / GTNH Team | https://github.com/GTNewHorizons/StructureLib | MIT License | https://github.com/GTNewHorizons/StructureLib/blob/master/LICENSE |
-| 164 | The Spice of Life - Carrot Edition | squeek502 / GTNH Team | https://github.com/GTNewHorizons/SpiceOfLife | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/SpiceOfLife/blob/master/LICENSE |
-| 165 | Tile Entity Breaker | Sergius Onesimus | https://github.com/Gordon-Frohman/TileEntityBreaker | MIT License | https://github.com/Gordon-Frohman/TileEntityBreaker/blob/main/LICENSE |
-| 166 | TileEntity Reset Fix | TCLProject | https://modrinth.com/mod/tileentity-reset-fix | MIT License | https://modrinth.com/mod/tileentity-reset-fix |
-| 167 | Tinkers' Construct | mDiyo / GTNH Team | https://github.com/GTNewHorizons/TinkersConstruct | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/TinkersConstruct/blob/master/LICENSE |
-| 168 | TooManyDanyOres | Forge_User_96223882 | https://www.curseforge.com/minecraft/mc-mods/toomanydanyores | MIT License | https://www.curseforge.com/minecraft/mc-mods/toomanydanyores/license |
-| 169 | TX Loader | glowredman | https://github.com/GTNewHorizons/TX-Loader | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/TX-Loader/blob/master/LICENSE |
-| 170 | Underp Hangables | masady / maruohon | https://github.com/maruohon/underphangables | GNU General Public License v3.0 | https://github.com/maruohon/underphangables/blob/master/COPYING.LESSER.txt |
-| 171 | UniLib | CDAGaming | https://gitlab.com/CDAGaming/UniLib/ | MIT License | https://gitlab.com/CDAGaming/UniLib/-/blob/master/LICENSE |
-| 172 | UniMixins | makamys / LegacyModdingMC | https://github.com/LegacyModdingMC/UniMixins | The Unlicense | https://github.com/LegacyModdingMC/UniMixins/blob/master/LICENSE |
-| 173 | Vending Block Revived | TungstonMiner | https://www.curseforge.com/minecraft/mc-mods/vending-block-revived | GNU General Public License v2.0 | https://www.curseforge.com/minecraft/mc-mods/vending-block-revived/license |
-| 174 | VorbisSPI | Matthias Pfisterer / JavaZOOM | http://www.javazoom.net/vorbisspi/vorbisspi.html | GNU Lesser General Public License v2.1 | https://central.sonatype.com/artifact/com.googlecode.soundlibs/vorbisspi |
-| 175 | WDMla | GTNH Team | https://github.com/GTNewHorizons/WDMla | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International | https://github.com/GTNewHorizons/WDMla/blob/master/LICENSE |
-| 176 | Wireless Crafting Terminal | TheRealp455w0rd | https://github.com/GTNewHorizons/WirelessCraftingTerminal | GNU General Public License v3.0 | https://github.com/GTNewHorizons/WirelessCraftingTerminal/blob/master/LICENSE |
-| 177 | Xaero's Minimap | xaero96 | https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/license |
-| 178 | Xaero's World Map | xaero96 | https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map/license |
-| 179 | YAMCore | YetAnotherModder / GTNH Team | https://github.com/GTNewHorizons/Yamcl | GNU General Public License v2.0 | https://github.com/GTNewHorizons/Yamcl/blob/master/LICENSE |
+| 124 | NotEnoughCharacters | GTNH Team | https://github.com/GTNewHorizons/NotEnoughCharacters | GNU General Public License v3.0 | https://github.com/GTNewHorizons/NotEnoughCharacters/blob/master/LICENSE |
+| 125 | NotEnoughEnergistics | MRSander | https://github.com/GTNewHorizons/NotEnoughEnergistics | MIT License | https://github.com/GTNewHorizons/NotEnoughEnergistics/blob/master/LICENSE |
+| 126 | NotEnoughItems | ChickenBones | https://github.com/GTNewHorizons/NotEnoughItems | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/NotEnoughItems/blob/master/LICENSE |
+| 127 | NTM: Space | HBMTheBobcat / JamesH_2 / NTNH Team | https://github.com/NTNewHorizons/Hbm-s-Nuclear-Tech-GIT | GNU Lesser General Public License v3.0 | https://github.com/NTNewHorizons/Hbm-s-Nuclear-Tech-GIT/blob/master/LICENSE |
+| 128 | NTM: Vehicles | TechTastic | https://github.com/NTNewHorizons/NTM-Vehicles-Legacy | MIT License | https://github.com/NTNewHorizons/NTM-Vehicles-Legacy/blob/master/LICENSE |
+| 129 | NTNHCore | Bufka2011 | https://github.com/NTNewHorizons/NTNHCore | GNU General Public License v3.0 | https://github.com/NTNewHorizons/NTNHCore/blob/main/LICENSE |
+| 130 | OAuth | GTNH Team | https://github.com/GTNewHorizons/oauth | GNU General Public License v3.0 | https://github.com/GTNewHorizons/oauth/blob/master/LICENSE |
+| 131 | OpenBlocks | OpenMods Team | https://github.com/GTNewHorizons/OpenBlocks | MIT License | https://github.com/GTNewHorizons/OpenBlocks/blob/master/LICENSE |
+| 132 | OpenComputers | Sangar | https://github.com/GTNewHorizons/OpenComputers | MIT License | https://github.com/GTNewHorizons/OpenComputers/blob/master/LICENSE |
+| 133 | OpenFM | MichiyoRavencroft | https://www.curseforge.com/minecraft/mc-mods/openfm | MIT License | https://www.curseforge.com/minecraft/mc-mods/openfm/license |
+| 134 | OpenMods | OpenMods Team | https://github.com/GTNewHorizons/OpenModsLib | MIT License | https://github.com/GTNewHorizons/OpenModsLib/blob/master/LICENSE |
+| 135 | OpenSecurity | PC-Logix | https://github.com/GTNewHorizons/OpenSecurity | MIT License | https://github.com/GTNewHorizons/OpenSecurity/blob/master/LICENSE |
+| 136 | Opis | ProfMobius / RoyCurtis | https://github.com/GTNewHorizons/Opis | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International | https://github.com/GTNewHorizons/Opis/blob/master/LICENSE.txt |
+| 137 | Pam's Harvest the Nether | Pamela Collins (MatrexsVigil) / Rhodox of the Painterly Pack | https://www.curseforge.com/minecraft/mc-mods/pams-harvest-the-nether | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pams-harvest-the-nether/license |
+| 138 | Pam's HarvestCraft | Pamela Collins (MatrexsVigil) / Rhodox of the Painterly Pack | https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft/license |
+| 139 | PanicleCraft | ee_man | https://github.com/vanym/paniclecraft | Mozilla Public License 2.0 | https://github.com/vanym/paniclecraft/blob/1.16.5/LICENSE |
+| 140 | Passthrough Signs | Girafi | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/passthrough-signs/license |
+| 141 | PatPat NH | HFstudio / ABKQPO | https://github.com/ABKQPO/PatPatNH | GNU Lesser General Public License v3.0 | https://github.com/ABKQPO/PatPatNH/blob/master/LICENSE.txt |
+| 142 | Ping | dmillerw / Girafi | https://www.curseforge.com/minecraft/mc-mods/ping | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/ping/license |
+| 143 | Primordium | NTNH Team | https://github.com/NTNewHorizons/Primordium | MIT License | https://github.com/NTNewHorizons/Primordium/blob/master/LICENSE-template |
+| 144 | Project Blue | gcewing / GTNH Team | https://github.com/GTNewHorizons/ProjectBlue | Custom permissive license | https://github.com/GTNewHorizons/ProjectBlue/blob/master/LICENSE |
+| 145 | ProjectRed | MrTJP | https://github.com/GTNewHorizons/ProjectRed | Redpower Source License 1.3.1 | https://github.com/GTNewHorizons/ProjectRed/blob/master/LICENSE |
+| 146 | ProspectingCraft-NTNH | NTNH Team | https://github.com/NTNewHorizons/ProspectingCraft-NTNH | MIT License | https://github.com/NTNewHorizons/ProspectingCraft-NTNH/blob/main/LICENSE |
+| 147 | Random Things | Lumien231 | https://github.com/GTNewHorizons/Random-Things | MIT License | https://github.com/GTNewHorizons/Random-Things/blob/master/LICENSE |
+| 148 | Re: Chests | Khikki | https://www.curseforge.com/minecraft/mc-mods/rechests | MIT License | https://www.curseforge.com/minecraft/mc-mods/rechests/license |
+| 149 | Realistic Terrain Generation | Team RTG / GTNH Team | https://github.com/GTNewHorizons/Realistic-Terrain-Generation | GNU General Public License v3.0 | https://github.com/GTNewHorizons/Realistic-Terrain-Generation/blob/master/LICENSE |
+| 150 | Resource Pack Organizer | chylex | https://github.com/chylex/Minecraft-Resource-Pack-Organizer | Mozilla Public License 2.0 | https://github.com/chylex/Minecraft-Resource-Pack-Organizer/blob/master/LICENSE |
+| 151 | Schematica | Lunatrius | https://github.com/GTNewHorizons/Schematica | MIT License | https://github.com/GTNewHorizons/Schematica/blob/master/LICENSE |
+| 152 | ServerUtilities | LatvianModder / mitchej123 / GTNH Team | https://github.com/GTNewHorizons/ServerUtilities | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/ServerUtilities/blob/master/LICENSE |
+| 153 | Sign Picture | Team-Fruit | https://github.com/Team-Fruit/SignPicture | GNU Lesser General Public License v3.0; textures and models: CC BY-NC-SA 4.0 | https://github.com/Team-Fruit/SignPicture#license |
+| 154 | SimpleSkinBackport | GTNH Team | https://github.com/GTNewHorizons/SimpleSkinBackport | MIT License | https://github.com/GTNewHorizons/SimpleSkinBackport/blob/master/LICENSE |
+| 155 | Slimevoid Library | Slimevoid Dev Team / Tarig | https://www.curseforge.com/minecraft/mc-mods/slimevoid-library | GNU Lesser General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/slimevoid-library/license |
+| 156 | Smart Tree Felling | thestapler26 | https://www.curseforge.com/minecraft/mc-mods/smart-tree-felling | MIT License | https://www.curseforge.com/minecraft/mc-mods/smart-tree-felling/license |
+| 157 | Sound Filters | Tmtravlr | https://www.curseforge.com/minecraft/mc-mods/sound-filters | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/sound-filters/license |
+| 158 | Special AI | FatherToast | https://www.curseforge.com/minecraft/mc-mods/special-ai | GNU General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/special-ai/license |
+| 159 | Special Mobs | FatherToast | https://www.curseforge.com/minecraft/mc-mods/special-mobs | GNU General Public License v3.0 | https://www.curseforge.com/minecraft/mc-mods/special-mobs/license |
+| 160 | Squid No Glitch | SteveKunG | https://www.curseforge.com/minecraft/mc-mods/squid-no-glitch | MIT License | https://www.curseforge.com/minecraft/mc-mods/squid-no-glitch/license |
+| 161 | Stackie | Lunatrius | https://www.curseforge.com/minecraft/mc-mods/stackie | MIT License | https://www.curseforge.com/minecraft/mc-mods/stackie/license |
+| 162 | stimmedcow : NoMoreRecipeConflict | Forge_User_08823382 | https://www.curseforge.com/minecraft/mc-mods/stimmedcow-nomorerecipeconflict | Public Domain | https://www.curseforge.com/minecraft/mc-mods/stimmedcow-nomorerecipeconflict/license |
+| 163 | Storage Drawers | jaquadro | https://github.com/GTNewHorizons/StorageDrawers | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/StorageDrawers/blob/master/LICENSE |
+| 164 | StructureCompat | GTNH Team | https://github.com/GTNewHorizons/StructureCompat | GNU Affero General Public License v3.0 | https://github.com/GTNewHorizons/StructureCompat/blob/master/LICENSE |
+| 165 | StructureLib | bartimaeusnek / GTNH Team | https://github.com/GTNewHorizons/StructureLib | MIT License | https://github.com/GTNewHorizons/StructureLib/blob/master/LICENSE |
+| 166 | The Spice of Life - Carrot Edition | squeek502 / GTNH Team | https://github.com/GTNewHorizons/SpiceOfLife | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/SpiceOfLife/blob/master/LICENSE |
+| 167 | Tile Entity Breaker | Sergius Onesimus | https://github.com/Gordon-Frohman/TileEntityBreaker | MIT License | https://github.com/Gordon-Frohman/TileEntityBreaker/blob/main/LICENSE |
+| 168 | TileEntity Reset Fix | TCLProject | https://modrinth.com/mod/tileentity-reset-fix | MIT License | https://modrinth.com/mod/tileentity-reset-fix |
+| 169 | Tinkers' Construct | mDiyo / GTNH Team | https://github.com/GTNewHorizons/TinkersConstruct | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/TinkersConstruct/blob/master/LICENSE |
+| 170 | TooManyDanyOres | Forge_User_96223882 | https://www.curseforge.com/minecraft/mc-mods/toomanydanyores | MIT License | https://www.curseforge.com/minecraft/mc-mods/toomanydanyores/license |
+| 171 | TX Loader | glowredman | https://github.com/GTNewHorizons/TX-Loader | GNU Lesser General Public License v3.0 | https://github.com/GTNewHorizons/TX-Loader/blob/master/LICENSE |
+| 172 | Underp Hangables | masady / maruohon | https://github.com/maruohon/underphangables | GNU General Public License v3.0 | https://github.com/maruohon/underphangables/blob/master/COPYING.LESSER.txt |
+| 173 | UniLib | CDAGaming | https://gitlab.com/CDAGaming/UniLib/ | MIT License | https://gitlab.com/CDAGaming/UniLib/-/blob/master/LICENSE |
+| 174 | UniMixins | makamys / LegacyModdingMC | https://github.com/LegacyModdingMC/UniMixins | The Unlicense | https://github.com/LegacyModdingMC/UniMixins/blob/master/LICENSE |
+| 175 | Vending Block Revived | TungstonMiner | https://www.curseforge.com/minecraft/mc-mods/vending-block-revived | GNU General Public License v2.0 | https://www.curseforge.com/minecraft/mc-mods/vending-block-revived/license |
+| 176 | VillageNames | GTNH Team | https://github.com/GTNewHorizons/VillageNames | GNU General Public License v3.0 | https://github.com/GTNewHorizons/VillageNames/blob/master/LICENSE |
+| 177 | VorbisSPI | Matthias Pfisterer / JavaZOOM | http://www.javazoom.net/vorbisspi/vorbisspi.html | GNU Lesser General Public License v2.1 | https://central.sonatype.com/artifact/com.googlecode.soundlibs/vorbisspi |
+| 178 | WDMla | GTNH Team | https://github.com/GTNewHorizons/WDMla | Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International | https://github.com/GTNewHorizons/WDMla/blob/master/LICENSE |
+| 179 | Wireless Crafting Terminal | TheRealp455w0rd | https://github.com/GTNewHorizons/WirelessCraftingTerminal | GNU General Public License v3.0 | https://github.com/GTNewHorizons/WirelessCraftingTerminal/blob/master/LICENSE |
+| 180 | Xaero's Minimap | xaero96 | https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/license |
+| 181 | Xaero's World Map | xaero96 | https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map | All Rights Reserved | https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map/license |
+| 182 | YAMCore | YetAnotherModder / GTNH Team | https://github.com/GTNewHorizons/Yamcl | GNU General Public License v2.0 | https://github.com/GTNewHorizons/Yamcl/blob/master/LICENSE |

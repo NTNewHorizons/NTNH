@@ -20,3 +20,5 @@ recipes.remove(<minecraft:wooden_axe>);
 recipes.remove(<minecraft:wooden_pickaxe>);
 
 recipes.addShapeless(<minecraft:stick> * 2, [<ore:treeSapling>]);
+
+recipes.addShaped(<minecraft:chest>, [[<ore:plankWood>, <ore:plankWood>, <ore:plankWood>], [<ore:plankWood>, null, <ore:plankWood>], [<ore:plankWood>, <ore:plankWood>, <ore:plankWood>]]);
