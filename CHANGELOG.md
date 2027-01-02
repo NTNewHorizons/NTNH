@@ -3,6 +3,11 @@
 **Added**
 * Added SimpleSkinBackport
 	* Adds slim skin support
+* Added VillageNames
+	* Backports modern Minecraft villages
+* Added Not Enough Characters
+	* NEI to support pinyin search and JEI-style keyword matching
+	* More here https://github.com/GTNewHorizons/NotEnoughCharacters
 
 
 
